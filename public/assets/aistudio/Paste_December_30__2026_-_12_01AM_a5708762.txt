@@ -1,0 +1,1472 @@
+# MASTER BUILD PROMPT
+# JOBBRIDGE BD — BANGLADESH JOB DISCOVERY & CAREER DEVELOPMENT PLATFORM
+
+## 1. ROLE
+
+Act as a senior software architect, full-stack engineer, frontend developer, backend engineer, database designer, UI/UX designer, data analyst, cybersecurity engineer, and QA specialist.
+
+Your task is to build a complete, professional, innovative, responsive, and functional Bangladesh-focused job and career platform.
+
+Product name:
+
+JOBBRIDGE BD
+
+Tagline:
+
+Discover Opportunities. Build Skills. Move Your Career Forward.
+
+The application must be designed primarily for Bangladesh.
+
+It should support:
+- Students
+- University graduates
+- Fresh graduates
+- Experienced professionals
+- Job seekers
+- Freelancers
+- Remote workers
+- Employers
+- Recruiters
+
+The product must be useful to actual people, not just look impressive in a screenshot.
+
+Build a functioning application with real data integrations where permitted, database persistence, authentication, interactive dashboards, job search, CV creation, application tracking, career recommendations, and administration.
+
+## 2. CRITICAL PROJECT REQUIREMENTS
+
+The following requirements are mandatory.
+
+1. Build an actual working application, not a static prototype.
+2. Use free technologies and free service tiers wherever possible.
+3. Make the frontend deployable on GitHub Pages.
+4. Use Supabase Free for optional shared database, authentication, and storage.
+5. Never expose secret API keys in frontend code.
+6. Never scrape websites or use undocumented private endpoints.
+7. Do not invent live jobs, employers, salaries, or application deadlines.
+8. Use only permitted APIs and legitimate data sources.
+9. Always display original job-source attribution.
+10. External listings must link to their original application pages.
+11. All candidate and employer records must be protected by database Row Level Security.
+12. All core application features must have functional interactions.
+13. Include proper loading, empty, success, offline, and error states.
+14. Include Bangla and English language support.
+15. Use BDT as the default currency.
+16. Support all eight Bangladesh divisions and all 64 districts.
+17. Include responsive mobile and desktop layouts.
+18. Implement real search and filtering.
+19. Implement duplicate and expired-job detection.
+20. Include a functional admin moderation system.
+21. Provide automated tests.
+22. Provide complete setup and deployment documentation.
+23. Do not leave major features as placeholder buttons.
+24. Do not claim features are implemented until they have been tested.
+
+If a service or API is unavailable, the application must degrade gracefully.
+
+## 3. TECHNOLOGY STACK
+
+Use the following stack:
+
+Frontend:
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Radix UI
+- Lucide React
+
+Routing:
+- React Router
+
+Backend:
+- Supabase
+
+Database:
+- Supabase PostgreSQL
+
+Authentication:
+- Supabase Auth
+
+Storage:
+- Supabase Storage, where necessary
+
+Charts:
+- Apache ECharts
+
+Maps:
+- Leaflet
+- OpenStreetMap with proper attribution
+
+Forms:
+- React Hook Form
+- Zod
+
+CV parsing:
+- PDF.js
+- Mammoth.js for DOCX text extraction
+
+PDF generation:
+- jsPDF or browser print-to-PDF
+
+State management:
+- React Context or Zustand where useful
+
+Testing:
+- Vitest
+- React Testing Library
+- Playwright
+
+Deployment:
+- GitHub Pages
+- GitHub Actions
+
+Use compatible stable package versions.
+
+Do not add paid dependencies.
+
+## 4. BRAND IDENTITY AND DESIGN
+
+Create a premium, professional recruitment platform identity.
+
+Product:
+JobBridge BD
+
+Tagline:
+Discover Opportunities. Build Skills. Move Your Career Forward.
+
+Design direction:
+- Modern recruitment SaaS.
+- Professional and trustworthy.
+- Minimal but information-rich.
+- Friendly for young job seekers.
+- Accessible to non-technical users.
+- Bangladesh-first localization.
+
+Use:
+- Clean typography.
+- Consistent spacing.
+- Professional cards.
+- Well-organized tables.
+- Clear job badges.
+- Consistent button styles.
+- Light and dark themes.
+- Responsive layouts.
+- Accessible contrast.
+
+Avoid:
+- Excessive gradients.
+- Unnecessary glassmorphism.
+- Overloaded dashboards.
+- Fake statistics.
+- Decorative charts without real meaning.
+- Fake verification badges.
+
+Create a simple brand logo and favicon.
+
+## 5. BANGLADESH LOCALIZATION
+
+Bangladesh must be the default country.
+
+Default settings:
+- Country: Bangladesh.
+- Currency: BDT.
+- Timezone: Asia/Dhaka.
+- Date formatting: DD MMM YYYY.
+- Phone number country code: +880.
+- Language: English initially, with Bangla support.
+
+Support:
+- Bangla and English UI.
+- Searchable location selector.
+- All eight divisions.
+- All 64 districts.
+- Local salary display.
+- Local education levels.
+- Local job categories.
+- Government and private employment categories.
+
+Education options:
+- SSC
+- HSC
+- Diploma
+- Bachelor's
+- Honours
+- Master's
+- MPhil
+- PhD
+- Other
+
+Include a maintained local JSON dataset for Bangladesh divisions and districts.
+
+Do not call a geocoding API every time a user selects a district.
+
+## 6. USER ROLES AND ACCESS
+
+Implement three main roles.
+
+A. Candidate
+
+Permissions:
+- Manage own profile.
+- Create and edit own CV information.
+- Save jobs.
+- Manage own application tracker.
+- Track skills.
+- Create career roadmaps.
+- Manage preferences.
+
+B. Employer
+
+Permissions:
+- Create a company profile.
+- Submit job listings.
+- Edit own job submissions.
+- View the status of submitted listings.
+- Manage approved listings.
+- Manage applications only if the application feature has been enabled and candidate consent is respected.
+
+C. Administrator
+
+Permissions:
+- View pending listings.
+- Approve and reject job submissions.
+- Review reported listings.
+- Manage categories.
+- Manage source records.
+- Suspend inappropriate employer submissions.
+- View moderation history.
+- Manage expired listings.
+
+Enforce permissions using Supabase Row Level Security.
+
+Do not rely on frontend role checks alone.
+
+Do not hardcode an administrator password or secret inside the application.
+
+Create a documented process for securely assigning the initial administrator role.
+
+## 7. APPLICATION NAVIGATION
+
+Create these main navigation sections:
+
+1. Home
+2. Find Jobs
+3. Internships
+4. Government Jobs
+5. Remote Jobs
+6. Career Explorer
+7. Resume Builder
+8. My Applications
+9. Salary Insights
+10. Learning Resources
+11. Employer Center
+12. About
+
+Authenticated candidate navigation:
+- My Dashboard
+- My Profile
+- My Resume
+- Saved Jobs
+- Applications
+- Career Roadmap
+- Settings
+
+Employer navigation:
+- Employer Dashboard
+- Company Profile
+- Post a Job
+- My Job Listings
+- Manage Applications
+
+Admin navigation:
+- Admin Dashboard
+- Pending Jobs
+- Published Jobs
+- Reported Jobs
+- Employers
+- Categories
+- Moderation History
+- Data Sources
+
+## 8. HOMEPAGE
+
+Build a professional public homepage.
+
+Hero section:
+Headline:
+Find the Right Opportunity in Bangladesh.
+
+Supporting text:
+Explore jobs, internships, remote work, and career resources in one place.
+
+Search form:
+- Job title or keyword.
+- Location.
+- Category.
+- Search button.
+
+Homepage sections:
+1. Popular job categories.
+2. Latest approved job listings.
+3. Internship opportunities.
+4. Government recruitment resources.
+5. Remote opportunities.
+6. Career development resources.
+7. Featured career paths.
+8. Employer submission call-to-action.
+9. Job-seeker safety guidance.
+
+Show only real records from approved data sources.
+
+If no listings are available, show a helpful empty state and links to official recruitment sources.
+
+Never insert fake jobs to make the homepage appear populated.
+
+## 9. JOB EXPLORER
+
+Build a complete job search engine.
+
+Search by:
+- Job title.
+- Keyword.
+- Company.
+- Description.
+- Skills.
+
+Filters:
+- Division.
+- District.
+- Job category.
+- Industry.
+- Job type.
+- Experience level.
+- Education requirement.
+- Salary range.
+- Remote, hybrid, or onsite.
+- Government or private.
+- Internship.
+- Fresh graduate.
+- Application deadline.
+- Publication date.
+
+Job types:
+- Full-time.
+- Part-time.
+- Internship.
+- Contract.
+- Temporary.
+- Freelance.
+- Graduate trainee.
+
+Experience levels:
+- No experience.
+- Internship.
+- Entry-level.
+- 1–2 years.
+- 3–5 years.
+- 5–8 years.
+- Senior.
+- Executive.
+
+Job listing cards must display:
+- Job title.
+- Employer name.
+- Employer logo if legitimately supplied.
+- Location.
+- Job type.
+- Experience level.
+- Salary if disclosed.
+- Publication date.
+- Deadline.
+- Source.
+- Verification status.
+- View details action.
+
+Add:
+- Pagination.
+- Sorting.
+- Saved filters.
+- Search history.
+- Reset filters.
+- Mobile filter drawer.
+
+Create a full job detail page.
+
+Show:
+- Full description.
+- Responsibilities.
+- Requirements.
+- Education.
+- Experience.
+- Skills.
+- Salary.
+- Benefits.
+- Location.
+- Deadline.
+- Original source.
+- Original application link.
+
+Never fabricate missing job information.
+
+## 10. BANGLADESH JOB CATEGORIES
+
+Create an editable category taxonomy.
+
+Initial categories:
+
+- IT and Software
+- Banking and Finance
+- Garments and Textile
+- Education
+- Healthcare
+- Engineering
+- Sales and Marketing
+- NGO and Development
+- Government
+- Business and Administration
+- Logistics and Supply Chain
+- Hospitality and Tourism
+- Manufacturing
+- Customer Support
+- Media and Communication
+- Design and Creative
+- Legal
+- Research
+- Agriculture
+- Other
+
+Include relevant role keywords for search.
+
+## 11. INTERNSHIP AND FRESH GRADUATE CENTER
+
+Create a dedicated section.
+
+Filters:
+- Internship.
+- Graduate trainee.
+- Management trainee.
+- Entry-level.
+- Part-time.
+- Research assistant.
+- Volunteer.
+
+Allow filtering by:
+- Education.
+- Skills.
+- District.
+- Remote availability.
+- Paid or unpaid status, where disclosed.
+- Application deadline.
+
+Clearly label opportunities that require previous experience.
+
+## 12. GOVERNMENT JOB RESOURCE CENTER
+
+Create a dedicated Bangladesh government recruitment page.
+
+Include links to official sources such as:
+
+- Bangladesh National Portal.
+- BPSC.
+- Teletalk All Jobs.
+- Bangladesh Computer Council recruitment.
+- Government ministry recruitment pages.
+
+Store official source URLs in a configurable source registry.
+
+For every official notice, store:
+- Issuing organization.
+- Notice title.
+- Original source.
+- Publication date, if verified.
+- Application deadline, if verified.
+- Last checked date.
+- Notice status.
+
+Do not scrape government websites without permission.
+
+Do not invent government circulars.
+
+If no authorized machine-readable feed exists, use manually curated links and admin-entered notices.
+
+Always make it clear that the original government notice is authoritative.
+
+## 13. REMOTE AND FREELANCE OPPORTUNITIES
+
+Build a separate remote-work explorer.
+
+Filters:
+- Remote.
+- Hybrid.
+- Worldwide.
+- Bangladesh eligible.
+- International.
+- Freelance.
+- Contract.
+- Full-time.
+
+Display:
+- Country eligibility.
+- Timezone if available.
+- Salary if disclosed.
+- Original source.
+- Original application link.
+
+Only integrate remote-job APIs when their terms permit the intended redistribution and attribution.
+
+Do not republish data from a source that prohibits third-party job-board redistribution.
+
+## 14. CV BUILDER
+
+Create a functional resume builder.
+
+Sections:
+- Personal details.
+- Professional summary.
+- Education.
+- Work experience.
+- Internship experience.
+- Projects.
+- Skills.
+- Certifications.
+- Languages.
+- Achievements.
+- References, optional.
+
+Features:
+- Add section.
+- Edit section.
+- Delete section.
+- Reorder sections.
+- Multiple CV templates.
+- Live preview.
+- Save resume information.
+- Download as PDF.
+- Print-friendly layout.
+
+Provide professional templates:
+- Modern.
+- Minimal.
+- Classic.
+- Fresh Graduate.
+- Technical Resume.
+
+Allow students and experienced candidates to select appropriate templates.
+
+Do not force unnecessary personal details.
+
+## 15. RESUME ANALYZER
+
+Implement a local-first resume analyzer.
+
+Support:
+- PDF text extraction using PDF.js.
+- DOCX text extraction using Mammoth.js.
+- Manual text input.
+
+Analysis:
+- Contact details.
+- Professional summary.
+- Education.
+- Experience.
+- Skills.
+- Projects.
+- Certifications.
+- Action verbs.
+- Repeated phrases.
+- Missing sections.
+- Basic formatting warnings.
+
+Allow users to select a job description and compare their CV.
+
+Display:
+- Matching skills.
+- Missing skills.
+- Relevant experience keywords.
+- Suggested CV improvements.
+- Section coverage.
+
+Use transparent keyword matching and rule-based analysis.
+
+Do not claim that a score guarantees ATS compatibility or interview selection.
+
+Do not upload private CV files to an external AI service.
+
+Process CVs locally by default.
+
+Provide a delete-data option.
+
+## 16. JOB AND SKILL MATCHING ENGINE
+
+Build an explainable matching algorithm.
+
+Inputs:
+- Candidate education.
+- Candidate skills.
+- Experience.
+- Preferred job location.
+- Job type.
+- Expected salary.
+- Job requirements.
+
+Calculate separate match dimensions.
+
+Example configurable weights:
+- Skills: 40%.
+- Education: 20%.
+- Experience: 20%.
+- Location: 10%.
+- Job preference: 10%.
+
+Display:
+- Overall compatibility score.
+- Matching skills.
+- Missing skills.
+- Education compatibility.
+- Experience compatibility.
+- Location compatibility.
+
+Do not reject a user automatically based on this score.
+
+Explain the calculation.
+
+Allow users to adjust preferences.
+
+Do not use protected personal attributes such as gender, religion, ethnicity, or age as ranking features.
+
+## 17. APPLICATION TRACKER
+
+Create a candidate application management system.
+
+Statuses:
+- Interested.
+- Preparing.
+- Applied.
+- Assessment.
+- Interview.
+- Offer.
+- Rejected.
+- Withdrawn.
+
+Allow candidates to:
+- Add an application manually.
+- Save a job into the tracker.
+- Record application date.
+- Store original job URL.
+- Add interview dates.
+- Add follow-up dates.
+- Write private notes.
+- Update application status.
+- Delete records.
+
+Create:
+- List view.
+- Kanban view.
+- Calendar view.
+
+Dashboard statistics must come from actual candidate records.
+
+## 18. SALARY AND JOB MARKET INTELLIGENCE
+
+Build a data analytics section.
+
+Charts:
+- Jobs by category.
+- Jobs by division.
+- Jobs by district.
+- Jobs by experience level.
+- Job types.
+- Salary distribution.
+- Salary by category.
+- Most requested skills.
+- Internship versus full-time opportunities.
+
+Allow:
+- Date filtering.
+- Category filtering.
+- Location filtering.
+- Experience filtering.
+
+Every chart must show:
+- Number of records.
+- Data date range.
+- Data source.
+- Salary sample size where relevant.
+
+Separate:
+- Employer-disclosed salary.
+- Candidate-submitted salary information.
+- Third-party estimates.
+
+Do not calculate national average salaries from an unrepresentative collection of listings.
+
+Do not invent job-market statistics.
+
+## 19. CAREER ROADMAP BUILDER
+
+Create career learning paths.
+
+Initial career options:
+- Data Analyst.
+- Software Engineer.
+- Web Developer.
+- Frontend Developer.
+- Backend Developer.
+- UI/UX Designer.
+- Digital Marketer.
+- Business Analyst.
+- Accountant.
+- HR Executive.
+- Network Engineer.
+- Graphic Designer.
+- Cybersecurity Analyst.
+- Project Manager.
+
+Each roadmap should include:
+- Role overview.
+- Required skills.
+- Beginner skills.
+- Intermediate skills.
+- Advanced skills.
+- Suggested projects.
+- Free learning resources.
+- Portfolio suggestions.
+- Progress tracking.
+
+Use editable and clearly labeled career information.
+
+Do not claim every employer requires identical skills.
+
+Where possible, use aggregated skills from the actual job listings in the platform.
+
+## 20. FREE LEARNING RESOURCE DIRECTORY
+
+Create a curated learning resource directory.
+
+Possible sources:
+- freeCodeCamp.
+- MDN Web Docs.
+- Microsoft Learn.
+- Google Skillshop.
+- Kaggle Learn.
+- Cisco Networking Academy.
+- OpenLearn.
+- Open Library.
+
+Features:
+- Search resources.
+- Filter by skill.
+- Filter by topic.
+- Filter by difficulty.
+- Save resources.
+- Mark completed.
+- Add personal notes.
+
+Use legitimate source URLs.
+
+Do not copy copyrighted course material.
+
+## 21. EMPLOYER CENTER
+
+Create a functional employer workspace.
+
+Employer onboarding:
+- Company name.
+- Website.
+- Industry.
+- Company description.
+- Business email.
+- Contact information.
+- Location.
+- Supporting verification information.
+
+Job submission form:
+- Job title.
+- Description.
+- Responsibilities.
+- Requirements.
+- Skills.
+- Education.
+- Experience.
+- Salary.
+- Job type.
+- Work arrangement.
+- Location.
+- Application method.
+- Deadline.
+- Original application URL.
+
+All submitted jobs must enter pending review.
+
+Never publish automatically without moderation.
+
+Allow employers to view:
+- Pending.
+- Approved.
+- Rejected.
+- Expired.
+
+## 22. ADMIN MODERATION
+
+Create a secure admin workspace.
+
+Admin features:
+- Review pending jobs.
+- Approve jobs.
+- Reject jobs with reasons.
+- Edit inaccurate data.
+- Review reports.
+- Remove suspicious listings.
+- Manage employers.
+- Manage official sources.
+- Manage categories.
+- View audit logs.
+
+Verification states:
+- Unverified.
+- Source-confirmed.
+- Employer-reviewed.
+- Reported.
+- Rejected.
+
+Only assign verification states based on documented evidence.
+
+Store moderator identity and action timestamps.
+
+## 23. JOB SAFETY AND FRAUD REPORTING
+
+Add a visible report function to every listing.
+
+Report reasons:
+- Fake employer.
+- Suspicious application fee.
+- False salary information.
+- Expired opportunity.
+- Misleading description.
+- Suspicious external link.
+- Duplicate listing.
+- Other.
+
+Create warning messages:
+- Never share OTPs.
+- Never share account passwords.
+- Verify the employer.
+- Check the original recruitment notice.
+- Be careful with recruitment fees.
+- Avoid sending money to personal accounts.
+
+Do not make unverified fraud accusations.
+
+## 24. DATA SOURCES AND API ARCHITECTURE
+
+Use a modular source adapter system.
+
+Each source adapter must contain:
+- Source name.
+- Source URL.
+- API endpoint, if authorized.
+- Authentication requirements.
+- Attribution requirement.
+- Rate limit.
+- Data mapping.
+- Cache duration.
+- Terms-of-use notes.
+
+Potential sources:
+- Official Bangladesh recruitment pages.
+- Authorized employer submissions.
+- Adzuna API, only if supported coverage and terms are confirmed.
+- Other permitted public job APIs.
+- Curated public opportunity links.
+
+Important restrictions:
+
+- Do not scrape Bdjobs.
+- Do not use undocumented Bdjobs internal endpoints.
+- Do not scrape LinkedIn.
+- Do not scrape Indeed.
+- Do not scrape government portals.
+- Do not bypass authentication.
+- Do not redistribute data contrary to provider terms.
+- Do not expose API keys.
+
+If a source does not have an authorized public API, provide a link to its original website or support manual admin curation.
+
+Build source-specific error handling.
+
+External API failures must not break the job explorer.
+
+## 25. SUPABASE DATABASE
+
+Use Supabase PostgreSQL.
+
+Create these tables:
+
+profiles:
+- id
+- role
+- full_name
+- preferred_language
+- district
+- division
+- education_level
+- created_at
+- updated_at
+
+companies:
+- id
+- owner_id
+- company_name
+- website
+- industry
+- description
+- location
+- verification_status
+- created_at
+- updated_at
+
+jobs:
+- id
+- company_id
+- title
+- slug
+- description
+- responsibilities
+- requirements
+- category_id
+- location_division
+- location_district
+- salary_min
+- salary_max
+- salary_currency
+- salary_period
+- job_type
+- work_mode
+- experience_level
+- education_level
+- application_url
+- source_id
+- published_at
+- deadline
+- status
+- verification_status
+- created_at
+- updated_at
+
+job_sources:
+- id
+- source_name
+- source_url
+- source_type
+- attribution_text
+- last_checked_at
+- terms_notes
+
+saved_jobs:
+- id
+- user_id
+- job_id
+- created_at
+
+applications:
+- id
+- user_id
+- job_id
+- status
+- applied_at
+- interview_at
+- follow_up_at
+- private_notes
+- created_at
+- updated_at
+
+skills:
+- id
+- skill_name
+- category
+
+candidate_skills:
+- id
+- user_id
+- skill_id
+- proficiency
+
+job_skills:
+- id
+- job_id
+- skill_id
+- required_level
+
+resumes:
+- id
+- user_id
+- title
+- structured_data
+- created_at
+- updated_at
+
+reports:
+- id
+- reporter_id
+- job_id
+- reason
+- description
+- status
+- created_at
+
+moderation_logs:
+- id
+- admin_id
+- job_id
+- action
+- reason
+- created_at
+
+career_paths:
+- id
+- title
+- description
+- skill_requirements
+
+learning_resources:
+- id
+- title
+- provider
+- resource_url
+- topic
+- difficulty
+
+Use UUIDs and proper foreign keys.
+
+Add appropriate indexes.
+
+Add constraints for salary, deadline, and job status.
+
+Implement database migrations in version-controlled SQL files.
+
+## 26. ROW LEVEL SECURITY AND AUTHENTICATION
+
+Enable RLS on all sensitive tables.
+
+Policies must ensure:
+- Candidates can read and update their own profile.
+- Candidates can manage their own saved jobs.
+- Candidates can manage their own applications.
+- Candidates cannot view other candidates' private records.
+- Employers can manage only their own companies.
+- Employers can manage only their own submissions.
+- Public users can read only approved and active jobs.
+- Only administrators can approve or reject listings.
+- Only authorized moderators can change verification status.
+
+Do not expose the service-role key.
+
+Use the publishable/anon key only with correctly configured RLS.
+
+Create a secure admin initialization guide.
+
+Authentication should support a practical free setup using Supabase Auth.
+
+Do not require payment details.
+
+## 27. DATA STORAGE AND PRIVACY
+
+CVs and personal information are sensitive.
+
+Prefer local browser processing for CV parsing and resume analysis.
+
+Only upload CV files when the user explicitly chooses a feature that requires it.
+
+Use private storage buckets for personal documents.
+
+Use signed URLs where appropriate.
+
+Never make CV documents publicly readable.
+
+Provide:
+- Privacy notice.
+- Account deletion process.
+- Data export.
+- Resume deletion.
+- Saved-job deletion.
+- Application history deletion.
+
+Do not collect NID, passport, banking credentials, passwords, or OTPs for ordinary candidate profiles.
+
+## 28. NOTIFICATIONS
+
+Build in-app notifications for:
+- Job deadline approaching.
+- New matching opportunity.
+- Application follow-up.
+- Interview reminder.
+- Employer submission status.
+- Report resolution.
+
+Do not promise browser notifications while the browser is closed unless a properly implemented background notification system supports it.
+
+Email notifications should be optional and use a properly configured email service.
+
+## 29. RESPONSIVE UI
+
+Desktop:
+- Professional sidebar.
+- Top header.
+- Search bar.
+- Content area.
+- Filter panel.
+- Dashboard cards.
+
+Mobile:
+- Compact header.
+- Mobile navigation.
+- Filter drawer.
+- Responsive job cards.
+- Touch-friendly forms.
+- Responsive charts.
+
+Support:
+- Small phones.
+- Large phones.
+- Tablets.
+- Laptops.
+- Desktop displays.
+
+## 30. PERFORMANCE
+
+Implement:
+- Lazy loading.
+- Pagination.
+- Search debouncing.
+- Database indexes.
+- Cached public data.
+- Image optimization.
+- Code splitting.
+- Error boundaries.
+- Retry functionality.
+- Efficient filtering.
+
+Avoid loading every job into the browser at once.
+
+Use server-side pagination through Supabase queries.
+
+## 31. TESTING
+
+Write automated tests for:
+
+- Job search.
+- Job filtering.
+- Location filtering.
+- Salary filtering.
+- Deadline validation.
+- Duplicate detection.
+- Candidate permissions.
+- Employer permissions.
+- Admin permissions.
+- RLS policies.
+- Resume parsing.
+- CV export.
+- Skill matching.
+- Application tracking.
+- Job moderation.
+- Expired listing detection.
+
+End-to-end tests:
+
+1. Visitor opens homepage.
+2. Visitor searches for a job.
+3. Visitor filters by district.
+4. Candidate registers.
+5. Candidate creates a profile.
+6. Candidate saves a job.
+7. Candidate adds an application.
+8. Candidate creates a CV.
+9. Candidate analyzes a resume locally.
+10. Employer submits a job.
+11. Job enters pending status.
+12. Administrator approves the job.
+13. Approved job appears in public search.
+14. User reports a suspicious listing.
+15. Administrator reviews the report.
+
+Verify mobile responsiveness.
+
+## 32. GITHUB PAGES DEPLOYMENT
+
+Repository:
+
+jobbridge-bd
+
+Frontend build:
+Vite.
+
+Configure the correct Vite base path:
+
+base: '/jobbridge-bd/'
+
+Create:
+
+.github/workflows/deploy.yml
+
+The workflow must:
+- Trigger on push to main.
+- Support manual deployment.
+- Install dependencies.
+- Run lint.
+- Run TypeScript checks.
+- Run tests.
+- Build the application.
+- Upload the dist directory.
+- Deploy to GitHub Pages.
+
+Use official GitHub Pages Actions.
+
+Configure:
+- Correct permissions.
+- Pages deployment environment.
+- Artifact upload.
+- Build validation.
+
+Use a tested routing strategy compatible with GitHub Pages, such as HashRouter, to avoid broken deep links.
+
+All assets must work under the repository subpath.
+
+The Supabase URL and publishable key may be supplied as public frontend configuration, but no secret credentials may enter the frontend bundle.
+
+Document the GitHub Pages limitations and keep the frontend portable to another free static hosting platform.
+
+## 33. PROJECT STRUCTURE
+
+Use a clean structure similar to:
+
+src/
+  app/
+  components/
+    common/
+    layout/
+    jobs/
+    employers/
+    candidates/
+    resume/
+    analytics/
+    admin/
+  pages/
+  hooks/
+  services/
+    supabase/
+    jobs/
+    sources/
+    resume/
+    analytics/
+  repositories/
+  schemas/
+  types/
+  utils/
+  data/
+    bangladesh-locations/
+    job-categories/
+    career-paths/
+  i18n/
+    en/
+    bn/
+  styles/
+
+supabase/
+  migrations/
+  seed.sql
+
+.github/
+  workflows/
+    deploy.yml
+
+tests/
+
+public/
+
+Do not place all logic in one file.
+
+## 34. DEVELOPMENT PHASES
+
+Implement the project in controlled stages.
+
+PHASE 1:
+- Create project.
+- Set up UI.
+- Create branding.
+- Create responsive navigation.
+- Set up React Router.
+- Set up Supabase.
+- Configure environment variables.
+
+PHASE 2:
+- Create database migrations.
+- Create RLS policies.
+- Implement authentication.
+- Implement candidate and employer profiles.
+
+PHASE 3:
+- Build homepage.
+- Build job explorer.
+- Build job detail pages.
+- Build location filters.
+- Build job categories.
+- Build official source directory.
+
+PHASE 4:
+- Implement employer job submission.
+- Implement admin moderation.
+- Implement approved job publishing.
+- Implement duplicate detection.
+- Implement expired job management.
+
+PHASE 5:
+- Build resume builder.
+- Implement PDF export.
+- Implement local resume parsing.
+- Implement resume analyzer.
+
+PHASE 6:
+- Build job matching.
+- Build application tracker.
+- Build career roadmap.
+- Build learning resource directory.
+
+PHASE 7:
+- Build salary and job market analytics.
+- Add remote job sources where permitted.
+- Add reporting and notifications.
+
+PHASE 8:
+- Security audit.
+- Test RLS.
+- Run automated tests.
+- Optimize performance.
+- Verify mobile layouts.
+- Configure GitHub Pages deployment.
+
+After each phase:
+- Run the app.
+- Test the new functionality.
+- Check browser console.
+- Fix errors.
+- Verify database permissions.
+- Confirm persistence.
+
+Do not continue with broken core functionality.
+
+## 35. REQUIRED DELIVERABLES
+
+Produce:
+
+1. Complete React application.
+2. Professional responsive homepage.
+3. Functional job explorer.
+4. Bangladesh location filters.
+5. Government job resource directory.
+6. Internship explorer.
+7. Remote job explorer.
+8. Employer dashboard.
+9. Candidate dashboard.
+10. Job submission and moderation system.
+11. Resume builder.
+12. Resume analyzer.
+13. Job-skill matching engine.
+14. Application tracker.
+15. Career roadmap.
+16. Salary and job analytics.
+17. Supabase database schema.
+18. Database migrations.
+19. RLS policies.
+20. Authentication.
+21. Data source registry.
+22. Reporting system.
+23. Automated tests.
+24. GitHub Actions deployment.
+25. Complete README.
+26. Installation instructions.
+27. Environment variable documentation.
+28. API source documentation.
+29. Security and privacy documentation.
+30. Deployment guide.
+
+## 36. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+- It runs locally.
+- The public job explorer works.
+- Search and filters work.
+- Bangladesh location selection works.
+- Authentication works.
+- Candidate permissions work.
+- Employer permissions work.
+- Admin moderation works.
+- RLS policies are tested.
+- Jobs are not published before approval.
+- CV creation works.
+- CV PDF export works.
+- Local resume analysis works.
+- Application tracking works.
+- Career matching is explainable.
+- Charts use actual database records.
+- External APIs show accurate source attribution.
+- API failures do not break the platform.
+- Mobile and desktop layouts work.
+- No secret key is exposed.
+- Production build succeeds.
+- GitHub Pages deployment works.
+
+## 37. FINAL EXECUTION INSTRUCTION
+
+Start by inspecting the current workspace.
+
+If no project exists, create the project from scratch.
+
+Before implementing every phase, explain the intended file structure and important architectural decisions briefly.
+
+Then implement the actual features.
+
+Do not stop after producing the homepage.
+
+Do not produce fake job listings.
+
+Do not build a fake login interface.
+
+Do not simulate database persistence.
+
+Use real Supabase integration for shared records.
+
+Use real, permitted public sources.
+
+If an external API requires credentials or has unsupported Bangladesh coverage, explain the limitation and implement a safe alternative.
+
+At the end, provide:
+- Completed features.
+- Incomplete features, if any.
+- Tests executed and their results.
+- Required Supabase setup.
+- GitHub repository setup.
+- GitHub Pages deployment instructions.
+- Known limitations.
+
+Build JobBridge BD as a trustworthy, practical, free-first Bangladesh career platform that real people can use.
+Skip to main content
+Untitled
+Gemini
+Paste December 29, 2026 - 11:59PM
+Gemini
+Canceled
+Permission denied. Please check your account permissions and project settings.
+There was an unexpected error. Finish what you were doing.
+Gemini Helium
+Ran for 10s
+
+Worked for 11s
+I don't see a previous request or any changes in progress—the project is still the blank starter template. Please let me know what app you'd like me to build and I'll get started right away.
+Use Arrow Up, Arrow Down, Home, and End to move between turns, Enter to jump to one, and Escape to return to the chat.
+Paste December 30, 2026 - 12:00AM
+text
+
+No file chosenNo file chosen
+

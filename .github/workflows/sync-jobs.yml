@@ -1,0 +1,36 @@
+name: Auto-Sync Live Public Job Feeds
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Runs automatically every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest open jobs and internships from free public APIs
+        run: node scripts/sync-public-feeds.mjs
+
+      - name: Commit updated live snapshot if changed
+        run: |
+          if git diff --quiet public/data/live-feeds.json; then
+            echo "No changes to live-feeds.json"
+          else
+            git config user.name "jobbridge-bd-bot"
+            git config user.email "actions@github.com"
+            git add public/data/live-feeds.json
+            git commit -m "chore: auto-sync live public jobs & internships snapshot"
+            git push
+          fi
