@@ -471,7 +471,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
       {toast && (
         <div
           role="status"
-          className={`no-print fixed bottom-5 right-5 z-50 rounded-lg border px-4 py-2.5 text-sm font-medium shadow-sm ${
+          className={`no-print fixed bottom-5 left-5 right-5 z-50 rounded-lg border px-4 py-2.5 text-sm font-medium shadow-sm sm:left-auto sm:max-w-md ${
             toast.type === 'success'
               ? 'border-emerald-200 bg-emerald-50 text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-200'
               : toast.type === 'error'
