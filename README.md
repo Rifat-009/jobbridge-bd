@@ -167,11 +167,11 @@ JobBridge BD aggregates **zero-cost, keyless public APIs/RSS feeds** and links o
 
 ```bash
 # 1. Clone your repository
-git clone https://github.com/<your-github-username>/jobbridge-bd.git
+git clone https://github.com/Rifat-009/jobbridge-bd.git
 cd jobbridge-bd
 
 # 2. Install dependencies
-npm install
+npm install --legacy-peer-deps
 
 # 3. (Optional) Refresh the live public feed snapshot locally
 npm run sync:feeds
