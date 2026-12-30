@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-30T05:55:48.786Z",
-  "totalJobs": 128,
-  "bangladeshEligibleCount": 128,
-  "internshipCount": 10,
+  "syncedAt": "2026-12-30T14:00:20.533Z",
+  "totalJobs": 130,
+  "bangladeshEligibleCount": 130,
+  "internshipCount": 11,
   "sourceCounts": {
-    "Himalayas (Bangladesh)": 12,
+    "Himalayas (Bangladesh)": 13,
     "Himalayas (Asia)": 20,
     "Himalayas (Internships)": 20,
     "Himalayas (Junior/Entry)": 20,
@@ -15,7 +15,7 @@
     "Himalayas (Finance)": 19,
     "Himalayas (Data)": 18,
     "Himalayas (Latest 1)": 20,
-    "Himalayas (Latest 2)": 6,
+    "Himalayas (Latest 2)": 18,
     "Jobicy (APAC)": 50,
     "Jobicy (Worldwide)": 4,
     "Jobicy (Dev Anywhere)": 0,
@@ -31,47 +31,332 @@
     "Remotive (Marketing)": 0,
     "Remotive (Design)": 0,
     "RemoteOK (Full)": 100,
-    "Arbeitnow (p1)": 27,
-    "Arbeitnow (p2)": 32,
-    "Arbeitnow (p3)": 25,
+    "Arbeitnow (p1)": 42,
+    "Arbeitnow (p2)": 24,
+    "Arbeitnow (p3)": 35,
     "We Work Remotely (100)": 96
   },
   "errors": [],
   "jobs": [
     {
-      "id": "himalayas_pp_companies_g2i-inc_jobs_science-expert-ai-research-project",
+      "id": "himalayas_mpanies_mytravaly-bangladesh-pvt-ltd_jobs_campus-ambassadors",
       "ownerId": "external_himalayas",
-      "companyName": "G2i Inc.",
-      "title": "Science Expert - AI Research Project",
-      "slug": "science-expert-ai-research-project",
-      "description": "About G2iWe are an AI engineering company based in Miami. We started in 2016. We help top AI labs, big companies, and startups find great engineers and build AI. Today, we have a network of more than 8,000 software engineers. We also run two well-known tech events in Miami: React Miami and AI Engineer Miami.\n\nAbout the roleToday's AI can answer a quick science question in seconds. What it still can't do is the long, careful work you do: build a model or a simulation, run it, check it against what's actually true in your field, find where it goes wrong, and fix it.\n\nA frontier AI lab needs problems like that to train its models, and somebody has to build them. That is the work. Most AI training work is annotation: you pick up a task someone else wrote and grade it. This is one step earlier. You write the task.\n\nWhat you'll do\n• Come up with original, realistic problems from your own field, ones a strong scientist or engineer would need real time to solve.\n\n• Build what's needed around each problem, including a working solution that proves it can be solved.\n\n• Define how to check the result, so only truly correct work passes and a shortcut or lucky guess doesn't.\n\n• Revise your tasks based on feedback from G2i reviewers until they meet the lab's quality bar.\n\nFields we're looking for\n• \nQuantum computing: algorithms, error correction, circuit simulation, hardware control.\n\n• \nComputational chemistry & materials: molecular dynamics, quantum chemistry and DFT, materials discovery.\n\n• \nWeather & climate: numerical weather prediction, climate modeling, data assimilation.\n\n• \nPhysics: computational physics, scientific simulation, condensed matter, optics.\n\n• \nBioinformatics: genomics pipelines, protein analysis, single-cell and transcriptomics.\n\n• \nChip design & EDA: RTL design, verification, physical design and timing.\n\nHow the process works\n• Apply here.\n\n• Join one of our short Info Sessions (20 minutes).\n\n• Complete a quick technical assessment (about 15 minutes).\n\n• Complete a short 3 to 4 day training, with reviewers to help you build your first task.\n\n• Start working on real tasks.\n\nRequirements\n• Deep, hands-on experience in one of the fields above, in research or industry.\n\n• Comfortable writing and reading code (for example Python, C++, Julia, Fortran, Verilog or the tools of your field).\n\n• You enjoy details and hard problems. No prior AI experience needed.\n\n• Your ideas and your words: no copied or AI-written tasks.\n\nPay and Flexibility\n• \nPaid in USD, per accepted task, not per hour: you'll see the rate and the terms in writing before you sign.\n\n• \nWork from home: the work is 100% remote, so you can do it from anywhere, with no commute.\n\n• \nFlexible hours: you set your own schedule and fit the work around your life (part-time friendly or full-time job).\n\nOriginally posted on Himalayas",
-      "categoryId": "it-software",
+      "companyName": "MyTravaly Bangladesh Pvt Ltd",
+      "title": "Campus Ambassadors",
+      "slug": "campus-ambassadors",
+      "description": "This is a remote position.\n\nRole: Campus Ambassador – Brand & Community\n\nProgram Duration: 1 Year\n\nLocation: Universities across Bangladesh\n\nEngagement: Part-time | Remote | Flexible\n\nReporting To: Marketing Team, MyTravaly\n\nAbout MyTravalyMyTravaly is a global TravelTech company building an integrated technological infrastructure that connects hotels, travelers, travel agents, creators, affiliates, and distribution partners within a single ecosystem.\n\nIts technology stack includes MyTravaly OTA, Hotel Business Centre (HBC), Unified PMS, StayConfirm, MT Gateway, and Swoovo. Together, these solutions support hotel onboarding, property and inventory management, direct and assisted bookings, reservation management, payment and settlement workflows, distribution, and customer acquisition.\n\nOn the supply side, MyTravaly helps hotels digitize operations, manage inventory and reservations, and access multiple booking channels. On the demand side, it generates and distributes bookings through travelers, agents, creators, offline channels, affiliates, and strategic partners.\n\nIn essence, MyTravaly is not only a hotel-booking platform; it is building a connected travel-technology infrastructure that manages the journey from hotel inventory and distribution to booking, reservation, payment, and guest experience.\n\nRequirementsKey Responsibilities\n• Represent and promote the MyTravaly brand within the university and relevant communities.\n\n• Develop student, traveler, club, society, and community-based customer networks.\n\n• Generate hotel reservations through the assigned MyTravaly platform/app.\n\n• Promote MyTravaly campaigns, offers, products, and travel services.\n\n• Participate in company campaigns, events, activations, and promotional activities.\n\n• Support distribution of approved PR and communication materials.\n\n• Provide regular market feedback and activity updates to the MyTravaly Marketing Team.\n\n• Maintain professional brand communication and conduct throughout the program.\n\nRequirements: \n\n• Currently enrolled university students, preferably in their 2nd, 3rd, or 4th year.\n\n• Candidates should have good communication and networking abilities, an active university/community presence, interest in travel and technology, and the ability to work independently with flexible hours.\n\nBenefitsWhat You Get\n• \nCommission-based regular earning opportunity for successful bookings, with eligible commissions available for encashment.\n\n• Flexible, remote engagement alongside university studies.\n\n• Performance-based opportunities for free domestic or international travel.\n\n• Participation in MyTravaly events, campaigns, and industry activities.\n\n• Exposure to the operations and infrastructure of a global TravelTech ecosystem.\n\n• Opportunities to learn about travel technology, hospitality, digital distribution, reservations, and customer acquisition.\n\n• Performance-based opportunities to visit operations across Bangladesh and potentially the Bengaluru, India head office.\n\n• Outstanding performers may be considered for internship or full-time employment opportunities at MyTravaly.\n\nOriginally posted on Himalayas",
+      "categoryId": "sales-marketing",
       "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Worldwide",
+      "locationDivision": "Dhaka",
+      "locationDistrict": "Bangladesh",
       "salaryMin": 0,
       "salaryMax": 0,
       "salaryCurrency": "USD",
       "salaryPeriod": "yearly",
       "isPaid": "undisclosed",
+      "jobType": "part-time",
+      "workMode": "remote",
+      "experienceLevel": "entry-level",
+      "skills": [
+        "Campus-Ambassador",
+        "Brand-Ambassador",
+        "Community-Marketing-Ambassador",
+        "Marketing-Ambassador",
+        "Marketing"
+      ],
+      "applicationUrl": "https://himalayas.app/companies/mytravaly-bangladesh-pvt-ltd/jobs/campus-ambassadors?utm_source=api",
+      "sourceName": "Himalayas",
+      "sourceUrl": "https://himalayas.app",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Bangladesh eligible",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_0_SeniorCybersecurityEngin",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior Cybersecurity Engineer",
+      "slug": "senior-cybersecurity-engineer",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h4><strong>The Role:</strong></h4>\n<p>&nbsp;</p>\n<p>On behalf of our client, we are seeking a <strong>Senior Cybersecurity Engineer</strong> to design, implement, and strengthen security controls across cloud infrastructure, networks, identities, and enterprise applications.</p>\n<p>In this hands-on technical role, you will serve as a key security anchor—proactively identifying architectural vulnerabilities, hardening production environments, automating threat detection and response, and guiding engineering teams on secure-by-design practices. You will bridge defensive operations and security architecture to measurably reduce organizational cyber risk while enabling fast, reliable business delivery.</p>\n<p>&nbsp;</p>\n<h4><strong>What we’re looking for:</strong></h4>\n<p>&nbsp;</p>\n<ul>\n<li>5+ years of hands-on experience in cybersecurity engineering, infrastructure security, cloud security, or senior security operations.</li>\n<li>Strong practical expertise securing major cloud platforms (AWS, Azure, or GCP) and enterprise identity providers (e.g., Microsoft Entra ID, Okta), including IAM hardening, MFA, and conditional access.</li>\n<li>Solid hands-on experience working with SIEM, EDR/XDR, and vulnerability management platforms (e.g., Splunk, Microsoft Sentinel, CrowdStrike, Defender XDR, Qualys, or Tenable).</li>\n<li>Deep understanding of TCP/IP networking, firewalls, VPNs/ZTNA, TLS/PKI, and Linux/Windows operating system hardening.</li>\n<li>Proficiency in at least one scripting language (Python, PowerShell, or Bash) to automate security tasks, parse logs, and integrate security APIs.</li>\n<li>Clear, pragmatic communicator capable of translating technical security risks into actionable priorities for both engineering teams and non-technical stakeholders.</li>\n<li>Located in CET timezone (+/- 3 hours), we are unable to consider applications from candidates in other time zones.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Nice-to-Have Skills:</strong></h4>\n<p>&nbsp;</p>\n<ul>\n<li>Experience securing containerized workloads and Kubernetes clusters.</li>\n<li>Familiarity with Infrastructure-as-Code (Terraform, CloudFormation) and CI/CD security tooling (SAST/DAST/SCA).</li>\n<li>Hands-on experience with penetration testing, purple-team exercises, or offensive security assessments.</li>\n<li>Relevant industry certifications such as CISSP, CISM, AWS Certified Security – Specialty, AZ-500, or OSCP.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<p>&nbsp;</p>\n<ul>\n<li>Design and enforce baseline security controls, zero-trust principles, network segmentation, and least-privilege identity/access policies (IAM) across cloud and hybrid environments.</li>\n<li>Build and tune detection rules across SIEM and EDR/XDR platforms; lead technical triage, containment, forensic investigation, and root-cause remediation during high-severity security incidents.</li>\n<li>Own vulnerability discovery, risk-based prioritization, and end-to-end remediation tracking across servers, endpoints, containers, and cloud workloads.</li>\n<li>Partner with software and platform engineers to embed security reviews, threat modeling, secrets management, and automated security checks into CI/C",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
       "jobType": "full-time",
       "workMode": "remote",
       "experienceLevel": "senior",
       "skills": [
-        "Science-Expert",
-        "AI-Research-Science",
-        "Scientific-AI-Specialist",
-        "AI-For-Scientific-Research",
-        "Research-AI-Scientist",
-        "AI-Science",
-        "AI-For-Science",
-        "AI-Scientist",
-        "AI-Research-Scientist",
-        "AI-Research"
+        "All Other Remote"
       ],
-      "applicationUrl": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api",
-      "sourceName": "Himalayas",
-      "sourceUrl": "https://himalayas.app",
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_1_SeniorDevSecOpsEngineerC",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
+      "slug": "senior-devsecops-engineer-cloud-application-security-",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h4><strong>The Role:</strong></h4>\n<p>&nbsp;</p>\n<p>On behalf of our client, we are looking for a <strong>Senior DevSecOps Engineer</strong> to embed automated security controls directly into their software development lifecycle (SDLC) and cloud infrastructure.</p>\n<p>In this role, you will bridge the gap between development, operations, and security—building frictionless CI/CD guardrails, automating static/dynamic security testing, and strengthening centralized security observability. You will take ownership of core security tooling—including <strong>SonarQube</strong> for code quality and static analysis, and <strong>Splunk</strong> for security logging, threat detection, and compliance telemetry—ensuring the client's engineering teams ship fast without compromising security.</p>\n<p>&nbsp;</p>\n<h4><strong>What we’re looking for:</strong></h4>\n<p>&nbsp;</p>\n<ul>\n<li>5+ years of experience in DevSecOps, Cloud Security, or Platform Engineering, with proven success embedding automated security controls into CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins, or Azure DevOps).</li>\n<li>Direct experience deploying, administering, and tuning <strong>SonarQube</strong> (or comparable SAST/code-quality tools) and building actionable security detections/dashboards in <strong>Splunk</strong>.</li>\n<li>Strong hands-on experience securing cloud environments (AWS preferred, or strong cloud-agnostic fundamentals across GCP/Azure) using Infrastructure-as-Code (Terraform, CloudFormation, or Pulumi).</li>\n<li>Practical experience securing Docker containers and Kubernetes environments, including image vulnerability scanning and secrets management (e.g., HashiCorp Vault, AWS Secrets Manager).</li>\n<li>Proficiency in at least one scripting or programming language (Python, Go, or Bash) to build custom security tooling, API integrations, and automated remediation workflows.</li>\n<li>Strong communication skills with a pragmatic approach to risk—able to translate raw vulnerability data into prioritized, developer-friendly fixes.</li>\n<li>Located in CET timezone (+/- 3 hours), we are unable to consider applications from candidates in other time zones.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Nice-to-Have Skills:</strong></h4>\n<p>&nbsp;</p>\n<ul>\n<li>Experience with additional AppSec and cloud security platforms (e.g., Snyk, Checkmarx, Prisma Cloud, Wiz, or Trivy).</li>\n<li>Familiarity with compliance and security frameworks such as SOC 2, ISO 27001, OWASP Top 10, and CIS Benchmarks.</li>\n<li>Relevant certifications such as AWS Certified Security – Specialty, Certified Kubernetes Security Specialist (CKS), or CISSP.</li>\n<li>Experience supporting security incident response, forensic log analysis, and purple-team exercises.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<p>&nbsp;</p>\n<ul>\n<li>Design, build, and maintain automated security gates across CI/CD workflows (SAST, DAST, SCA, container scanning, and secrets detection) to catch vulnerabilities early without slowing down developer velocity.</li>\n<li>Own the configuration, rule-set tuning, quality gates, and enterprise integration of <strong>SonarQube</strong> across engineering repositories; partner with dev",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "All Other Remote"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_2_SeniorMicrosoftDynamics3",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior Microsoft Dynamics 365 Developer",
+      "slug": "senior-microsoft-dynamics-365-developer",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h4><strong>The Role:</strong></h4>\n<p>&nbsp;</p>\n<p>We are looking for an expert&nbsp;Senior D365 Developer&nbsp;to act as a technical architect and lead developer across an enterprise Microsoft ecosystem for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.</p>\n<p>&nbsp;</p>\n<h4><strong>What we’re looking for:</strong></h4>\n<ul>\n<li>5+ years of hands-on experience in the technical development of Microsoft Dynamics 365 modules.</li>\n<li>Strong proficiency in the Microsoft development stack—including X++, C#, .NET, and JavaScript/TypeScript.</li>\n<li>Deep understanding of the Dataverse environment, relational database design, and complex SQL/OData queries.</li>\n<li>Extensive experience building and consuming REST/SOAP APIs and managing Data Entities.</li>\n<li>Proven experience with Azure-hosted services and their interaction with the Dynamics 365 environment.</li>\n<li>Relevant Microsoft certifications (e.g., PL-400, MB-500, or MB-400) are highly valued.</li>\n<li>Intermediate-advanced English level.</li>\n<li>Located in CET timezone (+/- 3 hours), we are unable to consider applications from candidates in other time zones.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<ul>\n<li>Lead the technical design and deployment of end-to-end solutions within the Dynamics 365 ecosystem.</li>\n<li>Develop and maintain high-quality customizations (using X++ or C#/.NET) following \"Clean Core\" principles to ensure easy upgrades and maintainability.</li>\n<li>Leverage Power Apps (Canvas &amp; Model-Driven), Power Automate, and Dataverse to create low-code/pro-code hybrid solutions.</li>\n<li>Architect and build secure integrations between D365 and external systems using Azure Integration Services (Logic Apps, Service Bus, Azure Functions, and API Management).</li>\n<li>Implement and extend Microsoft Copilot and AI-driven features to enhance business processes and data intelligence.</li>\n<li>Oversee the Application Lifecycle Management (ALM) process using Azure DevOps, ensuring rigorous version control and automated deployment pipelines.</li>\n</ul>\n</div>\n<h4><strong><br><br>What we offer:<br></strong></h4>\n<div><strong>Get paid, not played</strong></div>\n<div>No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.<br><br></div>\n<div><strong><br>Predictable project hours</strong></div>\n<div>Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.<br><br></div>\n<div><br><strong>Flex days, so you can recharge</strong></div>\n<div>Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.<br><br></div>\n<div><br><strong>Career-accelerating positions at cutting-edge companies</strong></div>\n<div>Discover exclusive long-term remote positions at the world's most exciting companies.<br><br></div>\n<div><br><strong>Hand-picked opportunities just for you</strong></div>\n<div>Skip the typical recruitment roadblocks and biases with personally matched positions.<br><br></div>\n<div><br><strong>One seamless process, multiple opportunities</strong></div>\n<d",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "All Other Remote"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-dynamics-365-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_3_SeniorBackendDeveloperPy",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior Backend Developer (Python)",
+      "slug": "senior-backend-developer-python-",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<h3><strong>The Role:</strong></h3>\n<p>&nbsp;</p>\n<p>We are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.</p>\n<p>&nbsp;</p>\n<h4><strong>What we are looking for:</strong></h4>\n<ul>\n<li>\n<p>5+ years of experience building products with Python and Django.</p>\n</li>\n<li>\n<p>High proficiency in SQL with experience using databases like PostgreSQL.</p>\n</li>\n<li>\n<p>Experience scaling cloud infrastructures with Docker or Kubernetes is a plus.</p>\n</li>\n<li>\n<p>Experience managing cloud infrastructures, specifically AWS or GCP.</p>\n</li>\n<li>\n<p>You follow the best practices and conventions.</p>\n</li>\n<li>\n<p>Relevant experience in CI/CD and related tools.</p>\n</li>\n<li>\n<p>Ability to work with minimal supervision.</p>\n</li>\n<li>\n<p>Intermediate-advanced English level.</p>\n</li>\n<li>\n<p>You can communicate well with both technical and non-technical clients.</p>\n</li>\n<li>\n<p>Time zone: CET (+/- 3 hours). We are unable to consider applications from candidates in other time zones.</p>\n</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<ul>\n<li>\n<p>Ability to build libraries and frameworks of reusable efficient code.</p>\n</li>\n<li>\n<p>Competence in designing and implementing low-latency, stable and performing applications.</p>\n</li>\n<li>\n<p>Capacity to effectively collaborate with other team members and stakeholders remotely.</p>\n</li>\n<li>\n<p>Ability to implement data protection systems.</p>\n</li>\n<li>\n<p>Competence in data storage solutions.</p>\n</li>\n</ul>\n<div>&nbsp;</div>\n<div>&nbsp;</div>\n<h4><strong>What we offer:<br></strong></h4>\n<div>&nbsp;</div>\n<div><strong>Get paid, not played</strong></div>\n<div>No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.<br><br></div>\n<div><strong><br>Predictable project hours</strong></div>\n<div>Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.<br><br></div>\n<div><br><strong>Flex days, so you can recharge</strong></div>\n<div>Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.<br><br></div>\n<div><br><strong>Career-accelerating positions at cutting-edge companies</strong></div>\n<div>Discover exclusive long-term remote positions at the world's most exciting companies.<br><br></div>\n<div><br><strong>Hand-picked opportunities just for you</strong></div>\n<div>Skip the typical recruitment roadblocks and biases with personally matched positions.<br><br></div>\n<div><br><strong>One seamless process, multiple opportunities</strong></div>\n<div>A one-time contracting process for endless opportunities, with no extra assessments.<br><br></div>\n<div><br><strong>Compensation</strong></div>\n<div>Enjoy the same pay, every month with positions landed through Proxify.</div>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs\">https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-develop",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "Back-End Programming"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_4_SeniorDevOpsEngineerAzur",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior DevOps Engineer (Azure)",
+      "slug": "senior-devops-engineer-azure-",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h3>The Role:</h3>\n<p>We are looking for a Senior Azure DevOps Engineer for one of our clients who would be responsible for ensuring the reliability, security, and scalability of Azure-based systems. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.</p>\n<h4><strong>&nbsp;</strong></h4>\n<h4>What we are looking for:</h4>\n<ul>\n<li>\n<p>5+ years of proven experience as a DevOps Engineer with a strong focus on Azure.</p>\n</li>\n<li>\n<p>In-depth knowledge of Azure services and architecture, including Azure VMs, Azure App Service, Azure Functions, and more.</p>\n</li>\n<li>\n<p>Proficiency in scripting languages (e.g., PowerShell, Bash) and automation tools.</p>\n</li>\n<li>\n<p>Experience with containerization and orchestration tools (Docker, Kubernetes, AKS).</p>\n</li>\n<li>\n<p>Familiarity with Infrastructure as Code (IaC) principles and tools (ARM templates, Terraform).</p>\n</li>\n<li>\n<p>Experience with version control systems (e.g., Git) and agile development methodologies.</p>\n</li>\n<li>\n<p>Strong problem-solving skills and attention to detail.</p>\n</li>\n<li>\n<p>Excellent communication and teamwork skills.</p>\n</li>\n<li>Located in the CET timezone (+/- 3 hours), we are unable to consider applications from candidates in other time zones.</li>\n</ul>\n<p>&nbsp;</p>\n<h4>Nice-to-have:</h4>\n<ul>\n<li>\n<p>Azure certifications (e.g., Azure DevOps Engineer Expert) are a plus.</p>\n</li>\n</ul>\n<p>&nbsp;</p>\n<h4>Responsibilities:</h4>\n<ul>\n<li>\n<p>Design, implement, and manage scalable and highly available cloud infrastructure on Microsoft Azure.</p>\n</li>\n<li>\n<p>Develop and maintain automation scripts using tools such as Azure Resource Manager (ARM) templates, Terraform, and scripting languages (e.g., PowerShell, Bash) to automate infrastructure provisioning and configuration.</p>\n</li>\n<li>\n<p>Establish and optimise CI/CD pipelines using Azure DevOps, GitHub Actions, and other relevant tools to automate software deployment.</p>\n</li>\n<li>\n<p>Implement and manage containerized applications using Azure Kubernetes Service (AKS) and orchestrate containers using Docker and Kubernetes.</p>\n</li>\n<li>\n<p>Implement Infrastructure as Code principles to define and manage infrastructure resources.</p>\n</li>\n<li>\n<p>Set up monitoring and logging solutions using Azure Monitor, Azure Log Analytics, and other relevant tools to ensure the health and performance of Azure resources.</p>\n</li>\n<li>\n<p>Implement security measures and best practices for Azure resources, ensuring a secure and compliant infrastructure.</p>\n</li>\n<li>\n<p>Collaborate with development, operations, and security teams to understand requirements and implement effective cloud solutions.</p>\n</li>\n<li>\n<p>Develop and maintain disaster recovery plans and ensure the resilience of Azure-based systems.</p>\n</li>\n<li>\n<p>Identify and address performance bottlenecks, optimise Azure resources, and implement best practices for efficiency.</p>\n</li>\n<li>\n<p>Create and maintain technical documentation for Azure infrastructure, deployment processes, and best practices.</p>\n</li>\n<li>\n<p>Provide guidance and mentorship to junior DevOps engineers a",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "DevOps and Sysadmin"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_5_SeniorSnowflakeDeveloper",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior Snowflake Developer (Data Architect)",
+      "slug": "senior-snowflake-developer-data-architect-",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h4><strong>The Role:</strong></h4>\n<p>&nbsp;</p>\n<p>We are looking for a Senior Snowflake Developer to lead the architecture and optimization of a cloud data platform for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.</p>\n<p>&nbsp;</p>\n<h4><strong>What we’re looking for:</strong></h4>\n<ul>\n<li>5+ years of hands-on experience in data warehousing, with at least 3 years focused specifically on Snowflake.</li>\n<li>High proficiency in SQL and Python (specifically for Snowpark or data processing).</li>\n<li>Expert knowledge of dbt for transformation and modeling.</li>\n<li>Strong experience with at least one major cloud provider (AWS, Azure, or GCP) and their native data services (e.g., S3, Lambda, Azure Data Factory).</li>\n<li>Deep understanding of Star/Snowflake schemas, Data Vault 2.0, and dimensional modeling.</li>\n<li>Experience with Git-based workflows, CI/CD for data pipelines, and infrastructure as code (Terraform).</li>\n<li>Intermediate-advanced English level.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<ul>\n<li>Design and implement scalable, secure, and robust data warehouse solutions using the Snowflake Cloud Data Platform.</li>\n<li>Optimize complex SQL queries, clustering keys, and virtual warehouse configurations to minimize latency and maximize cost-efficiency.</li>\n<li>Build automated, near real-time data ingestion pipelines using Snowpipe, Stream &amp; Task, and Dynamic Tables.</li>\n<li>Transition traditional SQL-only logic into modern Snowpark (Python/Java) workflows to support complex data transformations and machine learning readiness.</li>\n<li>Implement fine-grained access control (RBAC), data masking, and governance policies using Snowflake Horizon.</li>\n<li>Integrate Snowflake with modern data stack tools like dbt (Data Build Tool), Airflow, and Fivetran.</li>\n</ul>\n</div>\n<h4>&nbsp;</h4>\n<h4><strong>What we offer:<br></strong></h4>\n<div><strong>Get paid, not played</strong></div>\n<div>No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.<br><br></div>\n<div><strong><br>Predictable project hours</strong></div>\n<div>Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.<br><br></div>\n<div><br><strong>Flex days, so you can recharge</strong></div>\n<div>Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.<br><br></div>\n<div><br><strong>Career-accelerating positions at cutting-edge companies</strong></div>\n<div>Discover exclusive long-term remote positions at the world's most exciting companies.<br><br></div>\n<div><br><strong>Hand-picked opportunities just for you</strong></div>\n<div>Skip the typical recruitment roadblocks and biases with personally matched positions.<br><br></div>\n<div><br><strong>One seamless process, multiple opportunities</strong></div>\n<div>A one-time contracting process for endless opportunities, with no extra assessments.<br><br></div>\n<div><br><strong>Compensation</strong></div>\n<div>Enjoy the same pay, every month with positions landed through Proxify.</div>\n\n<p><s",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "All Other Remote"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-snowflake-developer-data-architect?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_6_SeniorDataEngineerPySpar",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
+      "slug": "senior-data-engineer-pyspark-cloud-data-platforms-",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h4><strong>The Role:</strong></h4>\n<p>&nbsp;</p>\n<p>On behalf of our client, we are seeking a <strong>Senior Data Engineer</strong> with deep expertise in <strong>PySpark</strong> to design, build, and optimize large-scale distributed data pipelines and modern cloud data architectures.</p>\n<p>In this hands-on technical role, you will take ownership of end-to-end data ingestion, transformation, and modeling workflows—turning high-volume, complex datasets into reliable, analytics- and AI-ready data products. You will partner closely with data scientists, analytics engineers, and platform teams to improve pipeline performance, enforce data quality standards, and scale the client’s data infrastructure cleanly.</p>\n<p>&nbsp;</p>\n<h4><strong>What we’re looking for:</strong></h4>\n<ul>\n<li>\n<p>5+ years of production data engineering experience building and operating large-scale data pipelines in cloud environments.</p>\n</li>\n<li>\n<p>Extensive hands-on experience writing clean, modular <strong>PySpark</strong> and Spark SQL, with strong practical knowledge of Spark internals and query/cluster performance tuning.</p>\n</li>\n<li>\n<p>Advanced proficiency in Python (data structures, OOP, testing frameworks) and complex SQL query optimization.</p>\n</li>\n<li>\n<p>Hands-on experience with cloud data platforms—such as <strong>Databricks</strong>, AWS (Glue, EMR, S3, Redshift), Azure (Synapse, Data Factory, ADLS), or GCP (BigQuery, Dataproc)—and open table formats (Delta Lake, Iceberg, or Hudi).</p>\n</li>\n<li>\n<p>Practical experience with workflow orchestration tools (Apache Airflow, Prefect, or Dagster), Docker, and CI/CD automation (GitHub Actions, GitLab CI, or Azure DevOps).</p>\n</li>\n<li>\n<p>Strong analytical problem-solver who communicates trade-offs clearly and takes end-to-end ownership of production reliability.</p>\n</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Nice-to-Have:</strong></h4>\n<ul>\n<li>\n<p>Experience with real-time streaming technologies such as Apache Kafka, Spark Structured Streaming, or Kinesis.</p>\n</li>\n<li>\n<p>Familiarity with Infrastructure-as-Code (Terraform) and Kubernetes.</p>\n</li>\n<li>\n<p>Experience supporting data pipelines for machine learning, feature stores, or LLM/RAG workloads.</p>\n</li>\n<li>\n<p>Knowledge of dbt (data build tool) for downstream analytics transformations.</p>\n</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<ul>\n<li>\n<p>Design, develop, and maintain high-throughput batch and streaming ETL/ELT pipelines using <strong>PySpark</strong> and Apache Spark.</p>\n</li>\n<li>\n<p>Diagnose and resolve Spark bottlenecks—optimizing partitioning strategies, shuffle behavior, memory allocation, caching, and file formats (Parquet, Delta Lake, Apache Iceberg).</p>\n</li>\n<li>\n<p>Architect clean, scalable data models (e.g., Medallion architecture, dimensional modeling) across modern cloud data lakes and warehouses.</p>\n</li>\n<li>\n<p>Implement automated data validation checks, schema enforcement, lineage tracking, and proactive pipeline monitoring to ensure high reliability and trust.</p>\n</li>\n<li>\n<p>Build automated, idempotent scheduling workflows (e.g., Airflow, Dagster, Databricks Workflows) and enforce software engineering be",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "All Other Remote"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_7_SeniorMicrosoftPowerBIDe",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior Microsoft Power BI Developer",
+      "slug": "senior-microsoft-power-bi-developer",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<h4><strong>The Role:</strong></h4>\n<div>&nbsp;</div>\n<div>We are looking for a Senior Microsoft Power BI developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products and growth features.&nbsp;<br><br></div>\n<div>&nbsp;</div>\n<h4><strong>What we are looking for:</strong></h4>\n<ul>\n<li>Background with BI tools and systems such as Power BI, Tableau, and SAP</li>\n<li>Prior experience in data-related tasks</li>\n<li>Understanding of the Microsoft BI Stack</li>\n<li>Mastery in data analytics</li>\n<li>Proficiency in software development</li>\n<li>Familiarity with MS SQL Server BI Stack tools and technologies, such as SSRS and T-SQL, Power Query, MDX, PowerBI, and DAX</li>\n<li>Analytical thinking for converting data into relevant reports and graphics</li>\n<li>Ability to handle row-level data security</li>\n<li>Knowledge of Power BI application security layer models</li>\n<li>Ability to run DAX queries on Power BI desktop</li>\n<li>Proficiency in doing advanced-level computations on the data set</li>\n<li>Excellent communication skills are required to communicate needs with clients and internal teams successfully</li>\n<li>Located in the CET timezone (+/- 3 hours), we are unable to consider applications from candidates in other time zones.</li>\n</ul>\n<h4><strong><br>Responsibilities:<br></strong></h4>\n<ul>\n<li>Convert business needs into technical specifications and establish a timetable for job completion</li>\n<li>Create, test, and deploy Power BI scripts, as well as execute efficient deep analysis</li>\n<li>Use Power BI to run DAX queries and functions</li>\n<li>Create charts and data documentation with explanations of algorithms, parameters, models, and relationships</li>\n<li>Construct a data warehouse</li>\n<li>Use SQL queries to get the best results</li>\n<li>Make technological adjustments to current BI systems to improve their performance</li>\n<li>Analyse current ETL procedures to define and create new systems<br><br></li>\n</ul>\n<div>&nbsp;</div>\n<div>&nbsp;</div>\n<h4><strong>What we offer:</strong></h4>\n<div>&nbsp;</div>\n<div><strong>Get paid, not played</strong></div>\n<div>No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.</div>\n<div>&nbsp;</div>\n<div><strong>Predictable project hours</strong></div>\n<div>Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.</div>\n<div>&nbsp;</div>\n<div><strong>Flex days, so you can recharge</strong></div>\n<div>Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.</div>\n<div>&nbsp;</div>\n<div><strong>Career-accelerating positions at cutting-edge companies</strong></div>\n<div>Discover exclusive long-term remote positions at the world's most exciting companies.</div>\n<div>&nbsp;</div>\n<div><strong>Hand-picked opportunities, just for you</strong></div>\n<div>Skip the typical recruitment roadblocks and biases with personally matched positions.</div>\n<div>&nbsp;</div>\n<div><strong>One seamless process, multiple opportunities</strong></div>\n<div>A one-time contracting process for endless opportunities, with no ext",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "All Other Remote"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_8_SeniorMachineLearningEng",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior Machine Learning Engineer",
+      "slug": "senior-machine-learning-engineer",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h4><strong>The Role:</strong></h4>\n<p>We are looking for a Senior ML engineer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products and growth features.</p>\n<p>&nbsp;</p>\n<h4><strong>What we are looking for:</strong></h4>\n<ul>\n<li>Proven experience in developing machine learning models</li>\n<li>Strong analytical and problem solving skills</li>\n<li>Experience with programming languages such as Python, R, and Java</li>\n<li>Experience with machine learning frameworks such as TensorFlow and Keras</li>\n<li>Knowledge of data mining, statistics and data analysis</li>\n<li>Familiarity with databases and data warehouses</li>\n<li>Excellent communication and interpersonal skills</li>\n<li>Located in CET timezone (+/- 3 hours), we are unable to consider applications from candidates in other time zones.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<ul>\n<li>Design scalable and reliable data pipelines for production and monitor models</li>\n<li>Develop classification and prediction algorithms to detect new market conditions in real-time</li>\n<li>Identify, research, and analyze new data sources to improve model accuracy</li>\n<li>Work cross-functionally with optimization engineers, traders, market analysts, and software engineers to continuously improve performance</li>\n<li>Develop production code to run locally and in the cloud - debug and tune production systems</li>\n</ul>\n</div>\n<div>&nbsp;</div>\n<div>&nbsp;</div>\n<h4><strong>What we offer:</strong></h4>\n<div>&nbsp;</div>\n<div><strong>Get paid, not played</strong></div>\n<div>No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.</div>\n<div>&nbsp;</div>\n<div><strong>Predictable project hours</strong></div>\n<div>Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.</div>\n<div>&nbsp;</div>\n<div><strong>Flex days, so you can recharge</strong></div>\n<div>Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.</div>\n<div>&nbsp;</div>\n<div><strong>Career-accelerating positions at cutting-edge companies</strong></div>\n<div>Discover exclusive long-term remote positions at the world's most exciting companies.</div>\n<div>&nbsp;</div>\n<div><strong>Hand-picked opportunities, just for you</strong></div>\n<div>Skip the typical recruitment roadblocks and biases with personally matched positions.</div>\n<div>&nbsp;</div>\n<div><strong>One seamless process, multiple opportunities</strong></div>\n<div>A one-time contracting process for endless opportunities, with no extra assessments.</div>\n<div>&nbsp;</div>\n<div><strong>Compensation</strong></div>\n<div>Enjoy the same pay, every month with positions landed through Proxify.</div>\n<div>&nbsp;</div>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs\">https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-j",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "All Other Remote"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_9_SeniordbtDeveloperAnalyt",
+      "ownerId": "external_wwr",
+      "companyName": "Proxify AB",
+      "title": "Senior dbt Developer (Analytics Engineer)",
+      "slug": "senior-dbt-developer-analytics-engineer-",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0084/0935/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Sweden\n    <br /><strong>URL:</strong> <a href=\"http://career.proxify.io\">http://career.proxify.io</a>\n</p>\n\n<div>\n<h4><strong>The Role:</strong></h4>\n<p>We are looking for a Senior dbt Developer to lead the transformation of our clients' raw enterprise data into clean, high-performance, business-ready data models. In this role, you will own our clients' dbt architecture, standardizing how data is modeled, tested, documented, and deployed across their entire cloud data warehouse.</p>\n<p>This role requires an engineer who treats analytics code like software: using version control, writing automated tests, optimizing warehouse compute costs, and implementing continuous integration (CI) pipelines. You will transform complex pipelines into dry, modular data environments that enable fast, accurate business decision-making.</p>\n<p>&nbsp;</p>\n<h4><strong>What we are looking for:</strong></h4>\n<ul>\n<li>3+ years of deep, hands-on production experience architecting complex dbt Core or dbt Cloud projects.</li>\n<li>Master-level proficiency in writing highly complex, optimized, and readable SQL. Deep understanding of dimensional modeling (Kimball methodology), Data Vault 2.0, or wide-table strategies for analytics.</li>\n<li>Proven track record in configuring and managing large datasets within modern platforms like Snowflake, Google BigQuery, or Databricks.</li>\n<li>Strong version control experience using Git and setting up automated CI/CD workflows (e.g., Slim CI via GitHub Actions or GitLab CI) to test data changes before production deployment.</li>\n<li>Experience extending dbt functionality using Jinja templating, writing custom macros, and implementing standard packages (such as dbt_utils, dbt_expectations, or codegen).</li>\n<li>Proficiency in Python for writing advanced dbt extensions, orchestrating custom scripts, or building data extraction workflows.</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Nice-to-Have:</strong></h4>\n<ul>\n<li>Official dbt Certified Developer credential.</li>\n<li>Experience with data orchestrators like Apache Airflow, Prefect, or Dagster.</li>\n<li>Knowledge of data quality and observability platforms (e.g., Monte Carlo, Great Expectations, or Elementary).</li>\n<li>Experience managing dbt Semantic Layer or building metrics definitions for self-service BI environments (like Looker, Tableau, or Lightdash).</li>\n</ul>\n<p>&nbsp;</p>\n<h4><strong>Responsibilities:</strong></h4>\n<ul>\n<li>Architect, optimize, and maintain scalable dbt models (Sources, Staging, Marts) that cleanly map raw source data to final analytical layers.</li>\n<li>Profile and optimize slow-running dbt models by tuning materialization strategies (Incremental models, Ephemeral layers, Cluster keys, and Partitioning).</li>\n<li>Establish strict data quality testing frameworks within dbt to catch data anomalies, schema drifts, and edge cases before they reach downstream business applications.</li>\n<li>Maintain high-quality dbt documentation and comprehensive lineage graphs, making data structures discoverable and clear for downstream business analysts.</li>\n<li>Run peer code reviews, establishing structural conventions for model naming, project organization, and compute cost control across the data team.</li>\n</ul>\n</div>\n<h4><strong><br>What we offer:</strong></h4>\n<div><strong>Get paid, not played</stron",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "All Other Remote"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
       "status": "approved",
       "verificationStatus": "source-confirmed",
       "isExternal": true,
@@ -119,36 +404,7 @@
       "updatedAt": "2026-12-29"
     },
     {
-      "id": "wwr_18_LiveShowProducerRemoteCa",
-      "ownerId": "external_wwr",
-      "companyName": "Turtles",
-      "title": "Live Show Producer (Remote - Canada)",
-      "slug": "live-show-producer-remote-canada-",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/4081/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> New York\n    <br /><strong>URL:</strong> <a href=\"https://www.turtles.com/\">https://www.turtles.com/</a>\n</p>\n\n<h2><strong>Live Show Producer</strong></h2>\n<hr>\n<p>&nbsp;</p>\n<p><strong>Run our live shopping shows from behind the scenes and make every one of them great.</strong></p>\n<p>Remote (Canada) · full-time · Turtles Live<br>Location: Remote Canada<br>Compensation: CA$6,250/month</p>\n<p><strong>We're looking to fill this role immediately, so please apply ASAP!</strong></p>\n<h2><strong>About the role</strong></h2>\n<p>We are a small team with a big business! Every day, Turtles Live puts on live shopping shows, and our Live Show Producers are the ones who make them run. As a member of this team, you'll be the person behind the scenes of each show: choosing what goes up next, keeping the chat fun, and making sure the host has everything they need.</p>\n<p>Successful applicants begin with a remote training period, followed by ongoing remote work. This is a 5-day-per-week position with shifts that may fall Monday through Sunday and include evening work. We are looking for highly motivated people who are capable of independent work and can stay calm and focused while a show is live.</p>\n<h2>About the team</h2>\n<p>At Turtles, our mission is to make online shopping more fun and more rewarding, and we're growing fast. We run live auctions every day for premium products from leading brands, giving shoppers the chance to win at a great price, and we back it all up with customer support that puts people first. Turtles is more than just an auction site; it's a platform where shoppers can win real products, get genuinely great deals, and have a good time doing it.</p>\n<p>Now, we're looking for a Live Show Producer to join our team remotely in Canada, to help us continue building something truly special, as we expand into new markets and products. This role is remote, meaning you can work from anywhere in Canada.</p>\n<p>We're a team of 75+ from all over the world and, as we continue to expand, we're on a mission to help people save money and discover new and exciting products they love, while having a whole lot of fun along the way.</p>\n<h2>Impact</h2>\n<p>Our live shows are where shoppers meet us in real time, and our Live Show Producers are at the heart of every one. Each show is a chance to give shoppers a great time, help the host shine, and make shopping feel magical.</p>\n<h2>What you'll do</h2>\n<p>Run each live show from behind the scenes, from the first item to the last.</p>\n<p>Decide which item goes up next and when, to keep the show moving.</p>\n<p>Keep the live chat friendly and fun, and help answer shoppers' questions.</p>\n<p>Work side by side with the host, and pass them a quick note when something needs adjusting.</p>\n<p>Make sure every show meets the standard we want shoppers to see.</p>\n<p>Work flexible shifts. Our shows run mornings, evenings and weekends, so we welcome early birds and night owls alike.</p>\n<h2>What we're looking for</h2>\n<p>In possession of a work permit for Canada. Your application will not be considered if you do not meet this requirement.</p>\n<p>Modern computer skills: comfortable using and multitasking across Google Workspace and communication tools (Slack and Zoom).</p>\n<p>Fluent professional English proficiency.</p>\n<p>Excellent written and spo",
-      "categoryId": "other",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "All Other Remote"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-29",
-      "createdAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
-    },
-    {
-      "id": "wwr_19_MarketingContractor",
+      "id": "wwr_21_MarketingContractor",
       "ownerId": "external_wwr",
       "companyName": "Lessonface, PBC",
       "title": "Marketing Contractor",
@@ -177,7 +433,7 @@
       "updatedAt": "2026-12-29"
     },
     {
-      "id": "wwr_0_MarketingPartnerFacebook",
+      "id": "wwr_10_MarketingPartnerFacebook",
       "ownerId": "external_wwr",
       "companyName": "SerpNames.com",
       "title": "Marketing Partner – Facebook & Google Ads",
@@ -206,7 +462,7 @@
       "updatedAt": "2026-12-28"
     },
     {
-      "id": "wwr_63_RemoteEventOperationsSpe",
+      "id": "wwr_65_RemoteEventOperationsSpe",
       "ownerId": "external_wwr",
       "companyName": "LC GROUP",
       "title": "Remote Event Operations Specialist",
@@ -557,7 +813,7 @@
       "updatedAt": "2026-12-24"
     },
     {
-      "id": "wwr_20_SalesDevelopmentRepresen",
+      "id": "wwr_22_SalesDevelopmentRepresen",
       "ownerId": "external_wwr",
       "companyName": "Chief Rebel",
       "title": "Sales Development Representative (SDR) – Fintech",
@@ -703,7 +959,7 @@
       "companyName": "LaBottega USA",
       "title": "$6K Monthly Customer Service Agent",
       "slug": "remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
-      "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nDO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nLa Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT.\nThe target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the requested information .\nLABOTTEGA COMPANY CAREER WEBPAGE\n\nPlease mention the word **AMIABILY** and tag RMjAuNTUuOTUuMTky when applying to show you read the job post completely (#RMjAuNTUuOTUuMTky). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nDO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nLa Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT.\nThe target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the requested information .\nLABOTTEGA COMPANY CAREER WEBPAGE\n\nPlease mention the word **AMIABILY** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "categoryId": "sales-marketing",
       "sector": "private",
       "locationDivision": "Remote",
@@ -788,7 +1044,7 @@
       "companyName": "Awe Inspired",
       "title": "Video Editor",
       "slug": "remote-video-editor-awe-inspired-1139436",
-      "description": "About the RoleAwe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team.\n\nWhat You'll Work On• PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage\n• Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios\n• Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team\n• Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content\n• Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative\n• Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns\nWhat We're Looking For• Proven experience editing for ecommerce, DTC, or fashion/jewelry brands\n• Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise)\n• Strong sense of pacing for short-form and product-focused content\n• Able to take raw or B-roll-heavy footage and build a compelling edit without a shot-by-shot script, though our team can provide for more complicated edits\n• Experience adapting one asset into multiple cuts/aspect ratios efficiently\n• Comfortable with fast turnaround and high volume: multiple videos per day across a full-time workload\n• Strong written and spoken English for async feedback and briefs\nTools• Premiere Pro, Final Cut Pro, CapCut Pro or equivalent (required)\n• Familiarity with Videowise or similar video commerce platforms (preferred, not required)\n• Comfortable receiving footage/briefs via Google Drive and delivering via Frame.io\nWorking Style• Reports into the Director of Social and Content\n• Rolling workflow: briefs delivered weekly, edits reviewed and revised in rounds\n• Clear documentation and file naming expected for handoff and archiving\n• Minimum 4 hours of daily overlap with Pacific Time (PT), Monday to Friday, for briefs, reviews, and feedback calls\n• Day-to-day communication over Slack, with work tracked in Asana\nScope & Structure• Full-time, 40 hours per week, fully remote (outside the US)\n• Engaged as a full-time international contractor through Deel, paid monthly in USD\nTo ApplyPlease fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform\n\nPlease share:\n\n• Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits\n• How many short-form videos you typically edit in a full workday\n• Your location, time zone, and the hours you can overlap with Pacific Time\n\nPlease mention the word **INGENIOUSLY** and tag RMjAuNTUuOTUuMTky when applying to show you read the job post completely (#RMjAuNTUuOTUuMTky). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this ",
+      "description": "About the RoleAwe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team.\n\nWhat You'll Work On• PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage\n• Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios\n• Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team\n• Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content\n• Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative\n• Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns\nWhat We're Looking For• Proven experience editing for ecommerce, DTC, or fashion/jewelry brands\n• Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise)\n• Strong sense of pacing for short-form and product-focused content\n• Able to take raw or B-roll-heavy footage and build a compelling edit without a shot-by-shot script, though our team can provide for more complicated edits\n• Experience adapting one asset into multiple cuts/aspect ratios efficiently\n• Comfortable with fast turnaround and high volume: multiple videos per day across a full-time workload\n• Strong written and spoken English for async feedback and briefs\nTools• Premiere Pro, Final Cut Pro, CapCut Pro or equivalent (required)\n• Familiarity with Videowise or similar video commerce platforms (preferred, not required)\n• Comfortable receiving footage/briefs via Google Drive and delivering via Frame.io\nWorking Style• Reports into the Director of Social and Content\n• Rolling workflow: briefs delivered weekly, edits reviewed and revised in rounds\n• Clear documentation and file naming expected for handoff and archiving\n• Minimum 4 hours of daily overlap with Pacific Time (PT), Monday to Friday, for briefs, reviews, and feedback calls\n• Day-to-day communication over Slack, with work tracked in Asana\nScope & Structure• Full-time, 40 hours per week, fully remote (outside the US)\n• Engaged as a full-time international contractor through Deel, paid monthly in USD\nTo ApplyPlease fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform\n\nPlease share:\n\n• Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits\n• How many short-form videos you typically edit in a full workday\n• Your location, time zone, and the hours you can overlap with Pacific Time\n\nPlease mention the word **INGENIOUSLY** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this ",
       "categoryId": "design-creative",
       "sector": "private",
       "locationDivision": "Remote",
@@ -820,7 +1076,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "id": "wwr_21_FullTimeVideoEditorRemot",
+      "id": "wwr_23_FullTimeVideoEditorRemot",
       "ownerId": "external_wwr",
       "companyName": "Awe Inspired",
       "title": "Full-Time Video Editor (Remote, Overseas)",
@@ -849,7 +1105,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "id": "wwr_23_SeniorPHPDeveloperAIassi",
+      "id": "wwr_25_SeniorPHPDeveloperAIassi",
       "ownerId": "external_wwr",
       "companyName": "NetworkTigers, Inc.",
       "title": "Senior PHP Developer, AI-assisted (part-time contract)",
@@ -916,7 +1172,7 @@
       "updatedAt": "2026-12-21"
     },
     {
-      "id": "wwr_24_MotionDesigner",
+      "id": "wwr_26_MotionDesigner",
       "ownerId": "external_wwr",
       "companyName": "garden3d",
       "title": "Motion Designer",
@@ -988,36 +1244,7 @@
       "updatedAt": "2026-12-19"
     },
     {
-      "id": "wwr_1_PythonCodingAITrainer",
-      "ownerId": "external_wwr",
-      "companyName": "Code4AI",
-      "title": "Python Coding AI Trainer",
-      "slug": "python-coding-ai-trainer",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7742/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> AZ\n    <br /><strong>URL:</strong> <a href=\"https://codeforai.tech/\">https://codeforai.tech/</a>\n</p>\n\n<div class=\"n6owBd awi2gc\">At <strong class=\"rQesXe MPyX\">Code4AI</strong>, you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a&nbsp;<strong class=\"rQesXe MPyX\">100% remote, flexible contract role</strong> (part-time or full-time) open exclusively to candidates residing in <strong class=\"rQesXe MPyX\">Canada, the USA, the UK, and Australia</strong>, paying <strong class=\"rQesXe MPyX\">$55 – $125/hr USD</strong> based on project complexity and performance, with reliable <strong class=\"rQesXe MPyX\">weekly payouts via PayPal</strong>.</div>\n<div class=\"ZLzG0d ncoeY E8xBUb\">What You’ll Do</div>\n<ul class=\"XSq4R mvUURb KI3fJ BxQ21c\">\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Design Tough Python Prompts:</strong> Create complex programming challenges across algorithms, data structures, backend logic, and APIs to test model boundaries.</span></li>\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Evaluate &amp; Benchmark AI Code:</strong> Compare AI-generated Python solutions side-by-side on correctness, efficiency, security, and PEP 8 best practices.</span></li>\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Debug &amp; Refactor Outputs:</strong> Spot subtle bugs or edge cases in model responses and write clean reference implementations with clear, step-by-step reasoning.</span></li>\n</ul>\n<div class=\"ZLzG0d ncoeY E8xBUb\">What We’re Looking For</div>\n<ul class=\"XSq4R mvUURb KI3fJ BxQ21c\">\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Location &amp; Payout Eligibility:</strong> Based in <strong class=\"rQesXe MPyX\">Canada, the United States, the United Kingdom, or Australia</strong> with an active PayPal account.</span></li>\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Strong Python Fluency:</strong> Solid hands-on experience writing, testing, and debugging Python (bonus points for FastAPI, Django, Pandas, NumPy, PyTorch, or SQL).</span></li>\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Sharp Analytical Eye:</strong> Ability to catch edge cases and explain technical trade-offs in clear, concise English.</span></li>\n</ul>\n<div class=\"ZLzG0d ncoeY E8xBUb\">Why Join Code4AI?</div>\n<ul class=\"XSq4R mvUURb KI3fJ BxQ21c\">\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Total Schedule Freedom:</strong> Work whenever you want.</span></li>\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Weekly PayPal Payouts:</strong> Earn top-tier USD rates ($55–$125/hr) paid out every week.</span></li>\n<li class=\"Z1qcYe TooCGb\"><span class=\"iNqyIf\"><strong class=\"rQesXe MPyX\">Fast, Skills-First Hiring:</strong> Skip resume screens and multi-round interviews—pass our brief starter assessment and Python coding qualification to start earning right away.</span></li>\n</ul>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs\">https://weworkremotely.com/remote-jobs/code4ai-python",
-      "categoryId": "it-software",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "contract",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "All Other Remote"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-19",
-      "createdAt": "2026-12-19",
-      "updatedAt": "2026-12-19"
-    },
-    {
-      "id": "wwr_2_PartTimeGrowthMarketingM",
+      "id": "wwr_11_PartTimeGrowthMarketingM",
       "ownerId": "external_wwr",
       "companyName": "Grouse Software Labs Inc",
       "title": "Part Time: Growth & Marketing Manager",
@@ -1130,7 +1357,7 @@
       "updatedAt": "2026-12-18"
     },
     {
-      "id": "wwr_25_IntuitTurboTaxCustomerSu",
+      "id": "wwr_27_IntuitTurboTaxCustomerSu",
       "ownerId": "external_wwr",
       "companyName": "Working Solutions",
       "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
@@ -1235,7 +1462,7 @@
       "updatedAt": "2026-12-16"
     },
     {
-      "id": "wwr_26_SeniorSoftwareEngineer",
+      "id": "wwr_28_SeniorSoftwareEngineer",
       "ownerId": "external_wwr",
       "companyName": "Collaboration.Ai",
       "title": "Senior Software Engineer",
@@ -1264,7 +1491,7 @@
       "updatedAt": "2026-12-16"
     },
     {
-      "id": "wwr_27_RemoteMarketMentorTraini",
+      "id": "wwr_29_RemoteMarketMentorTraini",
       "ownerId": "external_wwr",
       "companyName": "Acera",
       "title": "Remote Market Mentor (Training)",
@@ -1329,36 +1556,7 @@
       "updatedAt": "2026-12-15"
     },
     {
-      "id": "wwr_3_HealthcareSalesSpecialis",
-      "ownerId": "external_wwr",
-      "companyName": "Oasis Marketing Solutions",
-      "title": "Healthcare Sales Specialist",
-      "slug": "healthcare-sales-specialist",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7697/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Pearland, TX\n    <br /><strong>URL:</strong> <a href=\"https://oasismarketingsolutions.com/\">https://oasismarketingsolutions.com/</a>\n</p>\n\n<p>Oasis Marketing Solutions is a nationwide call center with 17 years of strong client relationships. Our sales team is growing, and we're looking for friendly, motivated people to join us!<br><br>You will call seniors, explain a service that helps them manage their medications and connect interested individuals with our healthcare partner.<br><br>We're looking for people who enjoy talking to others, helping people and making sales.<br><br>Job Responsibilities<br>• Make outbound calls and build trust with seniors.<br>• Explain the program and its benefits.<br>• Answer questions, overcome objections and close sales.<br>• Meet daily sales and quality goals.<br><br>What We're Looking For<br>• Previous phone sales or telemarketing experience.<br>• Friendly, patient and confident on the phone.<br>• Dependable, motivated and comfortable using a computer.<br>• Strong sales and communication skills.<br><br>Use your sales skills to help seniors connect with valuable healthcare services.<br><br>If you enjoy talking to people and know how to close a sale, we want to hear from you!<br><br>Accepting resumes through Friday 12/25.</p>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs\">https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs</a></p>",
-      "categoryId": "sales-marketing",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "contract",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "All Other Remote"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-15",
-      "createdAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
-    },
-    {
-      "id": "wwr_28_TechnicalSupportEngineer",
+      "id": "wwr_30_TechnicalSupportEngineer",
       "ownerId": "external_wwr",
       "companyName": "FansAPI",
       "title": "Technical Support Engineer (Laravel/PHP)",
@@ -1387,7 +1585,7 @@
       "updatedAt": "2026-12-15"
     },
     {
-      "id": "wwr_29_JuniorClientAccountingMa",
+      "id": "wwr_31_JuniorClientAccountingMa",
       "ownerId": "external_wwr",
       "companyName": "Flag Theory",
       "title": "Junior Client Accounting Manager",
@@ -1416,7 +1614,7 @@
       "updatedAt": "2026-12-13"
     },
     {
-      "id": "wwr_80_ProductDesignerTerminal",
+      "id": "wwr_81_ProductDesignerTerminal",
       "ownerId": "external_wwr",
       "companyName": "Stripe",
       "title": "Product Designer, Terminal",
@@ -1445,7 +1643,7 @@
       "updatedAt": "2026-12-13"
     },
     {
-      "id": "wwr_81_IntermediateBackendEngin",
+      "id": "wwr_82_IntermediateBackendEngin",
       "ownerId": "external_wwr",
       "companyName": "GitLab",
       "title": "Intermediate Backend Engineer, Pipeline Authoring",
@@ -1474,7 +1672,7 @@
       "updatedAt": "2026-12-13"
     },
     {
-      "id": "wwr_82_IntermediateBackendEngin",
+      "id": "wwr_83_IntermediateBackendEngin",
       "ownerId": "external_wwr",
       "companyName": "GitLab",
       "title": "Intermediate Backend Engineer, Abuse Engineering",
@@ -1503,7 +1701,7 @@
       "updatedAt": "2026-12-13"
     },
     {
-      "id": "wwr_83_StaffSoftwareEngineerTSS",
+      "id": "wwr_84_StaffSoftwareEngineerTSS",
       "ownerId": "external_wwr",
       "companyName": "Okta",
       "title": "Staff Software Engineer (TS/SCI)",
@@ -1532,7 +1730,7 @@
       "updatedAt": "2026-12-12"
     },
     {
-      "id": "wwr_84_IntermediateBackendEngin",
+      "id": "wwr_85_IntermediateBackendEngin",
       "ownerId": "external_wwr",
       "companyName": "GitLab",
       "title": "Intermediate Backend Engineer",
@@ -1561,7 +1759,7 @@
       "updatedAt": "2026-12-12"
     },
     {
-      "id": "wwr_86_LakebaseAssociateDirecto",
+      "id": "wwr_87_LakebaseAssociateDirecto",
       "ownerId": "external_wwr",
       "companyName": "Databricks",
       "title": "Lakebase Associate Director, Public Sector",
@@ -1711,7 +1909,7 @@
       "updatedAt": "2026-12-11"
     },
     {
-      "id": "wwr_87_ScreeningManager",
+      "id": "wwr_88_ScreeningManager",
       "ownerId": "external_wwr",
       "companyName": "Coinbase",
       "title": "Screening Manager",
@@ -1740,7 +1938,7 @@
       "updatedAt": "2026-12-11"
     },
     {
-      "id": "wwr_88_LifecycleCRMLeadEU",
+      "id": "wwr_89_LifecycleCRMLeadEU",
       "ownerId": "external_wwr",
       "companyName": "Bybit",
       "title": "Lifecycle CRM Lead EU",
@@ -1769,7 +1967,7 @@
       "updatedAt": "2026-12-11"
     },
     {
-      "id": "wwr_89_SeniorSoftwareEngineerCo",
+      "id": "wwr_90_SeniorSoftwareEngineerCo",
       "ownerId": "external_wwr",
       "companyName": "Okta",
       "title": "Senior Software Engineer, Core Service Interfaces",
@@ -1798,7 +1996,7 @@
       "updatedAt": "2026-12-11"
     },
     {
-      "id": "wwr_90_SeniorCreativeSpecialist",
+      "id": "wwr_91_SeniorCreativeSpecialist",
       "ownerId": "external_wwr",
       "companyName": "Bybit",
       "title": "Senior Creative Specialist",
@@ -1827,7 +2025,7 @@
       "updatedAt": "2026-12-10"
     },
     {
-      "id": "wwr_91_SeniorBackendProductSoft",
+      "id": "wwr_92_SeniorBackendProductSoft",
       "ownerId": "external_wwr",
       "companyName": "Dropbox",
       "title": "Senior Backend Product Software Engineer",
@@ -1854,35 +2052,6 @@
       "publishedDateLabel": "2026-12-10",
       "createdAt": "2026-12-10",
       "updatedAt": "2026-12-10"
-    },
-    {
-      "id": "wwr_93_TechnicalProgramManagerB",
-      "ownerId": "external_wwr",
-      "companyName": "JetBrains",
-      "title": "Technical Program Manager - Business Systems",
-      "slug": "technical-program-manager-business-systems",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/3695/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Berlin, Germany; Limassol, Cyprus; Madrid, Spain; Munich, Germany; Paphos, Cyprus; Prague, Czech Republic; Remote, Germany; Warsaw, Poland; Yerevan, Armenia\n</p>\n\n<h3><strong>About JetBrains</strong></h3>\n<p>We create intelligent software development tools for developers and teams. More than 15 million users, over 300,000 companies, and 88 of the Fortune Global Top 100 rely on our products to solve real, complex problems. Our mission is simple: make development teams more productive and AI adoptable at scale.</p>\n<p>You look at a repetitive, manual back-office workflow and immediately think, “This shouldn’t be so hard.” You love untangling messy, cross-system processes and figuring out where AI actually solves a real problem—not just where it looks good in a slide deck.</p>\n<p><strong>What you’ll do</strong></p>\n<p>As our company scales, our internal operations across Finance, HR, and Sales are growing more complex. Right now, too much time goes into manual data entry, disconnected platforms, and repetitive back-office tasks. We created this role to change that.</p>\n<p>Joining our Business Systems department, you will act as an internal consultant and enablement partner for teams across the business. Instead of working in isolation, you will sit right where business operations, data, and AI meet. You will own the strategy and framework for how we identify, prioritize, and roll out intelligent automations—deciding when to adopt native AI features from our enterprise vendors and when to build custom workflows ourselves.</p>\n<p>You will work closely with domain teams (like Finance, HR Tech, and Sales Operations) and partner directly with our Data Department to ensure our internal data is clean, governed, and safely accessible to AI models. Because you won't have direct authority over these domain teams, your influence will come from building trust, proving real efficiency gains, and helping people move from manual execution to AI-augmented oversight.</p>\n<p>&nbsp;</p>\n<p><strong>Day to day, you will:</strong></p>\n<ul>\n<li>Map out end-to-end back-office processes to find high-impact opportunities for AI and automation.</li>\n<li>Build and maintain an ROI framework to prioritize automation projects based on effort, risk, and time saved.</li>\n<li>Design intelligent, cross-system workflows (using tools like Workato, YouTrack API, and internal microservices) to connect isolated platforms.</li>\n<li>Evaluate native AI capabilities in tools like NetSuite, Coupa, Salesforce, and Navan to guide teams on \"buy vs. build\" decisions.</li>\n<li>Partner with the Data Department to align master data, build knowledge bases, and ensure all AI workflows follow strict data privacy and access rules.</li>\n<li>Mentor domain engineers, establish practical prompt engineering guidelines, and create reusable automation patterns across teams.</li>\n<li>Track post-launch metrics with domain leads to measure real efficiency gains and help leadership rethink resource allocation.</li>\n</ul>\n<p><strong>What you’ll bring</strong></p>\n<ul>\n<li>A builder’s curiosity: You care deeply about how things work under the hood and look for ways to fix broken systems rather than working around them.</li>\n<li>Pragmatic judgment: You separate genuine AI utility from short-term hype, choosing the simplest, safest solution th",
-      "categoryId": "other",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "Back-End Programming"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-09",
-      "createdAt": "2026-12-09",
-      "updatedAt": "2026-12-09"
     },
     {
       "id": "wwr_94_EngineeringManagerSwitch",
@@ -1949,7 +2118,7 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "id": "wwr_30_RemoteStockOptionsTrader",
+      "id": "wwr_32_RemoteStockOptionsTrader",
       "ownerId": "external_wwr",
       "companyName": "Maverick Trading",
       "title": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
@@ -1978,7 +2147,7 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "id": "wwr_31_RemoteForexCryptoTraderF",
+      "id": "wwr_33_RemoteForexCryptoTraderF",
       "ownerId": "external_wwr",
       "companyName": "Maverick Currencies",
       "title": "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)",
@@ -2206,7 +2375,7 @@
       "updatedAt": "2026-12-04"
     },
     {
-      "id": "wwr_32_SeniorNETDeveloper",
+      "id": "wwr_34_SeniorNETDeveloper",
       "ownerId": "external_wwr",
       "companyName": "Lemon.io",
       "title": "Senior .NET Developer",
@@ -2348,65 +2517,7 @@
       "updatedAt": "2026-12-01"
     },
     {
-      "id": "wwr_4_CopyWriter",
-      "ownerId": "external_wwr",
-      "companyName": "Contra",
-      "title": "Copy Writer",
-      "slug": "copy-writer",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0083/5837/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> San Francisco, CA\n    <br /><strong>URL:</strong> <a href=\"http://bit.ly/3kLhMdk\">http://bit.ly/3kLhMdk</a>\n</p>\n\n<p><strong>About Contra Labs</strong></p>\n<p>Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their tools across design, video, development, and beyond. Our research is grounded in how top creatives actually work, studying the patterns behind what gets created, what gets chosen, and what resonates. We believe human input will always be at the center of net new creation, and our mission is to help shape technology so human creativity can be amplified to create what today is unimaginable.</p>\n<p>&nbsp;</p>\n<p>By joining the Contra Labs network you gain access to paid projects with some of the most innovative companies building the next generation of creative and AI-powered tools.</p>\n<p>&nbsp;</p>\n<p><strong>How It Works</strong></p>\n<p>This is an application to join the network and be eligible for roles as they arise. Projects are staffed on an as-needed basis, typically 5 to 10 hours at a time, though some may extend into longer engagements. In unique cases, we may have full-time roles available as well. When a project matches your skill set, we'll reach out with details and timeline.</p>\n<p>&nbsp;</p>\n<p><strong>To Join the Network</strong></p>\n<ul>\n<li><strong>Portfolio review</strong> - We'll assess your Contra profile and portfolio for strength in product design, specifically across desktop and mobile applications. Please attach a writing sample as well.</li>\n<li><strong>Record a 30 second intro video</strong> - Share a quick 30 second introduction so we can get to know you.</li>\n<li><strong>Complete profile</strong> - Once you’ve applied, we recommend completing your profile for better job matches and setting up your wallet so you can get paid when a job comes through.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>What You May Work On</strong></p>\n<ul>\n<li>Evaluate AI-generated visual outputs across a wide range of styles, subjects, and creative formats</li>\n<li>Provide clear, structured feedback on composition, color usage, styling, visual hierarchy, cohesion, mood, and overall aesthetic quality</li>\n<li>Help define creative benchmarks and taste standards for what visually compelling, emotionally resonant, and culturally relevant creative work looks like in the next generation of AI-powered tools</li>\n<li>Contribute to research on how convergence (shared best practices) and divergence (individual taste and creative direction) shape visual quality and creative preference</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>What We're Looking For</strong></p>\n<ul>\n<li>Strong writing samples</li>\n<li>Strong understanding of copy and tone</li>\n<li>Ability to articulate feedback clearly and constructively</li>\n<li>Strong creative instincts and awareness of contemporary visual culture, trends, and design aesthetics</li>\n<li>Comfort working in fast-paced, experimental environments (experience with AI or creative tools is a plus)</li>\n</ul>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs\">https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&amp;utm_medium=feed&amp;ut",
-      "categoryId": "media-comm",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "contract",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "All Other Remote"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-01",
-      "createdAt": "2026-12-01",
-      "updatedAt": "2026-12-01"
-    },
-    {
-      "id": "wwr_5_Contentwriter",
-      "ownerId": "external_wwr",
-      "companyName": "Contra",
-      "title": "Content writer",
-      "slug": "content-writer",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0083/5837/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> San Francisco, CA\n    <br /><strong>URL:</strong> <a href=\"http://bit.ly/3kLhMdk\">http://bit.ly/3kLhMdk</a>\n</p>\n\n<p><strong>About Contra Labs</strong></p>\n<p>Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their tools across design, video, development, and beyond. Our research is grounded in how top creatives actually work, studying the patterns behind what gets created, what gets chosen, and what resonates. We believe human input will always be at the center of net new creation, and our mission is to help shape technology so human creativity can be amplified to create what today is unimaginable.</p>\n<p>&nbsp;</p>\n<p>By joining the Contra Labs network you gain access to paid projects with some of the most innovative companies building the next generation of creative and AI-powered tools.</p>\n<p>&nbsp;</p>\n<p><strong>How It Works</strong></p>\n<p>This is an application to join the network and be eligible for roles as they arise. Projects are staffed on an as-needed basis, typically 5 to 10 hours at a time, though some may extend into longer engagements. In unique cases, we may have full-time roles available as well. When a project matches your skill set, we'll reach out with details and timeline.</p>\n<p>&nbsp;</p>\n<p><strong>To Join the Network</strong></p>\n<ul>\n<li><strong>Portfolio review</strong> - We'll assess your Contra profile and portfolio for strength in product design, specifically across desktop and mobile applications. Please attach a writing sample as well.</li>\n<li><strong>Record a 30 second intro video</strong> - Share a quick 30 second introduction so we can get to know you.</li>\n<li><strong>Complete profile</strong> - Once you’ve applied, we recommend completing your profile for better job matches and setting up your wallet so you can get paid when a job comes through.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>What You May Work On</strong></p>\n<ul>\n<li>Evaluate AI-generated visual outputs across a wide range of styles, subjects, and creative formats</li>\n<li>Provide clear, structured feedback on composition, color usage, styling, visual hierarchy, cohesion, mood, and overall aesthetic quality</li>\n<li>Help define creative benchmarks and taste standards for what visually compelling, emotionally resonant, and culturally relevant creative work looks like in the next generation of AI-powered tools</li>\n<li>Contribute to research on how convergence (shared best practices) and divergence (individual taste and creative direction) shape visual quality and creative preference</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>What We're Looking For</strong></p>\n<ul>\n<li>Strong writing samples</li>\n<li>Strong understanding of copy and tone</li>\n<li>Ability to articulate feedback clearly and constructively</li>\n<li>Strong creative instincts and awareness of contemporary visual culture, trends, and design aesthetics</li>\n<li>Comfort working in fast-paced, experimental environments (experience with AI or creative tools is a plus)</li>\n</ul>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs\">https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=f",
-      "categoryId": "media-comm",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "contract",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "All Other Remote"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-01",
-      "createdAt": "2026-12-01",
-      "updatedAt": "2026-12-01"
-    },
-    {
-      "id": "wwr_33_CommunitySpecialistSuppo",
+      "id": "wwr_35_CommunitySpecialistSuppo",
       "ownerId": "external_wwr",
       "companyName": "Meowtel",
       "title": "Community Specialist (Support & Social Media) - Remote",
@@ -2791,7 +2902,7 @@
       "updatedAt": "2026-11-29"
     },
     {
-      "id": "wwr_34_ClientEngagementSpeciali",
+      "id": "wwr_36_ClientEngagementSpeciali",
       "ownerId": "external_wwr",
       "companyName": "Bright!Tax",
       "title": "Client Engagement Specialist, Expat Tax",
@@ -2820,7 +2931,7 @@
       "updatedAt": "2026-11-29"
     },
     {
-      "id": "wwr_35_SeniorBehavioralResearch",
+      "id": "wwr_37_SeniorBehavioralResearch",
       "ownerId": "external_wwr",
       "companyName": "Appleseed",
       "title": "(Senior) Behavioral Researcher & Strategist",
@@ -3089,7 +3200,7 @@
       "updatedAt": "2026-11-19"
     },
     {
-      "id": "wwr_36_CustomerSuccessManager",
+      "id": "wwr_38_CustomerSuccessManager",
       "ownerId": "external_wwr",
       "companyName": "Expensify",
       "title": "Customer Success Manager",
@@ -3153,7 +3264,7 @@
       "updatedAt": "2026-11-17"
     },
     {
-      "id": "wwr_37_HeadofTechnology",
+      "id": "wwr_39_HeadofTechnology",
       "ownerId": "external_wwr",
       "companyName": "Sanctuary Computer",
       "title": "Head of Technology",
@@ -3223,7 +3334,7 @@
       "updatedAt": "2026-11-04"
     },
     {
-      "id": "wwr_38_CustomerHappinessAdvocat",
+      "id": "wwr_40_CustomerHappinessAdvocat",
       "ownerId": "external_wwr",
       "companyName": "Turtles",
       "title": "Customer Happiness Advocate (Remote - Canada)",
@@ -3252,7 +3363,7 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "id": "wwr_6_OnlineEnglishTeacher",
+      "id": "wwr_12_OnlineEnglishTeacher",
       "ownerId": "external_wwr",
       "companyName": "Native Camp",
       "title": "Online English Teacher",
@@ -3281,7 +3392,7 @@
       "updatedAt": "2026-10-29"
     },
     {
-      "id": "wwr_39_MSPMacHelpDeskGuruworkfr",
+      "id": "wwr_41_MSPMacHelpDeskGuruworkfr",
       "ownerId": "external_wwr",
       "companyName": "Ignition, Inc.",
       "title": "MSP Mac Help Desk Guru (work from home)",
@@ -3310,7 +3421,7 @@
       "updatedAt": "2026-10-27"
     },
     {
-      "id": "wwr_7_HeadofCommunications",
+      "id": "wwr_13_HeadofCommunications",
       "ownerId": "external_wwr",
       "companyName": "Tailscale",
       "title": "Head of Communications",
@@ -3339,36 +3450,7 @@
       "updatedAt": "2026-10-26"
     },
     {
-      "id": "wwr_8_SeniorStaffThreatIntelli",
-      "ownerId": "external_wwr",
-      "companyName": "TRM Labs",
-      "title": "Senior / Staff Threat Intelligence Analyst, Hacks",
-      "slug": "senior-staff-threat-intelligence-analyst-hacks",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7414/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> United States\n    <br /><strong>URL:</strong> <a href=\"https://www.trmlabs.com/\">https://www.trmlabs.com/</a>\n</p>\n\n<h2>About the Role</h2>\n<p>When a protocol is drained, or an exchange is compromised, our customers need to know within minutes or hours which addresses to block and where the funds are going. You will own TRM's answer to that, end-to-end.</p>\n<p>As a <strong>Senior / Staff Threat Intelligence Analyst</strong>, you will lead TRM's hacks category: the metrics, the system that hits them, and the small contractor team that keeps it running around the clock. We align on the outcome; the approach is yours.</p>\n<h2>The impact you will have</h2>\n<ul>\n<li>\n<p><strong>Take command when a big hack breaks and act as a leader.</strong> Run the response: triage, coordination across teams, internal and customer communications, and the incident report afterwards.</p>\n</li>\n<li>\n<p><strong>Get every major hack into TRM fast.</strong> Make sure every major hack is visible to customers within hours of the first credible public report, around the clock.</p>\n</li>\n<li>\n<p><strong>Keep TRM's hack data complete and accurate.</strong> Every hack, at any size, is recorded with its entity, theft addresses, date, amount, and hack type.</p>\n</li>\n<li>\n<p><strong>Follow the money at scale.</strong> Design the system, with our Data Science and engineering teams, that carries hack-specific attribution downstream as stolen funds move.</p>\n</li>\n<li>\n<p><strong>Build the machine with AI.</strong> Leverage AI to build the tools and agents to automate key parts of hacks analysis and response, while ensuring human quality control over every output.</p>\n</li>\n<li>\n<p><strong>Explain how it happened.</strong> Root-cause the most important hacks and publish best-in-industry technical analysis that makes TRM the first source cited.</p>\n</li>\n<li>\n<p><strong>See the next one coming.</strong> Build approaches that spot vulnerable contracts before they are exploited, and get them into our product.</p>\n</li>\n</ul>\n<h2>What we're looking for</h2>\n<ul>\n<li>\n<p>5+ years of professional experience in blockchain intelligence, crypto investigations, cyber threat intelligence, incident response, or a closely related field.</p>\n</li>\n<li>\n<p>Has owned incident response in a high-stakes environment (exchange, security firm, incident response, or CTI team): war rooms, incident reports, communications under pressure.</p>\n</li>\n<li>\n<p>Strong blockchain tracing across major chains (BTC, EVM, TRON, Solana), including bridges, cross-chain swaps, and mixers.</p>\n</li>\n<li>\n<p>Understands how DeFi, bridge, and exchange exploits work, and how attackers behave after the theft.</p>\n</li>\n<li>\n<p>Applied AI fluency. We expect you to already be building AI-assisted or agentic workflows in your daily analytical work, to be able to show how you validate their outputs and where they fail, and to treat AI as a force multiplier.</p>\n</li>\n<li>\n<p>Experience managing contractors or leading a small team.</p>\n</li>\n<li>\n<p>Writes and briefs clearly, from technical deep-dives to executive summaries.</p>\n</li>\n<li>\n<p>Hands-on and highly accountable: does the hardest work, not only coordinates it.</p>\n</li>\n</ul>\n<h2><strong>Nice to have</strong></h2>\n<ul>\n<li>\n<p>Smart-contract reverse-engineering (Solidity).</p>\n</li>\n<li>\n<p>E",
-      "categoryId": "business-admin",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "executive",
-      "skills": [
-        "All Other Remote"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-10-21",
-      "createdAt": "2026-10-21",
-      "updatedAt": "2026-10-21"
-    },
-    {
-      "id": "wwr_40_GraphicDesigner",
+      "id": "wwr_42_GraphicDesigner",
       "ownerId": "external_wwr",
       "companyName": "Cata-Kor",
       "title": "Graphic Designer",
@@ -3397,7 +3479,7 @@
       "updatedAt": "2026-10-21"
     },
     {
-      "id": "wwr_41_FullCycleSalesSuccessMan",
+      "id": "wwr_43_FullCycleSalesSuccessMan",
       "ownerId": "external_wwr",
       "companyName": "Reframe Space Inc.",
       "title": "Full-Cycle Sales & Success Manager",
@@ -3426,7 +3508,7 @@
       "updatedAt": "2026-10-19"
     },
     {
-      "id": "wwr_9_EnterpriseSalesDevelopme",
+      "id": "wwr_14_EnterpriseSalesDevelopme",
       "ownerId": "external_wwr",
       "companyName": "Toptal",
       "title": "Enterprise Sales Development Representative",
@@ -3455,7 +3537,7 @@
       "updatedAt": "2026-09-30"
     },
     {
-      "id": "wwr_42_SeniorUXDesigner",
+      "id": "wwr_44_SeniorUXDesigner",
       "ownerId": "external_wwr",
       "companyName": "Seat Geek",
       "title": "Senior UX Designer",
@@ -3484,7 +3566,7 @@
       "updatedAt": "2026-09-30"
     },
     {
-      "id": "wwr_43_FULLTIMESoftwareEngineer",
+      "id": "wwr_45_FULLTIMESoftwareEngineer",
       "ownerId": "external_wwr",
       "companyName": "Yooli",
       "title": "FULL TIME: Software Engineer Position - React and Rest",
@@ -3513,7 +3595,7 @@
       "updatedAt": "2026-08-05"
     },
     {
-      "id": "wwr_10_EntryLevelAccountManager",
+      "id": "wwr_15_EntryLevelAccountManager",
       "ownerId": "external_wwr",
       "companyName": "NoGigiddy",
       "title": "Entry-Level Account Manager",
@@ -3542,7 +3624,7 @@
       "updatedAt": "2026-05-20"
     },
     {
-      "id": "wwr_11_RemoteInsideSales",
+      "id": "wwr_16_RemoteInsideSales",
       "ownerId": "external_wwr",
       "companyName": "Your Resource Group LLC",
       "title": "Remote Inside Sales",
@@ -3571,7 +3653,7 @@
       "updatedAt": "2026-05-06"
     },
     {
-      "id": "wwr_12_InsideSalesAccountExecut",
+      "id": "wwr_17_InsideSalesAccountExecut",
       "ownerId": "external_wwr",
       "companyName": "Credit Wellness LLC",
       "title": "Inside Sales - Account Executive",
@@ -3600,36 +3682,7 @@
       "updatedAt": "2026-04-13"
     },
     {
-      "id": "wwr_13_RemoteDataEntryClerk",
-      "ownerId": "external_wwr",
-      "companyName": "NoGigiddy",
-      "title": "Remote Data Entry Clerk",
-      "slug": "remote-data-entry-clerk",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/5033/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Atlanta, Georgia\n    <br /><strong>URL:</strong> <a href=\"https://www.nogigiddy.com/\">https://www.nogigiddy.com/</a>\n</p>\n\n<div><strong>Job Summary:<br></strong></div>\n<div><strong>We are looking for a Remote Data Entry Clerk to join our team and help us maintain accurate and up-to-date information in our databases and systems. The ideal candidate will have excellent typing skills, an eye for detail, and the ability to work independently. This role is crucial to ensuring that our data is reliable and easily accessible to our team members and clients.<br></strong></div>\n<div><br><br></div>\n<div><strong>Key Responsibilities:<br></strong></div>\n<div><br><br></div>\n<div><strong>&nbsp;• Accurately enter data into various databases and systems from source documents within time limits<br></strong></div>\n<div><strong>&nbsp;• Review data for deficiencies or errors, correct any incompatibilities, and check the output<br></strong></div>\n<div><strong>&nbsp;• Verify data by comparing it to source documents<br></strong></div>\n<div><strong>&nbsp;• Update existing data and retrieve data from the database as requested<br></strong></div>\n<div><strong>&nbsp;• Perform regular backups to ensure data preservation<br></strong></div>\n<div><strong>&nbsp;• Organize and maintain files and records for efficient data retrieval<br></strong></div>\n<div><strong>&nbsp;• Collaborate with team members to address any discrepancies or issues with data entry<br></strong></div>\n<div><strong>&nbsp;• Maintain confidentiality and security of sensitive information<br></strong></div>\n<div><br><br></div>\n<div><strong>Requirements:<br></strong></div>\n<div><br><br></div>\n<div><strong>&nbsp;• Proven experience as a Data Entry Clerk or similar role<br></strong></div>\n<div><strong>&nbsp;• Excellent typing speed and accuracy<br></strong></div>\n<div><strong>&nbsp;• Strong attention to detail and ability to spot errors<br></strong></div>\n<div><strong>&nbsp;• Proficiency in using data entry software and Microsoft Office Suite (Word, Excel, etc.)<br></strong></div>\n<div><strong>&nbsp;• Ability to work independently and meet deadlines<br></strong></div>\n<div><strong>&nbsp;• Strong organizational and time management skills<br></strong></div>\n<div><strong>&nbsp;• Excellent communication skills, both written and verbal<br></strong></div>\n<div><strong>&nbsp;• High school diploma or equivalent; additional qualifications in data management or related fields are a plus<br></strong></div>\n<div><br><br></div>\n<div><strong>Preferred Qualifications:<br></strong></div>\n<div><br><br></div>\n<div><strong>&nbsp;• Experience with remote work and virtual collaboration tools<br></strong></div>\n<div><strong>&nbsp;• Familiarity with data protection regulations and best practices<br></strong></div>\n<div><br><br></div>\n<div><strong>Compensation:<br></strong></div>\n<div><br><br></div>\n<div><strong>&nbsp;• Competitive pay rate of $18 to $24 per hour<br></strong></div>\n<div><strong>&nbsp;• Flexible working hours and remote work environment<br></strong></div>\n<div><strong>&nbsp;• Opportunities for professional growth and development<br></strong></div>\n<div><strong>&nbsp;• Supportive and collaborative team culture<br></strong></div>\n<div><strong>&nbsp;• Access to the latest technology and tools to perform your job efficiently<br></strong></div>\n\n<p><str",
-      "categoryId": "it-software",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "contract",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "All Other Remote"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2025-11-11",
-      "createdAt": "2025-11-11",
-      "updatedAt": "2025-11-11"
-    },
-    {
-      "id": "wwr_14_SeniorIndependentAIEngin",
+      "id": "wwr_18_SeniorIndependentAIEngin",
       "ownerId": "external_wwr",
       "companyName": "A.Team",
       "title": "Senior Independent AI Engineer / Architect",
@@ -3658,7 +3711,7 @@
       "updatedAt": "2024-06-16"
     },
     {
-      "id": "wwr_15_SeniorIndependentSoftwar",
+      "id": "wwr_19_SeniorIndependentSoftwar",
       "ownerId": "external_wwr",
       "companyName": "A.Team",
       "title": "Senior Independent Software Developer ($90-$170/hr)",
@@ -3687,7 +3740,7 @@
       "updatedAt": "2024-06-16"
     },
     {
-      "id": "wwr_16_SeniorShopifyDeveloperRe",
+      "id": "wwr_20_SeniorShopifyDeveloperRe",
       "ownerId": "external_wwr",
       "companyName": "Storetasker",
       "title": "Senior Shopify Developer (Remote + Flexible)",
@@ -3914,6 +3967,39 @@
       "updatedAt": "2026-12-29"
     },
     {
+      "id": "remoteok_1139568",
+      "ownerId": "external_remoteok",
+      "companyName": "Uvation",
+      "title": "Accountant- Netsuite",
+      "slug": "remote-accountant-netsuite-uvation-1139568",
+      "description": "Job Summary\nUvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role covers month-end close, reconciliations and multi-currency and intercompany accounting, along with reporting for management and support for audit and tax preparation.\n\nKey Responsibilities\n\n• Manage day-to-day accounting in NetSuite across AR, AP and the General Ledger.\n• Accounts receivable: raise invoices, apply cash and review AR ageing.\n• Accounts payable: process vendor bills, manage approvals and reconcile vendor accounts.\n• General ledger: prepare journal entries, accruals and prepayments, and own assigned month-end close tasks in NetSuite, including GL reconciliations.\n• Perform bank and balance sheet reconciliations, including multi-currency accounts.\n• Record and review multi-currency transactions, including foreign exchange revaluations and intercompany entries.\n• Prepare schedules, financials and reports from NetSuite and Excel for management review.\n• Support audit and tax preparation and period-end information requests.\n• Identify process gaps and suggest practical improvements.\nQualifications and Experience\n\nMust have\n\n• 5â7 years of accounting experience.\n• Hands-on NetSuite experience across AR, AP and GL (day-to-day use, not reporting only).\n• Experience completing month-end close in NetSuite, including balance sheet reconciliations and intercompany entries.\n• Experience in a multi-currency accounting environment.\n• B.Com, CA Inter/Final, CPA (pursuing) or ACCA.\n• Strong Microsoft Excel and Office skills (pivot tables, lookups, reconciliations).\n• Good written and spoken English.\n• Strong problem-solving and critical thinking, with a team-first approach.\n• Available at least 4 hours per day (10:00 AM â 2:00 PM IST), able to work independently, and able to join occasional pre-scheduled evening calls with US teams and senior leadership.\nGood to have\n\n• US accounting experience.\n• NetSuite certification or formal NetSuite training.\n• Experience with US-based companies and multi-entity structures.\n• Exposure to US sales/use tax or audit support.\n\nPlease mention the word **RICHER** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "categoryId": "design-creative",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Asia",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "1-2-years",
+      "skills": [
+        "finance"
+      ],
+      "applicationUrl": "https://remoteok.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+      "sourceName": "RemoteOK",
+      "sourceUrl": "https://remoteok.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "APAC / Asia eligible (verify)",
+      "publishedDateLabel": "2026-12-29",
+      "createdAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
       "id": "jobicy_172879",
       "ownerId": "external_jobicy",
       "companyName": "Neuron7.ai",
@@ -3969,39 +4055,6 @@
         "Technical Support"
       ],
       "applicationUrl": "https://jobicy.com/jobs/172420-database-support-engineer-apac-2",
-      "sourceName": "Jobicy",
-      "sourceUrl": "https://jobicy.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "APAC / Asia eligible (verify)",
-      "publishedDateLabel": "2026-12-28",
-      "createdAt": "2026-12-28",
-      "updatedAt": "2026-12-28"
-    },
-    {
-      "id": "jobicy_172367",
-      "ownerId": "external_jobicy",
-      "companyName": "Clipboard",
-      "title": "Workforce Management - Real Time Analyst",
-      "slug": "172367-workforce-management-real-time-analyst-4",
-      "description": "About Clipboard\nOur mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and their families while providing essential care to millions of people across the U.S.\n\nFounded in 2016, we are a remote-first team of over 1,000 people building a top Y-Combinator company and have been profitable since 2022. We’re the leader in Long-Term Care staffing and are rapidly expanding into Home Health, Hospitals, and more, meaning we have more work to do than people to do it, and are growing our team to support millions more people and their communities.\n\nOverview\n\n📍 Remote Global - APAC \n\nWe are seeking a WFM Central - Real Time Analyst to serve as the central governance layer for live operations across multiple Lines of Business (LoB). This is not a traditional monitoring role; it is designed for a high-caliber, forensic operator who functions as an operational architect. You will be a trusted partner to operational leadership, responsible for continuing to evolve our operations to a standardized, and fiscally sound control model.\n\nThe ideal candidate possesses the technical \"know-how\" of a forensic analyst and the communication prowess of a business consultant, capable of telling a compelling story through data to stakeholders ranging from Team Leads to Directors. You won't just report that a queue is at risk; you will diagnose the business impact, identify the root cause, and prescribe the specific levers leadership must pull to preserve SLA and the customer experience. You will be the owner of all aspects of the support queues and ensure we are meeting our customers where they need us.\n\nResponsibilities\n\n• \nStakeholder Storytelling: Distill complex, \"noisy\" operational signals into high-impact narratives. You must be able to share in-depth observations and supporting data that tell a clear story to stakeholders, at all levels of leadership, on exactly what actions must be taken.\n\n• \nBusiness-Level Analysis: Go beyond the \"what\" and the \"why\" to analyze long-term business trends. Evaluate the financial efficiency of SLA safeguarding and the fiscal impact of current staffing vs. demand density.\n\n• \nOperational Control & Forensic Auditing: Serve as the authoritative \"voice of reason\" during incidents. Conduct forensic audits of agent behaviors such as \"On Hold\" abuse or status irregularities to ensure hidden capacity drains are eliminated.\n\n• \nCentralized Core Governance: Enact queue management playbooks for real-time levers across multiple LoBs, ensuring aggressive SLAs are preserved through structured accountability.\n\n• \nStrategic Planning & Optimization: Partner with WFM to create a concise feedback loop for continued improvement in planning and scheduling.\n\nQualifications\n\n• \nExceptional Communication: Proven ability to translate complex data into a clear jargon-free business story. You must be comfortable presenting actionable insights to senior leadership under high-pressure conditions.\n\n• \nAdvanced Forensic Analysis: Expert proficiency in Google Sheets is required, familiarity with Metabase preferred. You must be able to build complex, automated tracking tools and forensic audits from scratch. Not just for basic queue health, but also analyzing business data that influences our operations.\n\n• \nStrategic Judgment: Demonstrated",
-      "categoryId": "it-software",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "APAC",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "yearly",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "executive",
-      "skills": [
-        "Product & Operations"
-      ],
-      "applicationUrl": "https://jobicy.com/jobs/172367-workforce-management-real-time-analyst-4",
       "sourceName": "Jobicy",
       "sourceUrl": "https://jobicy.com",
       "status": "approved",
@@ -4211,7 +4264,7 @@
       "updatedAt": "2026-12-23"
     },
     {
-      "id": "wwr_73_TechnicalConsultant",
+      "id": "wwr_74_TechnicalConsultant",
       "ownerId": "external_wwr",
       "companyName": "Fiserv",
       "title": "Technical Consultant",
@@ -4278,7 +4331,7 @@
       "companyName": "Rackspace",
       "title": "GCP Cloud Administrator",
       "slug": "remote-gcp-cloud-administrator-rackspace-1139429",
-      "description": "Job Description â GCP Cloud Administrator\nRole Overview:\nResponsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.\nKey Responsibilities:\n\n• Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL.\n• Manage IAM roles, permissions, service accounts, and security configurations.\n• Implement approved standard and scheduled changes following change management procedures.\n• Configure and troubleshoot networking components, including VPCs, firewall rules, VPNs, and load balancers.\n• Monitor cloud infrastructure using Cloud Monitoring and Cloud Logging.\n• Must be Good in Billing related issues.\n• Support incident management, root cause analysis, and resolution of cloud-related issues.\n• Maintain infrastructure documentation and operational procedures.\n• Collaborate with application, network and OS teams to ensure smooth cloud operations.\n• Perform routine maintenance, configuration updates, and patch management.\n\nRequired Skills:\n\n• Hands-on experience with Google Cloud Platform (GCP) administration.\n• Knowledge of Compute Engine, Cloud Storage, Cloud SQL, VPC, IAM, and Cloud Monitoring.\n• Understanding of cloud networking, security, and access management.\n• Experience with Linux/Windows server administration and basic troubleshooting.\n• Familiarity with GCP billing, cost monitoring, and resource optimization.\n• Basic knowledge of Terraform is an added advantage.\nPreferred Certification:\n\n• Google Cloud Associate Cloud Engineer.\n&#xa;&#xa;About Rackspace\n\nRackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI platforms across private and public cloud environments. Through our Build | Operate | Innovate model, we deliver the engineering expertise, infrastructure and continuous operations enterprises need to deploy and operate AI reliably, reduce complexity and realize measurable value. Building on more than 25 years of experience operating complex enterprise technology, we help customers manage AI performance and costs while maintaining control over their data, technology choices and where their AI runs. Our vendor-neutral, model-agnostic capabilities give customers the flexibility to evolve as technology changes. Learn more at www.rackspace.com.\n\nLife at Rackspace\n\nThough we're all different, Rackers share a common goal: to be a valued member of a winning team on an inspiring mission. We bring our whole selves to work every day and embrace the belief that unique perspectives fuel innovation and help us better serve our customers and communities around the globe.\n\nWe welcome you to apply and want you to know that we're committed to providing equal employment opportunities without regard to age, color, disability, gender reassignment or identity or expression, genetic information, marital or civil partner status, pregnancy or maternity status, military or veteran status, nationality, ethnic or national origin, race, religion or belief, sexual orientation or any other legally protected characteristic. If you have a disability or special need that requires accommodation, please let us know.\n\nPlease mention the word **SATISFIED** and tag RMjAuNTUuOTUuMTky when applying to show you read the job post completely (#RMjAuNTUuOTUuMTky). This is a beta feature to avoid spam applicants. Companies can search these words to",
+      "description": "Job Description â GCP Cloud Administrator\nRole Overview:\nResponsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.\nKey Responsibilities:\n\n• Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL.\n• Manage IAM roles, permissions, service accounts, and security configurations.\n• Implement approved standard and scheduled changes following change management procedures.\n• Configure and troubleshoot networking components, including VPCs, firewall rules, VPNs, and load balancers.\n• Monitor cloud infrastructure using Cloud Monitoring and Cloud Logging.\n• Must be Good in Billing related issues.\n• Support incident management, root cause analysis, and resolution of cloud-related issues.\n• Maintain infrastructure documentation and operational procedures.\n• Collaborate with application, network and OS teams to ensure smooth cloud operations.\n• Perform routine maintenance, configuration updates, and patch management.\n\nRequired Skills:\n\n• Hands-on experience with Google Cloud Platform (GCP) administration.\n• Knowledge of Compute Engine, Cloud Storage, Cloud SQL, VPC, IAM, and Cloud Monitoring.\n• Understanding of cloud networking, security, and access management.\n• Experience with Linux/Windows server administration and basic troubleshooting.\n• Familiarity with GCP billing, cost monitoring, and resource optimization.\n• Basic knowledge of Terraform is an added advantage.\nPreferred Certification:\n\n• Google Cloud Associate Cloud Engineer.\n&#xa;&#xa;About Rackspace\n\nRackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI platforms across private and public cloud environments. Through our Build | Operate | Innovate model, we deliver the engineering expertise, infrastructure and continuous operations enterprises need to deploy and operate AI reliably, reduce complexity and realize measurable value. Building on more than 25 years of experience operating complex enterprise technology, we help customers manage AI performance and costs while maintaining control over their data, technology choices and where their AI runs. Our vendor-neutral, model-agnostic capabilities give customers the flexibility to evolve as technology changes. Learn more at www.rackspace.com.\n\nLife at Rackspace\n\nThough we're all different, Rackers share a common goal: to be a valued member of a winning team on an inspiring mission. We bring our whole selves to work every day and embrace the belief that unique perspectives fuel innovation and help us better serve our customers and communities around the globe.\n\nWe welcome you to apply and want you to know that we're committed to providing equal employment opportunities without regard to age, color, disability, gender reassignment or identity or expression, genetic information, marital or civil partner status, pregnancy or maternity status, military or veteran status, nationality, ethnic or national origin, race, religion or belief, sexual orientation or any other legally protected characteristic. If you have a disability or special need that requires accommodation, please let us know.\n\nPlease mention the word **SATISFIED** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to",
       "categoryId": "it-software",
       "sector": "private",
       "locationDivision": "Remote",
