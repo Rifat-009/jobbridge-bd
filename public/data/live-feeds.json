@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-29T18:46:40.883Z",
-  "totalJobs": 126,
-  "bangladeshEligibleCount": 126,
+  "syncedAt": "2026-12-30T05:55:48.786Z",
+  "totalJobs": 128,
+  "bangladeshEligibleCount": 128,
   "internshipCount": 10,
   "sourceCounts": {
     "Himalayas (Bangladesh)": 12,
@@ -11,11 +11,11 @@
     "Himalayas (Software)": 19,
     "Himalayas (Marketing)": 12,
     "Himalayas (Design)": 15,
-    "Himalayas (Support)": 18,
+    "Himalayas (Support)": 15,
     "Himalayas (Finance)": 19,
     "Himalayas (Data)": 18,
     "Himalayas (Latest 1)": 20,
-    "Himalayas (Latest 2)": 20,
+    "Himalayas (Latest 2)": 6,
     "Jobicy (APAC)": 50,
     "Jobicy (Worldwide)": 4,
     "Jobicy (Dev Anywhere)": 0,
@@ -31,15 +31,95 @@
     "Remotive (Marketing)": 0,
     "Remotive (Design)": 0,
     "RemoteOK (Full)": 100,
-    "Arbeitnow (p1)": 26,
-    "Arbeitnow (p2)": 34,
-    "Arbeitnow (p3)": 33,
-    "We Work Remotely (100)": 98
+    "Arbeitnow (p1)": 27,
+    "Arbeitnow (p2)": 32,
+    "Arbeitnow (p3)": 25,
+    "We Work Remotely (100)": 96
   },
   "errors": [],
   "jobs": [
     {
-      "id": "wwr_19_LiveShowProducerRemoteCa",
+      "id": "himalayas_pp_companies_g2i-inc_jobs_science-expert-ai-research-project",
+      "ownerId": "external_himalayas",
+      "companyName": "G2i Inc.",
+      "title": "Science Expert - AI Research Project",
+      "slug": "science-expert-ai-research-project",
+      "description": "About G2iWe are an AI engineering company based in Miami. We started in 2016. We help top AI labs, big companies, and startups find great engineers and build AI. Today, we have a network of more than 8,000 software engineers. We also run two well-known tech events in Miami: React Miami and AI Engineer Miami.\n\nAbout the roleToday's AI can answer a quick science question in seconds. What it still can't do is the long, careful work you do: build a model or a simulation, run it, check it against what's actually true in your field, find where it goes wrong, and fix it.\n\nA frontier AI lab needs problems like that to train its models, and somebody has to build them. That is the work. Most AI training work is annotation: you pick up a task someone else wrote and grade it. This is one step earlier. You write the task.\n\nWhat you'll do\n• Come up with original, realistic problems from your own field, ones a strong scientist or engineer would need real time to solve.\n\n• Build what's needed around each problem, including a working solution that proves it can be solved.\n\n• Define how to check the result, so only truly correct work passes and a shortcut or lucky guess doesn't.\n\n• Revise your tasks based on feedback from G2i reviewers until they meet the lab's quality bar.\n\nFields we're looking for\n• \nQuantum computing: algorithms, error correction, circuit simulation, hardware control.\n\n• \nComputational chemistry & materials: molecular dynamics, quantum chemistry and DFT, materials discovery.\n\n• \nWeather & climate: numerical weather prediction, climate modeling, data assimilation.\n\n• \nPhysics: computational physics, scientific simulation, condensed matter, optics.\n\n• \nBioinformatics: genomics pipelines, protein analysis, single-cell and transcriptomics.\n\n• \nChip design & EDA: RTL design, verification, physical design and timing.\n\nHow the process works\n• Apply here.\n\n• Join one of our short Info Sessions (20 minutes).\n\n• Complete a quick technical assessment (about 15 minutes).\n\n• Complete a short 3 to 4 day training, with reviewers to help you build your first task.\n\n• Start working on real tasks.\n\nRequirements\n• Deep, hands-on experience in one of the fields above, in research or industry.\n\n• Comfortable writing and reading code (for example Python, C++, Julia, Fortran, Verilog or the tools of your field).\n\n• You enjoy details and hard problems. No prior AI experience needed.\n\n• Your ideas and your words: no copied or AI-written tasks.\n\nPay and Flexibility\n• \nPaid in USD, per accepted task, not per hour: you'll see the rate and the terms in writing before you sign.\n\n• \nWork from home: the work is 100% remote, so you can do it from anywhere, with no commute.\n\n• \nFlexible hours: you set your own schedule and fit the work around your life (part-time friendly or full-time job).\n\nOriginally posted on Himalayas",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Worldwide",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "Science-Expert",
+        "AI-Research-Science",
+        "Scientific-AI-Specialist",
+        "AI-For-Scientific-Research",
+        "Research-AI-Scientist",
+        "AI-Science",
+        "AI-For-Science",
+        "AI-Scientist",
+        "AI-Research-Scientist",
+        "AI-Research"
+      ],
+      "applicationUrl": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api",
+      "sourceName": "Himalayas",
+      "sourceUrl": "https://himalayas.app",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "himalayas_layas_app_companies_peta-asia_jobs_asia-campaign-coordinator",
+      "ownerId": "external_himalayas",
+      "companyName": "PETA Asia",
+      "title": "Asia Campaign Coordinator",
+      "slug": "asia-campaign-coordinator",
+      "description": "• Develop and manage cutting-edge campaigns against companies and industries that abuse animals\n\n• Organize and attend street-theater-style protests in Asia\n\n• Coordinate campaigns and projects within the Asia office, liaising with PETA affiliates around the world to generate support for our campaigns\n\n• Work to create attention-grabbing viral videos, Web sites, and other interactive online campaigns in order to increase awareness of animal rights issues\n\n• Work to create provocative ad campaigns and other materials that further animal rights or push companies to change\n\n• Work to generate media coverage of our efforts through protests, celebrity support, and more\n\n• Act as a PETA spokesperson by helping with interviews with local and regional television outlets, radio stations, newspapers, and magazines across Asia\n\n• Passion for fighting cruelty to animals and a commitment to PETA’s objectives (applicant must be vegan)\n\n• Desire and willingness to participate in provocative campaigns\n\n• Strong oral and written communication skills\n\n• Outgoing and personable manner\n\n• Supportive position vis-à-vis PETA Asia’s philosophy and the ability to professionally advocate PETA Asia’s positions on issues\n\n• Ability and willingness to travel internationally\n\n• Excellent organizational skills\n\n• Ability to multitask\n\n• Thorough knowledge of animal rights issues preferred\n\n• Ability to deal patiently with the media\n\n• Located in an Asian time zone to be able to work effectively with team\n\nPETA Asia is dedicated to establishing and protecting the rights of all animals. We operate under the simple principle that animals are not ours to eat, wear, experiment on, or use for entertainment. PETA focuses its attention on the four areas in which the largest numbers of animals suffer the most intensely for the longest periods of time: in factory farms, laboratories, the clothing trade, and the entertainment industry.\n\nPETA Asia works through public education, cruelty investigations, research, animal rescue, legislation, special events, celebrity involvement, and protest campaigns.\n\nOriginally posted on Himalayas",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Dhaka",
+      "locationDistrict": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, B",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "3-5-years",
+      "skills": [
+        "Campaign-Coordinator",
+        "Animal-Rights-Advocacy",
+        "Public-Advocacy",
+        "Communications-Specialist",
+        "Fundraising-Campaign-Management",
+        "Marketing"
+      ],
+      "applicationUrl": "https://himalayas.app/companies/peta-asia/jobs/asia-campaign-coordinator?utm_source=api",
+      "sourceName": "Himalayas",
+      "sourceUrl": "https://himalayas.app",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Bangladesh eligible",
+      "publishedDateLabel": "2026-12-29",
+      "createdAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "wwr_18_LiveShowProducerRemoteCa",
       "ownerId": "external_wwr",
       "companyName": "Turtles",
       "title": "Live Show Producer (Remote - Canada)",
@@ -68,7 +148,7 @@
       "updatedAt": "2026-12-29"
     },
     {
-      "id": "wwr_20_MarketingContractor",
+      "id": "wwr_19_MarketingContractor",
       "ownerId": "external_wwr",
       "companyName": "Lessonface, PBC",
       "title": "Marketing Contractor",
@@ -126,7 +206,7 @@
       "updatedAt": "2026-12-28"
     },
     {
-      "id": "wwr_60_RemoteEventOperationsSpe",
+      "id": "wwr_63_RemoteEventOperationsSpe",
       "ownerId": "external_wwr",
       "companyName": "LC GROUP",
       "title": "Remote Event Operations Specialist",
@@ -477,7 +557,7 @@
       "updatedAt": "2026-12-24"
     },
     {
-      "id": "wwr_21_SalesDevelopmentRepresen",
+      "id": "wwr_20_SalesDevelopmentRepresen",
       "ownerId": "external_wwr",
       "companyName": "Chief Rebel",
       "title": "Sales Development Representative (SDR) – Fintech",
@@ -623,7 +703,7 @@
       "companyName": "LaBottega USA",
       "title": "$6K Monthly Customer Service Agent",
       "slug": "remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
-      "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nDO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nLa Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT.\nThe target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the requested information .\nLABOTTEGA COMPANY CAREER WEBPAGE\n\nPlease mention the word **AMIABILY** and tag RMjYwMDoxOTAwOjA6M2UwMDo6MWYwMA== when applying to show you read the job post completely (#RMjYwMDoxOTAwOjA6M2UwMDo6MWYwMA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nDO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nLa Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT.\nThe target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the requested information .\nLABOTTEGA COMPANY CAREER WEBPAGE\n\nPlease mention the word **AMIABILY** and tag RMjAuNTUuOTUuMTky when applying to show you read the job post completely (#RMjAuNTUuOTUuMTky). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "categoryId": "sales-marketing",
       "sector": "private",
       "locationDivision": "Remote",
@@ -708,7 +788,7 @@
       "companyName": "Awe Inspired",
       "title": "Video Editor",
       "slug": "remote-video-editor-awe-inspired-1139436",
-      "description": "About the RoleAwe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team.\n\nWhat You'll Work On• PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage\n• Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios\n• Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team\n• Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content\n• Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative\n• Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns\nWhat We're Looking For• Proven experience editing for ecommerce, DTC, or fashion/jewelry brands\n• Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise)\n• Strong sense of pacing for short-form and product-focused content\n• Able to take raw or B-roll-heavy footage and build a compelling edit without a shot-by-shot script, though our team can provide for more complicated edits\n• Experience adapting one asset into multiple cuts/aspect ratios efficiently\n• Comfortable with fast turnaround and high volume: multiple videos per day across a full-time workload\n• Strong written and spoken English for async feedback and briefs\nTools• Premiere Pro, Final Cut Pro, CapCut Pro or equivalent (required)\n• Familiarity with Videowise or similar video commerce platforms (preferred, not required)\n• Comfortable receiving footage/briefs via Google Drive and delivering via Frame.io\nWorking Style• Reports into the Director of Social and Content\n• Rolling workflow: briefs delivered weekly, edits reviewed and revised in rounds\n• Clear documentation and file naming expected for handoff and archiving\n• Minimum 4 hours of daily overlap with Pacific Time (PT), Monday to Friday, for briefs, reviews, and feedback calls\n• Day-to-day communication over Slack, with work tracked in Asana\nScope & Structure• Full-time, 40 hours per week, fully remote (outside the US)\n• Engaged as a full-time international contractor through Deel, paid monthly in USD\nTo ApplyPlease fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform\n\nPlease share:\n\n• Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits\n• How many short-form videos you typically edit in a full workday\n• Your location, time zone, and the hours you can overlap with Pacific Time\n\nPlease mention the word **INGENIOUSLY** and tag RMjYwMDoxOTAwOjA6M2UwMDo6MWYwMA== when applying to show you read the job post completely (#RMjYwMDoxOTAwOjA6M2UwMDo6MWYwMA==). This is a beta feature to avoid spam applicants. Companies can search these words to",
+      "description": "About the RoleAwe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team.\n\nWhat You'll Work On• PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage\n• Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios\n• Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team\n• Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content\n• Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative\n• Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns\nWhat We're Looking For• Proven experience editing for ecommerce, DTC, or fashion/jewelry brands\n• Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise)\n• Strong sense of pacing for short-form and product-focused content\n• Able to take raw or B-roll-heavy footage and build a compelling edit without a shot-by-shot script, though our team can provide for more complicated edits\n• Experience adapting one asset into multiple cuts/aspect ratios efficiently\n• Comfortable with fast turnaround and high volume: multiple videos per day across a full-time workload\n• Strong written and spoken English for async feedback and briefs\nTools• Premiere Pro, Final Cut Pro, CapCut Pro or equivalent (required)\n• Familiarity with Videowise or similar video commerce platforms (preferred, not required)\n• Comfortable receiving footage/briefs via Google Drive and delivering via Frame.io\nWorking Style• Reports into the Director of Social and Content\n• Rolling workflow: briefs delivered weekly, edits reviewed and revised in rounds\n• Clear documentation and file naming expected for handoff and archiving\n• Minimum 4 hours of daily overlap with Pacific Time (PT), Monday to Friday, for briefs, reviews, and feedback calls\n• Day-to-day communication over Slack, with work tracked in Asana\nScope & Structure• Full-time, 40 hours per week, fully remote (outside the US)\n• Engaged as a full-time international contractor through Deel, paid monthly in USD\nTo ApplyPlease fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform\n\nPlease share:\n\n• Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits\n• How many short-form videos you typically edit in a full workday\n• Your location, time zone, and the hours you can overlap with Pacific Time\n\nPlease mention the word **INGENIOUSLY** and tag RMjAuNTUuOTUuMTky when applying to show you read the job post completely (#RMjAuNTUuOTUuMTky). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this ",
       "categoryId": "design-creative",
       "sector": "private",
       "locationDivision": "Remote",
@@ -740,7 +820,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "id": "wwr_22_FullTimeVideoEditorRemot",
+      "id": "wwr_21_FullTimeVideoEditorRemot",
       "ownerId": "external_wwr",
       "companyName": "Awe Inspired",
       "title": "Full-Time Video Editor (Remote, Overseas)",
@@ -796,48 +876,6 @@
       "publishedDateLabel": "2026-12-22",
       "createdAt": "2026-12-22",
       "updatedAt": "2026-12-22"
-    },
-    {
-      "id": "himalayas_supply-talent_jobs_google-shopping-manager-remote-asia-based",
-      "ownerId": "external_himalayas",
-      "companyName": "We Supply Talent",
-      "title": "Google Shopping Manager (Remote, Asia-based)",
-      "slug": "google-shopping-manager-remote-asia-based-",
-      "description": "Google Shopping Manager  eCommerce / Performance Marketing (Remote, Asia-based)Location: Remote (Asia-based  team members currently in Malaysia, Cambodia, India, Philippines, Myanmar, and Vietnam)\nSchedule: Monday to Friday, 5:30 AM  2:30 PM UK time\n\nOur client is an award-winning UK-based digital marketing and technology company helping global retail brands scale their online growth through Google Shopping and paid media campaigns. With a growing presence across Asia, the company combines advanced automation technology and expert human management to deliver measurable results for clients across Europe, the Middle East, and Asia.\n\nThey are now seeking an experienced Google Shopping Manager to take ownership of campaign performance, lead optimisation strategies, and drive measurable growth. This role offers clear progression, with the opportunity to lead client relationships and eventually build and manage a regional team of 35 specialists once fully established in the role.\n\nThe position is fully remote and involves close collaboration with UK-based teams and international clients. Exceptional English communication and confidence in video and audio meetings are essential.\n\nKey Responsibilities\n• Lead the strategy, setup, and optimisation of Google Shopping and paid media campaigns for international retail brands\n\n• Manage and maintain product data feeds in Google Merchant Center\n\n• Analyse campaign data to identify insights, trends, and optimisation opportunities to improve ROI and sales performance\n\n• Oversee budget allocation and performance management across multiple accounts and product lines\n\n• Prepare and present detailed performance reports and growth insights to internal stakeholders\n\n• Collaborate with UK and Asia teams to ensure consistent delivery and campaign success\n\n• Once settled in, act as the primary client contact, delivering performance updates, insights, and strategic recommendations\n\n• Over time, lead and mentor a team of 35 regional specialists to support campaign operations and client growth\n\nCandidate Requirements\n• Minimum 3 years of hands-on experience managing Google Ads campaigns, with strong focus on Google Shopping\n\n• Proven proficiency with Google Merchant Center and product feed optimisation\n\n• Excellent English communication and presentation skills\n\n• Confident conducting video and audio meetings with international colleagues and clients\n\n• Strong analytical mindset with commercial acumen and attention to detail\n\n• Proficient in Excel and PowerPoint for performance reporting and analysis\n\n• Experience with Performance Max, Facebook Ads, or other paid media channels is a plus\n\n• Self-motivated, proactive, and able to manage multiple projects independently\n\n• Passionate about eCommerce, digital advertising, and performance marketing\n\nWhats on Offer\n• A fully remote leadership role within a fast-growing global digital agency\n\n• Opportunity to own Google Shopping strategy for leading international brands\n\n• Career growth potential to lead client relationships and manage a regional team (35 members)\n\n• Exposure to cutting-edge marketing technology and collaboration with experts across the UK, Europe, and Asia\n\n• Supportive, collaborative culture that values learning, growth, and innovation\n\nOriginally posted on Himalayas",
-      "categoryId": "it-software",
-      "sector": "private",
-      "locationDivision": "Dhaka",
-      "locationDistrict": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, B",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "yearly",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "Google-Shopping-Manager",
-        "Performance-Marketing-Manager",
-        "Paid-Media-Manager",
-        "Digital-Advertising-Manager",
-        "eCommerce-Marketing-Manager",
-        "Google-Shopping-Specialist",
-        "E-Commerce-PPC-Manager",
-        "E-Commerce-Advertising-Manager",
-        "Google-Ads-Manager",
-        "Growth"
-      ],
-      "applicationUrl": "https://himalayas.app/companies/we-supply-talent/jobs/google-shopping-manager-remote-asia-based?utm_source=api",
-      "sourceName": "Himalayas",
-      "sourceUrl": "https://himalayas.app",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Bangladesh eligible",
-      "publishedDateLabel": "2026-12-21",
-      "createdAt": "2026-12-21",
-      "updatedAt": "2026-12-21"
     },
     {
       "id": "himalayas_https___himalayas_app_companies_micro1_jobs_junior-lawyer",
@@ -950,7 +988,7 @@
       "updatedAt": "2026-12-19"
     },
     {
-      "id": "wwr_2_PythonCodingAITrainer",
+      "id": "wwr_1_PythonCodingAITrainer",
       "ownerId": "external_wwr",
       "companyName": "Code4AI",
       "title": "Python Coding AI Trainer",
@@ -979,7 +1017,7 @@
       "updatedAt": "2026-12-19"
     },
     {
-      "id": "wwr_3_PartTimeGrowthMarketingM",
+      "id": "wwr_2_PartTimeGrowthMarketingM",
       "ownerId": "external_wwr",
       "companyName": "Grouse Software Labs Inc",
       "title": "Part Time: Growth & Marketing Manager",
@@ -1291,7 +1329,7 @@
       "updatedAt": "2026-12-15"
     },
     {
-      "id": "wwr_4_HealthcareSalesSpecialis",
+      "id": "wwr_3_HealthcareSalesSpecialis",
       "ownerId": "external_wwr",
       "companyName": "Oasis Marketing Solutions",
       "title": "Healthcare Sales Specialist",
@@ -1818,35 +1856,6 @@
       "updatedAt": "2026-12-10"
     },
     {
-      "id": "wwr_92_VIPLeadNortheastAsia",
-      "ownerId": "external_wwr",
-      "companyName": "OKX",
-      "title": "VIP Lead, Northeast Asia",
-      "slug": "vip-lead-northeast-asia",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7080/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Northeast Asia (Remote) \n</p>\n\n<div class=\"ace-line ace-line old-record-id-doxus3bYvV5DS6icDHnquWbEcNb\">\n<div class=\"ace-line ace-line old-record-id-doxus3bYvV5DS6icDHnquWbEcNb\">\n<h2 class=\"heading-2 ace-line old-record-id-doxusl2cgB8vs7Q3ent4HKPgocd\"><strong>Who We Are</strong></h2>\n<div class=\"ace-line ace-line old-record-id-doxusNg8YunaXqsmUGGOjLzfpmh\">\n<div>\n<div class=\"ace-line ace-line old-record-id-RKOAdw3kVoh5EQxcr2juP3i0sTb\">\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">Across our multiple offices globally, we are united by our core principles: <em>We Before Me</em>, <em>Do the Right Thing</em>, and <em>Get Things Done</em>. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.</div>\n</div>\n</div>\n</div>\n<div>\n<div class=\"ace-line ace-line old-record-id-Y9usd0Vc5oLuEZxvabeuEyXOsih\">&nbsp;</div>\n</div>\n<div>\n<div class=\"ace-line ace-line old-record-id-CzjQdI1IWofbWMxmIahu6dAMsjc\">\n<div>\n<div>\n<div class=\"ace-line ace-line old-record-id-KMPBdj88ro9TRIxu8qhuqNcDsjh\">\n<h2 class=\"heading-2 ace-line old-record-id-doxusDiFgjU3xxMANmasykozERf\"><strong>About The Team</strong></h2>\n</div>\n<div class=\"ace-line ace-line old-record-id-BYgtdx3HToAC6txgrtTuvEi9sWf\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxusYYsSQBvGsQnHm2pyfPtOCO\">\n<div>\n<div class=\"ace-line ace-line old-record-id-EIF1davyGo2koBxxbN9uvKvVsoe\">\n<div>\n<div class=\"ace-line ace-line old-record-id-PO1QdzAbqoTbbsxZj83lncpMgCg\">An exciting opportunity for an experienced business development professional to lead our&nbsp;commercial activities in NEA.</div>\n<div class=\"ace-line ace-line old-record-id-PO1QdzAbqoTbbsxZj83lncpMgCg\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-ARJSdwVzjolBWCxEsStlnqISgIe\">You will be responsible for leading our commercial strategy for NEA and driving our growth through partnerships and key VIP client development.</div>\n<div class=\"ace-line ace-line old-record-id-A7OwdD6l0oNET3xDih9l89KKg4f\">&nbsp;</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"ace-line ace-line old-record-id-MdJbdkqkHo76QwxWAMLuN1WHs8d\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-MdJbdkqkHo76QwxWAMLuN1WHs8d\">\n<h2 class=\"heading-2 ace-line old-record-id-doxusC0ScijlHsAbE8dYk7NUSrd\"><strong>What You’ll Be Doing</strong></h2>\n</div>\n<div>\n<div>\n<div>\n<div>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-GqxNdYfk7oDiK4xbZTFl89J8gdg\">\n<div>Develop and execute comprehensive commercial strategy for OK",
-      "categoryId": "other",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "senior",
-      "skills": [
-        "Front-End Programming"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-10",
-      "createdAt": "2026-12-10",
-      "updatedAt": "2026-12-10"
-    },
-    {
       "id": "wwr_93_TechnicalProgramManagerB",
       "ownerId": "external_wwr",
       "companyName": "JetBrains",
@@ -2107,35 +2116,6 @@
       "updatedAt": "2026-12-07"
     },
     {
-      "id": "wwr_96_VIPRelationshipManagerNo",
-      "ownerId": "external_wwr",
-      "companyName": "OKX",
-      "title": "VIP Relationship Manager, Northeast Asia",
-      "slug": "vip-relationship-manager-northeast-asia",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7080/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Northeast Asia (Remote) \n</p>\n\n<div>\n<div>\n<div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\">\n<div>\n<div>\n<div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\">\n<div>\n<div>\n<div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\">\n<div>\n<div>\n<div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\">\n<div>\n<div>\n<div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">\n<div>\n<h2 class=\"heading-2 ace-line old-record-id-ARMWdtKDIowwlyxaSOuuzEqssIf\"><strong>Who We Are</strong></h2>\n<div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">Across our multiple offices globally, we are united by our core principles:&nbsp;<em>We Before Me</em>, <em>Do the Right Thing</em>, and <em>Get Things Done</em>. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the world, through our leading products OKX, OKX Wallet, OKLink and more.</div>\n</div>\n</div>\n</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">\n<div>\n<h2 class=\"heading-2 ace-line old-record-id-PiRwdXFmiomeQDxx0RUuDGJ1sag\"><strong>About the Opportunity</strong></h2>\n<div class=\"ace-line ace-line old-record-id-NrSYd8kjeoNTrexRDNsuNpZOsMd\">\n<p class=\"p1\">You'll be on the front line of OKX's VIP growth in Northeast Asia — building trusted relationships with high-value clients,&nbsp;delivering white-glove service, and turning client insights into action. This is a role for someone who thrives on ownership&nbsp;of their own book of clients and wants to deepen their expertise in crypto markets and VIP client management.</p>\n</div>\n<div class=\"ace-line ace-line old-record-id-GEUbd7sWzobkyGxnNNAufQyQsXe\">&nbsp;</div>\n<h2 class=\"heading-2 ace-line old-record-id-HytwdMMd1o5PQtxqi9QudDSMsWV\"><strong>What You’ll Be Doing</strong><strong>&nbsp;</strong></h2>\n<ul>\n<li class=\"p1\">Own and grow a portfolio of VIP clients in the NEA market, serving as their primary point of contact for product queries, service escalations, and account needs.</li>\n<li class=\"p1\">Build rapport with new and existin",
-      "categoryId": "other",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "Front-End Programming"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-07",
-      "createdAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
-    },
-    {
       "id": "wwr_97_InstitutionGrowthBusines",
       "ownerId": "external_wwr",
       "companyName": "OKX",
@@ -2368,7 +2348,7 @@
       "updatedAt": "2026-12-01"
     },
     {
-      "id": "wwr_5_CopyWriter",
+      "id": "wwr_4_CopyWriter",
       "ownerId": "external_wwr",
       "companyName": "Contra",
       "title": "Copy Writer",
@@ -2397,7 +2377,7 @@
       "updatedAt": "2026-12-01"
     },
     {
-      "id": "wwr_6_Contentwriter",
+      "id": "wwr_5_Contentwriter",
       "ownerId": "external_wwr",
       "companyName": "Contra",
       "title": "Content writer",
@@ -3272,7 +3252,7 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "id": "wwr_7_OnlineEnglishTeacher",
+      "id": "wwr_6_OnlineEnglishTeacher",
       "ownerId": "external_wwr",
       "companyName": "Native Camp",
       "title": "Online English Teacher",
@@ -3330,7 +3310,7 @@
       "updatedAt": "2026-10-27"
     },
     {
-      "id": "wwr_8_HeadofCommunications",
+      "id": "wwr_7_HeadofCommunications",
       "ownerId": "external_wwr",
       "companyName": "Tailscale",
       "title": "Head of Communications",
@@ -3359,7 +3339,7 @@
       "updatedAt": "2026-10-26"
     },
     {
-      "id": "wwr_9_SeniorStaffThreatIntelli",
+      "id": "wwr_8_SeniorStaffThreatIntelli",
       "ownerId": "external_wwr",
       "companyName": "TRM Labs",
       "title": "Senior / Staff Threat Intelligence Analyst, Hacks",
@@ -3446,7 +3426,7 @@
       "updatedAt": "2026-10-19"
     },
     {
-      "id": "wwr_10_EnterpriseSalesDevelopme",
+      "id": "wwr_9_EnterpriseSalesDevelopme",
       "ownerId": "external_wwr",
       "companyName": "Toptal",
       "title": "Enterprise Sales Development Representative",
@@ -3533,7 +3513,7 @@
       "updatedAt": "2026-08-05"
     },
     {
-      "id": "wwr_11_EntryLevelAccountManager",
+      "id": "wwr_10_EntryLevelAccountManager",
       "ownerId": "external_wwr",
       "companyName": "NoGigiddy",
       "title": "Entry-Level Account Manager",
@@ -3562,7 +3542,7 @@
       "updatedAt": "2026-05-20"
     },
     {
-      "id": "wwr_12_RemoteInsideSales",
+      "id": "wwr_11_RemoteInsideSales",
       "ownerId": "external_wwr",
       "companyName": "Your Resource Group LLC",
       "title": "Remote Inside Sales",
@@ -3591,7 +3571,7 @@
       "updatedAt": "2026-05-06"
     },
     {
-      "id": "wwr_13_InsideSalesAccountExecut",
+      "id": "wwr_12_InsideSalesAccountExecut",
       "ownerId": "external_wwr",
       "companyName": "Credit Wellness LLC",
       "title": "Inside Sales - Account Executive",
@@ -3620,7 +3600,7 @@
       "updatedAt": "2026-04-13"
     },
     {
-      "id": "wwr_14_RemoteDataEntryClerk",
+      "id": "wwr_13_RemoteDataEntryClerk",
       "ownerId": "external_wwr",
       "companyName": "NoGigiddy",
       "title": "Remote Data Entry Clerk",
@@ -3649,7 +3629,7 @@
       "updatedAt": "2025-11-11"
     },
     {
-      "id": "wwr_15_SeniorIndependentAIEngin",
+      "id": "wwr_14_SeniorIndependentAIEngin",
       "ownerId": "external_wwr",
       "companyName": "A.Team",
       "title": "Senior Independent AI Engineer / Architect",
@@ -3678,7 +3658,7 @@
       "updatedAt": "2024-06-16"
     },
     {
-      "id": "wwr_16_SeniorIndependentSoftwar",
+      "id": "wwr_15_SeniorIndependentSoftwar",
       "ownerId": "external_wwr",
       "companyName": "A.Team",
       "title": "Senior Independent Software Developer ($90-$170/hr)",
@@ -3707,7 +3687,7 @@
       "updatedAt": "2024-06-16"
     },
     {
-      "id": "wwr_17_SeniorShopifyDeveloperRe",
+      "id": "wwr_16_SeniorShopifyDeveloperRe",
       "ownerId": "external_wwr",
       "companyName": "Storetasker",
       "title": "Senior Shopify Developer (Remote + Flexible)",
@@ -3734,6 +3714,105 @@
       "publishedDateLabel": "2024-05-13",
       "createdAt": "2024-05-13",
       "updatedAt": "2024-05-13"
+    },
+    {
+      "id": "jobicy_173223",
+      "ownerId": "external_jobicy",
+      "companyName": "Convera",
+      "title": "Senior Software Engineer",
+      "slug": "173223-senior-software-engineer",
+      "description": "Senior Software Engineer- (Data Engineering, AWS & MLOPs)\n\nCore skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python\n\nLocation: Pune, India (Work from home)\n\nRole Overview\n\nWe are seeking a Senior Data Engineer to design, build and operate scalable data pipelines and analytical solutions using AWS and Snowflake. This role will integrate data from enterprise applications, APIs, databases and files, transforming it into reliable datasets for analytics, reporting and AI/ML use cases. The ideal candidate combines strong engineering skills with experience delivering secure, reliable and cost-effective data platforms in production.\n\nYou will be responsible for:\n\n• Design and maintain batch and incremental data ingestion pipelines from APIs, relational databases, SaaS applications and file sources.\n\n• Build AWS ingestion solutions using services such as Amazon S3, AWS Glue, Lambda, IAM and Step Functions.\n\n• Develop Snowflake data models and transformation pipelines using SQL, Python, dbt or equivalent tools.\n\n• Implement Bronze, Silver and Gold layers within a medallion architecture, with clear data contracts and lineage.\n\n• Process structured and semi-structured data, including JSON, CSV and Parquet.\n\n• Implement change data capture, incremental loading, deduplication, schema evolution and historical data management.\n\n• Integrate datasets across systems using consistent business keys, reference mappings and transformation rules.\n\n• Build data quality checks, reconciliation controls, monitoring, alerting and recovery procedures.\n\n• Optimize Snowflake queries, warehouse usage and storage to improve performance and control costs.\n\n• Implement access controls, encryption, secrets management and data protection requirements.\n\n• Establish automated testing, CI/CD and repeatable deployment practices for data pipelines.\n\n• Troubleshoot production issues, perform root cause analysis and improve pipeline reliability.\n\n• Collaborate with analysts, data scientists, architects and business stakeholders to translate requirements into technical solutions.\n\n• Maintain technical documentation and provide engineering guidance through design and code reviews.\n\nYou should apply if you have:\n\n• 8+ years of professional experience in data engineering, data warehousing, ETL/ELT development or related roles.\n\n• Strong hands-on experience with AWS and Snowflake in production environments.\n\n• Advanced SQL skills, including complex transformations, analytical functions and query optimization.\n\n• Strong Python skills for API integrations, data processing, automation and error handling.\n\n• Experience building ingestion pipelines with pagination, authentication, rate limiting, retries and checkpointing.\n\n• Experience with Snowflake capabilities such as stages, storage integrations, COPY INTO, Snowpipe, Streams and Tasks.\n\n• Experience with transformation frameworks such as dbt or equivalent SQL-based tooling.\n\n• Experience with orchestration tools such as Apache Airflow, AWS Step Functions or equivalent platforms.\n\n• Strong understanding of dimensional modeling, slowly changing dimensions and incremental processing.\n\n• Experience implementing data quality, observability, lineage and operational support practices.\n\n• Proficiency with Git, code reviews and CI/CD.\n\n• Strong problem-solving, communication and stakeholder collaboration skills.\n\nPreferred Qualifications\n\n• Experience preparing and managing datasets for AI/ML, including feature eng",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "APAC",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "Data Science & Analytics"
+      ],
+      "applicationUrl": "https://jobicy.com/jobs/173223-senior-software-engineer",
+      "sourceName": "Jobicy",
+      "sourceUrl": "https://jobicy.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "APAC / Asia eligible (verify)",
+      "publishedDateLabel": "2026-12-29",
+      "createdAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "jobicy_173210",
+      "ownerId": "external_jobicy",
+      "companyName": "OKX",
+      "title": "VIP Relationship Manager, Northeast Asia",
+      "slug": "173210-vip-relationship-manager-northeast-asia",
+      "description": "Who We Are\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n\nAcross our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the world, through our leading products OKX, OKX Wallet, OKLink and more.\n\nAbout the Opportunity\nYou'll be on the front line of OKX's VIP growth in Northeast Asia — building trusted relationships with high-value clients, delivering white-glove service, and turning client insights into action. This is a role for someone who thrives on ownership of their own book of clients and wants to deepen their expertise in crypto markets and VIP client management.\n\nWhat You’ll Be Doing \n\n• Own and grow a portfolio of VIP clients in the NEA market, serving as their primary point of contact for product queries, service escalations, and account needs.\n\n• Build rapport with new and existing clients through proactive outreach, regular check-ins, and tailored support.\n\n• Monitor key client behaviour and trading patterns; flag risks and opportunities to the wider team.\n\n• Coordinate with internal teams (product, operations, compliance) to resolve client issues quickly and deliver a seamless experience.\n\n• Support client acquisition through offline events, campaigns, and referral programmes.\n\n• Maintain clean, up-to-date client records and contribute to weekly reporting on portfolio health.\n\n• Execute on team-defined VIP service standards and escalation protocols.\n\nWhat We Look For In You \n\n• 4+ years of experience in client services, private banking, wealth management, or financial sales — preferably within an international financial institution.\n\n• Track record of managing HNW or institutional client relationships end-to-end.\n\n• Familiarity with trading platforms or crypto exchanges is a strong plus.\n\n• Organised, detail-oriented, and able to manage multiple client needs \n\nPerks & Benefits \n\n• \nCompetitive total compensation package\n\n• \nL&D programs and Education subsidy for employees' growth and development\n\n• \nVarious team building programs and company events\n\n• \nMore that we love to tell you along the process!\n\nNotice:\n\nAll official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website.\n\nInformation collected and processed as part of the recruitment process of any job application you choose to submit is subject to OKX's Candidate Privacy Notice.",
+      "categoryId": "customer-support",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "APAC",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "1-2-years",
+      "skills": [
+        "Customer Support & Success"
+      ],
+      "applicationUrl": "https://jobicy.com/jobs/173210-vip-relationship-manager-northeast-asia",
+      "sourceName": "Jobicy",
+      "sourceUrl": "https://jobicy.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "APAC / Asia eligible (verify)",
+      "publishedDateLabel": "2026-12-29",
+      "createdAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "jobicy_173204",
+      "ownerId": "external_jobicy",
+      "companyName": "OKX",
+      "title": "VIP Lead, Northeast Asia",
+      "slug": "173204-vip-lead-northeast-asia",
+      "description": "Who We Are\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. \n\nAcross our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.\n\nAbout The Team\nAn exciting opportunity for an experienced business development professional to lead our commercial activities in NEA.\n\nYou will be responsible for leading our commercial strategy for NEA and driving our growth through partnerships and key VIP client development.\n\nWhat You’ll Be Doing\n\n• \nDevelop and execute comprehensive commercial strategy for OKX in NEA that aligns with business growth objectives.\n\n• \nFormulate revenue strategy and revenue optimisation based on the product offerings of OKX in NEA.\n\n• \nWork closely with the executive leadership team to contribute to the overall strategic direction of the company.\n\n• \nLead our partnership work in NEA through identifying the right partners to work with, plus executing any partnership negotiations.\n\n• \nManage relationships with key clients in the NEA ensuring positive customer experience.\n\n• \nDrive cross-functional focus on customer outcomes, value and experience.\n\n• \nBuild strong alignment between sales, marketing, product, finance and other related business areas.\n\n• \nAnalyse market trends and customer insights to inform strategic decision and product innovation.\n\nWhat We Look For In You\n\n• \nBachelor's degree in Finance, Economics, Business Administration, or related field. MBA or relevant advanced degree preferred.\n\n• \nExperience in the Crypto or Traditional Finance sectors, with a significant portion in a leadership role.\n\n• \nDemonstrated ability to develop and implement successful commercial strategies in the derivatives space.\n\n• \nStrong understanding of futures and options products, market dynamics, market data and indicies.\n\n• \nUnderstanding of the NEA crypto and finance regulatory environments.\n\n• \nHighly sociable, confident, and a commercially-minded communicator.\n\n• \nExceptional leadership, communication, and interpersonal skills.\n\n• \nProven track record of achieving revenue growth and market expansion.\n\n• \nAbility to navigate complex negotiations and forge strong relationships with clients and partners. \n\nNice-To-Haves\n\n• \nPrior experience working at a crypto exchange.\n\n• \nPassionate about blockchain technology and the crypto space.\n\nPerks & Benefits \n\n• \nCompetitive total compensation package\n\n• \nVarious team building programs and company events\n\n• \nMore that we love to tell you along the process!\n\nNotice:\n\nAll official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website.\n\nInformation collected and processed as part of the recruitment process of any job application you choose to submit is subject to OKX's Candidate Privacy Notice.",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "APAC",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "executive",
+      "skills": [
+        "Business Development"
+      ],
+      "applicationUrl": "https://jobicy.com/jobs/173204-vip-lead-northeast-asia",
+      "sourceName": "Jobicy",
+      "sourceUrl": "https://jobicy.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "APAC / Asia eligible (verify)",
+      "publishedDateLabel": "2026-12-29",
+      "createdAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
     },
     {
       "id": "jobicy_173114",
@@ -4132,7 +4211,7 @@
       "updatedAt": "2026-12-23"
     },
     {
-      "id": "wwr_72_TechnicalConsultant",
+      "id": "wwr_73_TechnicalConsultant",
       "ownerId": "external_wwr",
       "companyName": "Fiserv",
       "title": "Technical Consultant",
@@ -4199,7 +4278,7 @@
       "companyName": "Rackspace",
       "title": "GCP Cloud Administrator",
       "slug": "remote-gcp-cloud-administrator-rackspace-1139429",
-      "description": "Job Description â GCP Cloud Administrator\nRole Overview:\nResponsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.\nKey Responsibilities:\n\n• Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL.\n• Manage IAM roles, permissions, service accounts, and security configurations.\n• Implement approved standard and scheduled changes following change management procedures.\n• Configure and troubleshoot networking components, including VPCs, firewall rules, VPNs, and load balancers.\n• Monitor cloud infrastructure using Cloud Monitoring and Cloud Logging.\n• Must be Good in Billing related issues.\n• Support incident management, root cause analysis, and resolution of cloud-related issues.\n• Maintain infrastructure documentation and operational procedures.\n• Collaborate with application, network and OS teams to ensure smooth cloud operations.\n• Perform routine maintenance, configuration updates, and patch management.\n\nRequired Skills:\n\n• Hands-on experience with Google Cloud Platform (GCP) administration.\n• Knowledge of Compute Engine, Cloud Storage, Cloud SQL, VPC, IAM, and Cloud Monitoring.\n• Understanding of cloud networking, security, and access management.\n• Experience with Linux/Windows server administration and basic troubleshooting.\n• Familiarity with GCP billing, cost monitoring, and resource optimization.\n• Basic knowledge of Terraform is an added advantage.\nPreferred Certification:\n\n• Google Cloud Associate Cloud Engineer.\n&#xa;&#xa;About Rackspace\n\nRackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI platforms across private and public cloud environments. Through our Build | Operate | Innovate model, we deliver the engineering expertise, infrastructure and continuous operations enterprises need to deploy and operate AI reliably, reduce complexity and realize measurable value. Building on more than 25 years of experience operating complex enterprise technology, we help customers manage AI performance and costs while maintaining control over their data, technology choices and where their AI runs. Our vendor-neutral, model-agnostic capabilities give customers the flexibility to evolve as technology changes. Learn more at www.rackspace.com.\n\nLife at Rackspace\n\nThough we're all different, Rackers share a common goal: to be a valued member of a winning team on an inspiring mission. We bring our whole selves to work every day and embrace the belief that unique perspectives fuel innovation and help us better serve our customers and communities around the globe.\n\nWe welcome you to apply and want you to know that we're committed to providing equal employment opportunities without regard to age, color, disability, gender reassignment or identity or expression, genetic information, marital or civil partner status, pregnancy or maternity status, military or veteran status, nationality, ethnic or national origin, race, religion or belief, sexual orientation or any other legally protected characteristic. If you have a disability or special need that requires accommodation, please let us know.\n\nPlease mention the word **SATISFIED** and tag RMjYwMDoxOTAwOjA6M2UwMDo6MWYwMA== when applying to show you read the job post completely (#RMjYwMDoxOTAwOjA6M2UwMDo6MWYwMA==). This is a beta feature to avoid spam applicants. Com",
+      "description": "Job Description â GCP Cloud Administrator\nRole Overview:\nResponsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.\nKey Responsibilities:\n\n• Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL.\n• Manage IAM roles, permissions, service accounts, and security configurations.\n• Implement approved standard and scheduled changes following change management procedures.\n• Configure and troubleshoot networking components, including VPCs, firewall rules, VPNs, and load balancers.\n• Monitor cloud infrastructure using Cloud Monitoring and Cloud Logging.\n• Must be Good in Billing related issues.\n• Support incident management, root cause analysis, and resolution of cloud-related issues.\n• Maintain infrastructure documentation and operational procedures.\n• Collaborate with application, network and OS teams to ensure smooth cloud operations.\n• Perform routine maintenance, configuration updates, and patch management.\n\nRequired Skills:\n\n• Hands-on experience with Google Cloud Platform (GCP) administration.\n• Knowledge of Compute Engine, Cloud Storage, Cloud SQL, VPC, IAM, and Cloud Monitoring.\n• Understanding of cloud networking, security, and access management.\n• Experience with Linux/Windows server administration and basic troubleshooting.\n• Familiarity with GCP billing, cost monitoring, and resource optimization.\n• Basic knowledge of Terraform is an added advantage.\nPreferred Certification:\n\n• Google Cloud Associate Cloud Engineer.\n&#xa;&#xa;About Rackspace\n\nRackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI platforms across private and public cloud environments. Through our Build | Operate | Innovate model, we deliver the engineering expertise, infrastructure and continuous operations enterprises need to deploy and operate AI reliably, reduce complexity and realize measurable value. Building on more than 25 years of experience operating complex enterprise technology, we help customers manage AI performance and costs while maintaining control over their data, technology choices and where their AI runs. Our vendor-neutral, model-agnostic capabilities give customers the flexibility to evolve as technology changes. Learn more at www.rackspace.com.\n\nLife at Rackspace\n\nThough we're all different, Rackers share a common goal: to be a valued member of a winning team on an inspiring mission. We bring our whole selves to work every day and embrace the belief that unique perspectives fuel innovation and help us better serve our customers and communities around the globe.\n\nWe welcome you to apply and want you to know that we're committed to providing equal employment opportunities without regard to age, color, disability, gender reassignment or identity or expression, genetic information, marital or civil partner status, pregnancy or maternity status, military or veteran status, nationality, ethnic or national origin, race, religion or belief, sexual orientation or any other legally protected characteristic. If you have a disability or special need that requires accommodation, please let us know.\n\nPlease mention the word **SATISFIED** and tag RMjAuNTUuOTUuMTky when applying to show you read the job post completely (#RMjAuNTUuOTUuMTky). This is a beta feature to avoid spam applicants. Companies can search these words to",
       "categoryId": "it-software",
       "sector": "private",
       "locationDivision": "Remote",
