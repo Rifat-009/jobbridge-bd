@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-30T14:00:20.533Z",
-  "totalJobs": 130,
-  "bangladeshEligibleCount": 130,
+  "syncedAt": "2026-12-31T00:01:29.551Z",
+  "totalJobs": 134,
+  "bangladeshEligibleCount": 134,
   "internshipCount": 11,
   "sourceCounts": {
     "Himalayas (Bangladesh)": 13,
@@ -10,14 +10,14 @@
     "Himalayas (Junior/Entry)": 20,
     "Himalayas (Software)": 19,
     "Himalayas (Marketing)": 12,
-    "Himalayas (Design)": 15,
+    "Himalayas (Design)": 14,
     "Himalayas (Support)": 15,
     "Himalayas (Finance)": 19,
     "Himalayas (Data)": 18,
     "Himalayas (Latest 1)": 20,
     "Himalayas (Latest 2)": 18,
     "Jobicy (APAC)": 50,
-    "Jobicy (Worldwide)": 4,
+    "Jobicy (Worldwide)": 3,
     "Jobicy (Dev Anywhere)": 0,
     "Jobicy (Marketing Anywhere)": 0,
     "Jobicy (Design Anywhere)": 0,
@@ -32,8 +32,8 @@
     "Remotive (Design)": 0,
     "RemoteOK (Full)": 100,
     "Arbeitnow (p1)": 42,
-    "Arbeitnow (p2)": 24,
-    "Arbeitnow (p3)": 35,
+    "Arbeitnow (p2)": 20,
+    "Arbeitnow (p3)": 34,
     "We Work Remotely (100)": 96
   },
   "errors": [],
@@ -76,7 +76,183 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_0_SeniorCybersecurityEngin",
+      "id": "himalayas_companies_sullihosting_jobs_business-consultant-inside-sales",
+      "ownerId": "external_himalayas",
+      "companyName": "SulliHosting",
+      "title": "Business Consultant - Inside Sales",
+      "slug": "business-consultant-inside-sales",
+      "description": "Position: Business Consultant - Inside Sales\n\nOffice Location: Remote Offices, Anywhere in the world!\n\nRequirements / Essential Duties\n\n • Ability to call on and word directly with C level executives in small to large size businesses.\n • Previous account management expierence recommended but not manditory.\n • Must be willing to learn\n • Knowledge of Software as a Service products, Microsoft Dynamics, and Exchange products is suggested\n • Strong presentation, verbal and communication skills are essential\n • Demonstration of sales ability and technical aptitude is essential\n • Knowledge and track record of terriotry development including new business accounts\n • Proficient with Microsoft Word, Excel and Outlook is prefered\n • Previous experience working with Software as a Service products is suggested\n • Able to sell to businesses of all sizes\n Originally posted on Himalayas",
+      "categoryId": "sales-marketing",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Worldwide",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "contract",
+      "workMode": "remote",
+      "experienceLevel": "3-5-years",
+      "skills": [
+        "Inside-Sales",
+        "Business-Consulting",
+        "SaaS-Sales",
+        "Sales-Consultant",
+        "B2B-Sales",
+        "Sales"
+      ],
+      "applicationUrl": "https://himalayas.app/companies/sullihosting/jobs/business-consultant-inside-sales?utm_source=api",
+      "sourceName": "Himalayas",
+      "sourceUrl": "https://himalayas.app",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "jobicy_173561",
+      "ownerId": "external_jobicy",
+      "companyName": "Canonical",
+      "title": "Cloud Field Engineer",
+      "slug": "173561-cloud-field-engineer-2",
+      "description": "Help global companies embrace the latest private cloud infrastructure, Linux and cloud native operations, and open source applications. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Linux Ubuntu, OpenStack, Kubernetes and a wide range of associated technology.\n\nThis role has very diverse responsibilities. The team members are Linux and cloud solutions architects for our customers, designing private and public cloud solutions fitting their workload needs. They are the cloud consultants who work hands-on with the technologies by deploying, testing and handing over the solution to our support or managed services team at the end of a project. They are also software engineers who use Python to develop Kubernetes operators and Linux open source infrastructure-as-code.\n\nThe people who love this role are developers who like to solve customer problems through architecture, presentations and training.\n\nLocation: This role will be home based.\n\nWhat your day will look like\n\n• Work across the entire Linux stack, from kernel, networking, storage, to applications\n\n• Work in Python to design and deliver open source code\n\n• Architect cloud infrastructure solutions like OpenStack, Kubernetes, Ceph, Hadoop and Spark either On-Premises or in Public Cloud (AWS, Azure, Google Cloud)\n\n• Coach and develop your colleagues where you have insights\n\n• Grow a healthy, collaborative engineering culture in line with the company values\n\n• Work from the comfort of your home\n\n• Global travel up to 25% of time for internal and external events\n\nWhat we are looking for in you\n\n• University degree in Computer Science or related software engineering expertise\n\n• You have sound knowledge of cloud computing concepts & technologies, such as Kubernetes, OpenStack, AWS, GCP, Azure, Ceph, etc.\n\n• You have practical knowledge of Linux and networking\n\n• You have Intermediate to Advanced level of Python programming skills\n\n• You are a dynamic person who loves to jump in new projects and interact with people\n\n• You have a demonstrated drive for continual learning\n\n• Excellent communication and presentation skills (English)\n\n• You have great organisational skills and follow-up reliably on commitments\n\n• (Optional) You speak a second language\n\nWhat you’ll learn\n\n• OpenStack and Kubernetes infrastructure\n\n• Linux Ubuntu and networking knowledge\n\n• Wide range of open source applications and skills\n\n• Work directly with customers in a range of different businesses \n\n• Real-life and hands-on exposure to a wide range of emerging technologies and tools \n\nWhat we offer you\n\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven quarterly bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n\n• Distributed work environment with twice-yearly team sprints in person - we’ve been working remotely since 2004!\n\n• Personal learning and development budget of USD 2,000 per year\n\n• Annual compensation review\n\n• Recognition rewards\n\n• 40 days annual leave per annum, including public holidays and our All Company holiday periods\n\n• Maternity and paternity leave\n\n• Employee Assistance Programme\n\n• Opportunity to trav",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "1-2-years",
+      "skills": [
+        "DevOps & Infrastructure"
+      ],
+      "applicationUrl": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+      "sourceName": "Jobicy",
+      "sourceUrl": "https://jobicy.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "jobicy_173461",
+      "ownerId": "external_jobicy",
+      "companyName": "Flex",
+      "title": "Software Engineer II, Risk Engineering",
+      "slug": "173461-software-engineer-ii-risk-engineering",
+      "description": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and allowing eligible on time payments to help build a positive credit history, Flex puts households back in control of their cash flow.\n\nThat work brings together people with different perspectives who challenge the status quo and take ownership of solving difficult problems. For you, that means doing the best work of your career next to people who make you better, and together bringing ideas to life that make a real impact for the people we serve.\n\nAbout the role\nFlex is looking for a Senior Software Engineer to join our Risk Engineering team. This role involves spearheading the implementation of platforms and APIs crucial for supporting business features within the risk management domain.\n\nThe Risk Engineering team is dedicated to mitigating credit risk, fraud risk, and risk for launching new products. Our mission is to enhance Flex app accessibility for customers while safeguarding against improper use and unauthorized access by identifying and preventing misuse across all core product areas.\n\nThe following are some projects/systems in the Risk Platform you will have opportunities to work with:\n\n• Core decision platform, which is an end-to-end solution for the enterprise decision management lifecycle, including business rule management, analytics, process management, and ML/AI.\n\n• Event data stream ingestion, which supports near real-time fraud rules setup. \n\n• Advanced a/b testing and experimentation capabilities for our customers so they can leverage greedy algorithms and fight fraud. \n\nWhat you’ll do\n\n• Build decision platform / machine learning solutions to respond to/mitigate business risks in Flex.\n\n• Design and develop 24/7 high-scale APIs and distributed systems. The tech stack will be on AWS. Java would be the language for the existing codebase. Java Spring Boot will be the framework. \n\n• Work closely with product, design, and engineering peers to launch new features across our web and mobile platforms.\n\nQualifications\nMinimum Qualifications\n\n• Must-have: Experience working in a risk engineering team, specializing in rules engine architecture or risk/credit/fraud systems.\n\n• 4+ years of professional software development experience.\n\n• 3+ years of hands-on experience with Java.\n\n• 1+ years of experience with React.js or React Native.\n\n• 1+ years of experience with TypeScript.\n\n• Having experience building high-quality mobile and web UIs to specifications is a must to have.\n\n• Proficient in Java frameworks and tools used at Flex, including Spring (core/web/boot), Gradle, JUnit, and JVM (memory/performance tuning, GC).\n\n• Experience with Service-Oriented Architecture, REST APIs, Message Queues, and scalable architectures.\n\n• Experience with architectures and tools in React Native and React ecosystems (Hooks, Components, Context, Redux).\n\n• Experience with AWS (EKS, Aurora RDS, Elasticache, DynamoDB) and containerization tools.\n\nPreferred Qualifications\n\n• Proficient in CI/CD systems (preferably GitHub Actions), git, and automation.\n\n• Skilled in observability and monitoring tools, such as Datadog, to ensure high availability.\n\n• Experienced with big data platforms and tooling, including Snowflake.\n\n• Proficient in Infrastructure as Code, using ",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "Software Engineering"
+      ],
+      "applicationUrl": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "sourceName": "Jobicy",
+      "sourceUrl": "https://jobicy.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "remoteok_1139586",
+      "ownerId": "external_remoteok",
+      "companyName": "Fundingo",
+      "title": "Lead Salesforce Developer",
+      "slug": "remote-lead-salesforce-developer-fundingo-1139586",
+      "description": "ABOUT THE ROLE\n\nFundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integrations, and data migrations that fit Fundingo to how each customer runs their business.\n\nAs a Lead Salesforce Developer, you'll set the technical direction for our delivery projects. You'll make the architecture decisions, own our Git-based development process and code standards, review the team's code, and direct the work of the Salesforce developers on each project. You'll also take part in internal strategy discussions and join sales conversations with prospective clients who need integration expertise.\n\nThis is a hands-on technical leadership role, with development in Apex and Lightning Web Components as the primary focus. Youâll also lead technical design, review code, and guide developers on assigned delivery projects. The balance will vary based on project complexity and team needs.\n\nYou'll direct the developers' work on your projects, but this isn't a people-management role: developers don't report to you, and you won't handle things like time-off requests. It is also not an admin or configuration role.\n\nWHAT YOUâLL DO\n\nArchitecture and technical direction\n\n• Own the technical design for delivery projects, including automation, integration patterns, and how custom work extends Fundingo without fighting it. Document and communicate these designs so the team and the customer can understand them.\n\n• Choose the right tool for each requirement, whether that's Apex, Flow, Lightning Web Components, or configuration, and know when not to write code.\n\n• Weigh speed, scalability, and maintainability against each other, and communicate these considerations to the team.\n\n• Design integrations with outside systems like payment processors, accounting systems, and document providers that are reliable and easy to support.\n\nDevelopment process and code quality\n\n• Own the Git-based development workflow for delivery projects, including branching, pull requests, merge rules, and deployment practices, aligned with Fundingoâs company-wide engineering standards.\n\n• Use and enforce our company's coding standards, naming conventions, and design patterns, and make sure the implementation team follows them.\n\n• Review pull requests for correctness, security, performance, test quality, and fit with the design. Your feedback should help developers grow, not just get their code merged.\n\nTeam leadership and communication\n\n• Lead the developers' work on each project by assigning and sequencing tasks, pairing with them, unblocking them, and helping them improve their design and debugging skills.\n\n• Work with the Implementation Specialists and Business Analysts to break customer requirements into well-scoped work, and help project managers estimate, plan, and sequence it.\n\n• Raise the technical skill level of Fundingoâs developers and Salesforce admins through code reviews, pairing, best-practice guidance, and knowledge sharing.\n\n• Lead technical discovery and design sessions with customers. Turn business requirements into technical designs, and explain constraints, options, and tradeoffs in plain language.\n\n• Act as the technical point of contact for customers' IT teams and outside vendors on integrations, data migrations, and escalations.\n\n• Support sales and leadership by joining c",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Worldwide",
+      "salaryMin": 130000,
+      "salaryMax": 160000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "paid",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "senior",
+      "skills": [
+        "salesforce",
+        "dev",
+        "design",
+        "infosec",
+        "education",
+        "consulting",
+        "technical",
+        "customer support",
+        "testing",
+        "web dev"
+      ],
+      "applicationUrl": "https://remoteok.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+      "sourceName": "RemoteOK",
+      "sourceUrl": "https://remoteok.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "salaryDisplayText": "USD 130,000 – 160,000/yr",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_0_BasqueEuskaraEnglishRemo",
+      "ownerId": "external_wwr",
+      "companyName": "Modsquad",
+      "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
+      "slug": "basque-euskara-english-remote-customer-support-phone-email",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0001/8643/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> USA\n    <br /><strong>URL:</strong> <a href=\"https://modsquad.com/\">https://modsquad.com/</a>\n</p>\n\n<h1><strong>We Could Use Someone Like You in Our Crew.</strong></h1>\n<p><strong>Note: Candidates may reside in any country, provided they are legally authorized to work in their country of residence.</strong></p>\n<p><strong>ModSquad</strong> has partnered with a leading music streaming platform and is looking for experienced Customer Support Advisors to join our fully remote team!</p>\n<p>We're seeking individuals with <strong>full professional proficiency in Basque/Euskara and English</strong> to support customers through inbound phone calls and email.</p>\n<h2>What You'll Do</h2>\n<ul>\n<li>Provide customer support in Basque/Euskara and English.</li>\n<li>Respond to customer inquiries, troubleshoot issues, and find solutions.</li>\n<li>Navigate multiple systems while maintaining accurate customer records.</li>\n<li>Follow established support procedures, security requirements, and escalation guidelines.</li>\n</ul>\n<h2>What We're Looking For</h2>\n<ul>\n<li>Professional-level spoken and written Basque/Euskara proficiency.</li>\n<li>Strong spoken and written English skills.</li>\n<li>Excellent communication, active listening, and problem-solving skills.</li>\n<li>Previous customer support or call center experience preferred.</li>\n<li>Comfortable handling inbound calls and email inquiries.</li>\n<li>Reliable internet and a suitable remote workspace.</li>\n<li>Availability to work within Spanish business hours.</li>\n</ul>\n<h2>Orientation &amp; Production Schedule</h2>\n<p><strong>Orientation:</strong> 9 weeks | 40 hours per week</p>\n<ul>\n<li>Monday - Friday: 12:00 AM - 9:00 AM PT</li>\n</ul>\n<p><strong>Production:</strong></p>\n<ul>\n<li>Monday - Friday | 12:00 AM - 9:00 AM PT</li>\n<li>After completing orientation, a minimum commitment of <strong>25 hours per week</strong> is required.</li>\n<li>Weekend availability may be required in the future.</li>\n</ul>\n<h2>Workspace Requirements</h2>\n<ul>\n<li>Windows 11 or macOS Sequoia/Tahoe.</li>\n<li>Minimum <strong>8 GB RAM</strong> (16 GB recommended).</li>\n<li>Broadband internet with at least <strong>40 Mbps download speed</strong>.</li>\n<li>Webcam or smartphone capable of taking clear photos.</li>\n<li>Ability to install ModSquad security software and a mobile 2FA app.</li>\n<li><strong>Dual monitors strongly recommended.</strong></li>\n</ul>\n<p><strong>Please note: A Chromebook is not sufficient for ModSquad projects.</strong><br><br><strong>About ModSquad:</strong></p>\n<p>ModSquad has been reinventing the Customer Experience Services industry since 2007. Top brands around the globe turn to us for customer support, content moderation, trust and safety, community management, and social media services. We work with startups and Fortune 500 companies and everything in between. Our client list includes Spotify, VSCO, Vimeo, Tourism Ireland, and a ton of other companies we aren’t at liberty to talk about. We support over 50 languages in more than 90 countries. We’re primarily a remote company so you’ve already seen our/your office. If you want to work with great people on cool projects for amazing brands, you’ve come to the right place.<br>&nbsp;</p>\n<p><em>ModSquad is an Equal Opportunity Employer. All qualified applicants will receive consideration for em",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Anywhere in the World",
+      "isPaid": "undisclosed",
+      "jobType": "contract",
+      "workMode": "remote",
+      "experienceLevel": "1-2-years",
+      "skills": [
+        "Customer Support"
+      ],
+      "applicationUrl": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "sourceName": "We Work Remotely",
+      "sourceUrl": "https://weworkremotely.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "wwr_1_SeniorCybersecurityEngin",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior Cybersecurity Engineer",
@@ -105,7 +281,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_1_SeniorDevSecOpsEngineerC",
+      "id": "wwr_2_SeniorDevSecOpsEngineerC",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
@@ -134,7 +310,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_2_SeniorMicrosoftDynamics3",
+      "id": "wwr_3_SeniorMicrosoftDynamics3",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior Microsoft Dynamics 365 Developer",
@@ -163,7 +339,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_3_SeniorBackendDeveloperPy",
+      "id": "wwr_4_SeniorBackendDeveloperPy",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior Backend Developer (Python)",
@@ -192,7 +368,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_4_SeniorDevOpsEngineerAzur",
+      "id": "wwr_5_SeniorDevOpsEngineerAzur",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior DevOps Engineer (Azure)",
@@ -221,7 +397,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_5_SeniorSnowflakeDeveloper",
+      "id": "wwr_6_SeniorSnowflakeDeveloper",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior Snowflake Developer (Data Architect)",
@@ -250,7 +426,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_6_SeniorDataEngineerPySpar",
+      "id": "wwr_7_SeniorDataEngineerPySpar",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
@@ -279,7 +455,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_7_SeniorMicrosoftPowerBIDe",
+      "id": "wwr_8_SeniorMicrosoftPowerBIDe",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior Microsoft Power BI Developer",
@@ -308,7 +484,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_8_SeniorMachineLearningEng",
+      "id": "wwr_9_SeniorMachineLearningEng",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior Machine Learning Engineer",
@@ -337,7 +513,7 @@
       "updatedAt": "2026-12-30"
     },
     {
-      "id": "wwr_9_SeniordbtDeveloperAnalyt",
+      "id": "wwr_10_SeniordbtDeveloperAnalyt",
       "ownerId": "external_wwr",
       "companyName": "Proxify AB",
       "title": "Senior dbt Developer (Analytics Engineer)",
@@ -404,7 +580,50 @@
       "updatedAt": "2026-12-29"
     },
     {
-      "id": "wwr_21_MarketingContractor",
+      "id": "remoteok_1139578",
+      "ownerId": "external_remoteok",
+      "companyName": "Neuroscale AI",
+      "title": "Founding Software Engineer",
+      "slug": "remote-founding-software-engineer-neuroscale-ai-1139578",
+      "description": "About NeuroscaleNeuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.\n\nWe're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract.\n\nWe're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today.\n\nThe RoleYou'll work on things that sit at the center of Arbi.\n\nAI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. You'll turn that into agentic recruiting systems that surface strong matches between candidates, companies and recruiters, across hundreds of millions of profiles, and that get better with every hire.\n\nRecruiting OS. You'll build the tools that make Arbi the place where recruiters do their best work: a recruiter CRM, AI-assisted workflows, and deep integrations that take the friction out of every step from first touch to signed offer.\n\nThe whole stack is TypeScript.\n\nWho You Are• You have design taste, and you know what elegant SaaS looks like.\n\n• You're an ex-founder or ex-founding engineer who's done 0 â 1.\n\n• You pick things up very quickly.\n\n• You ship with AI every day.\n\n• You intend to make a sh*t ton of money.\n\nHow We BuildWe built Arbi AI-first, all the way down, and we don't ration the tools.\n\n• Unlimited tokens. Every engineer gets top models with no budget to watch: Claude, GPT, Gemini, whatever does the job best. If running ten agents at once ships it faster, run ten.\n\n• Agents write the first draft. Most code here starts with coding agents in Cursor and Claude Code, working in parallel on separate branches and worktrees. Your job is the part agents can't do yet: framing the problem, choosing the architecture and holding the bar.\n\n• Self-verifying loops. We build harnesses that let agents check their own work. They typecheck, run the tests, drive the app in a real browser, read the logs and fix what they broke before a human looks. A change isn't done when it's written; it's done when it's proven.\n\n• The codebase is written for agents too. Strict types, one typed contract from database to UI, tests beside every feature, and rules, skills and docs in the repo, so an agent can pick up any task with the context it needs.\n\n• Agents review pull requests, triage CI failures, keep dependencies current and watch production, so people can spend their time on hard problems.\n\n• We build our own tooling. When a workflow is slow, we write the hook, the MCP server or the harness that removes it, and share it with the team.\n\nThe result is a small team that ships like a much larger one. We want someone who finds that exciting and wants to push it further.\n\nWhat You'll Build & Own• Build the matching engine: agentic systems that read a role and a company, reason about who fits and why, and surface the strongest candidates from hundreds of millions of profiles\n\n• Build search and retrieval on OpenSearch at real scale: indexing pipelines, hybrid keyword and semantic s",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "Worldwide",
+      "salaryMin": 150000,
+      "salaryMax": 200000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "paid",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "1-2-years",
+      "skills": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec",
+        "exec",
+        "technical"
+      ],
+      "applicationUrl": "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "sourceName": "RemoteOK",
+      "sourceUrl": "https://remoteok.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
+      "publishedDateLabel": "2026-12-29",
+      "salaryDisplayText": "USD 150,000 – 200,000/yr",
+      "createdAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "wwr_22_MarketingContractor",
       "ownerId": "external_wwr",
       "companyName": "Lessonface, PBC",
       "title": "Marketing Contractor",
@@ -433,7 +652,7 @@
       "updatedAt": "2026-12-29"
     },
     {
-      "id": "wwr_10_MarketingPartnerFacebook",
+      "id": "wwr_11_MarketingPartnerFacebook",
       "ownerId": "external_wwr",
       "companyName": "SerpNames.com",
       "title": "Marketing Partner – Facebook & Google Ads",
@@ -451,35 +670,6 @@
         "Sales and Marketing"
       ],
       "applicationUrl": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "sourceName": "We Work Remotely",
-      "sourceUrl": "https://weworkremotely.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-28",
-      "createdAt": "2026-12-28",
-      "updatedAt": "2026-12-28"
-    },
-    {
-      "id": "wwr_65_RemoteEventOperationsSpe",
-      "ownerId": "external_wwr",
-      "companyName": "LC GROUP",
-      "title": "Remote Event Operations Specialist",
-      "slug": "remote-event-operations-specialist",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7816/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> \n    <br /><strong>URL:</strong> <a href=\"http://prolcgroup.com\">http://prolcgroup.com</a>\n</p>\n\n<p>This is a remote position.</p>\n   <p><span>We’re looking for a detail-driven<span>&nbsp;<span><span><span><span><b><span>Remote Event Operations Specialist</span></b></span></span></span></span><span>&nbsp;</span></span>to support the coordination of high-impact, client-facing events.\n     <br>In this role, you’ll play a key part in keeping major event operations running smoothly behind the scenes. You will manage scheduling, client communications, and event-related logistics, ensuring every detail is confirmed and every interaction feels professional and seamless.\n     <br>You will work closely with our team to keep timelines organized, support live and upcoming events, and help deliver a polished experience from start to finish. If you thrive in fast-moving environments and enjoy being part of large-scale or high-visibility events, this role is for you.\n     <br></span></p>\n   <div>\n    <br>\n   </div>\n  \n  <br>\n  \n   <h3>Requirements</h3>\n   <li>\n    <p>Must be at least 18 years old\n     <br></p>\n   </li>\n   <li>\n    <p>Reliable access to a computer or smartphone with stable internet\n     <br></p>\n   </li>\n   <li>\n    <p>Strong written and verbal communication skills\n     <br></p>\n   </li>\n   <li>\n    <p>Well-organized and detail-oriented\n     <br></p>\n   </li>\n   <li>\n    <p>Prior experience in administrative support, customer service, hospitality, call centers, or event-related roles is helpful but not required\n     <br></p>\n   </li>\n   <h3>\n    <br>\n   </h3>\n   <div>\n    <b>Key Responsibilities</b>\n    <br>\n   </div>\n   <ul>\n    <li>\n     <p>Communicate professionally with clients via email, chat, and phone\n      <br></p>\n    </li>\n    <li>\n     <p>Support coordination tasks such as confirming schedules, appointments, and timelines\n      <br></p>\n    </li>\n    <li>\n     <p>Maintain accurate records of client communications and updates\n      <br></p>\n    </li>\n    <li>\n     <p>Work closely with internal teams to address time-sensitive requests\n      <br></p>\n    </li>\n    <li>\n     <p>Help ensure a seamless process and positive overall experience\n      <br></p>\n    </li>\n   </ul>\n  \n  <br>\n  \n   <h3>Benefits</h3>\n   <div>\n    <br>\n   </div>\n   <h3><b>Perks &amp; Benefits</b>\n    <br></h3>\n   <ul>\n    <li>\n     <p>Competitive compensation with daily pay options available\n      <br></p>\n    </li>\n    <li>\n     <p>Flexible scheduling arrangements\n      <br></p>\n    </li>\n    <li>\n     <p>Access to company resources and internal perks\n      <br></p>\n    </li>\n    <li>\n     <p>Professional development and growth opportunities\n      <br></p>\n    </li>\n    <li>\n     <p>Collaborative and inclusive work environment\n      <br></p>\n    </li>\n   </ul>\n   <p><span>\n     <br>\n    </span></p>\n   <div>\n    <span><span><span><span><b><span>Equal Opportunity Statement</span></b></span></span></span></span>\n    <br>\n   </div>\n   <p><span>We are an equal opportunity employer and consider all qualified applicants without regard to background.\n     <br></span></p>\n  \n  <br>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs\">https://weworkr",
-      "categoryId": "customer-support",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere in the World",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "1-2-years",
-      "skills": [
-        "Customer Support"
-      ],
-      "applicationUrl": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "sourceName": "We Work Remotely",
       "sourceUrl": "https://weworkremotely.com",
       "status": "approved",
@@ -813,7 +1003,7 @@
       "updatedAt": "2026-12-24"
     },
     {
-      "id": "wwr_22_SalesDevelopmentRepresen",
+      "id": "wwr_23_SalesDevelopmentRepresen",
       "ownerId": "external_wwr",
       "companyName": "Chief Rebel",
       "title": "Sales Development Representative (SDR) – Fintech",
@@ -921,45 +1111,12 @@
       "updatedAt": "2026-12-23"
     },
     {
-      "id": "jobicy_170902",
-      "ownerId": "external_jobicy",
-      "companyName": "Orion Innovation",
-      "title": "206840 - Data Architect-Snr",
-      "slug": "170902-206840-data-architect-snr",
-      "description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and media, consumer products, automotive, industrial automation, professional sports and entertainment, life sciences, ecommerce, and education.\n\nRole: Lead Data Architect\n100% Remote\nExpected Duration: 6 Months\n\nSeeking a hands-on Lead Data Architect with strong Azure Databricks, enterprise data architecture, MDM, integration, data modeling, security/governance and platform-modernization experience. The resource will support GPDF People MDM/SuccessFactors architecture as well as another large Databricks architecture enhancement and migration initiative.\n\nMust be capable of unblocking technical teams, reviewing code, and addressing issues, independently producing HLD/LLD designs, data models, integration patterns, security models, migration architectures and implementation guidance, and working directly with engineering, security, governance, and business teams.\n\nCore skills: Azure Databricks, Unity Catalog, Delta Lake/Delta Sharing, Azure, Entra ID, SQL/Spark, data modeling, ER Studio, API/batch integration, metadata/DQ, RBAC/ABAC/RLS/CLS, CI/CD and large-scale data-platform modernization.\n\nPreferred: SuccessFactors/Employee Central, People MDM, SAP S/4HANA/BDC, MuleSoft, Power BI, Databricks Lakeflow, serverless and AI/agent data-access patterns.\n\nExperience: Target 10+ years overall with 3+ years of hands-on modern cloud/lakehouse architecture, ideally including delivery of a complex Azure Databricks production platform.\n\nOrion is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, color, creed, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, citizenship status, disability status, genetic information, protected veteran status, or any other characteristic protected by law.\n\nCandidate Privacy Policy\n\nOrion Systems Integrators, LLC and its subsidiaries and its affiliates (collectively, “Orion,” “we” or “us”) are committed to protecting your privacy. This Candidate Privacy Policy (orioninc.com) (“Notice”) explains:\n\n• What information we collect during our application and recruitment process and why we collect it;\n\n• How we handle that information; and\n\n• How to access and update that information.\n\nYour use of Orion services is governed by any applicable terms in this notice and our general Privacy Policy.",
-      "categoryId": "it-software",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "Anywhere",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "yearly",
-      "isPaid": "undisclosed",
-      "jobType": "contract",
-      "workMode": "remote",
-      "experienceLevel": "senior",
-      "skills": [
-        "Data Science & Analytics"
-      ],
-      "applicationUrl": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
-      "sourceName": "Jobicy",
-      "sourceUrl": "https://jobicy.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "Worldwide (Bangladesh eligible — verify)",
-      "publishedDateLabel": "2026-12-23",
-      "createdAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
-    },
-    {
       "id": "remoteok_1139468",
       "ownerId": "external_remoteok",
       "companyName": "LaBottega USA",
       "title": "$6K Monthly Customer Service Agent",
       "slug": "remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
-      "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nDO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nLa Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT.\nThe target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the requested information .\nLABOTTEGA COMPANY CAREER WEBPAGE\n\nPlease mention the word **AMIABILY** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nDO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA.\n\nLa Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT.\nThe target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the requested information .\nLABOTTEGA COMPANY CAREER WEBPAGE\n\nPlease mention the word **AMIABILY** and tag RMTMwLjEzMS4xOTkuMTYy when applying to show you read the job post completely (#RMTMwLjEzMS4xOTkuMTYy). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "categoryId": "sales-marketing",
       "sector": "private",
       "locationDivision": "Remote",
@@ -1044,7 +1201,7 @@
       "companyName": "Awe Inspired",
       "title": "Video Editor",
       "slug": "remote-video-editor-awe-inspired-1139436",
-      "description": "About the RoleAwe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team.\n\nWhat You'll Work On• PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage\n• Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios\n• Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team\n• Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content\n• Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative\n• Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns\nWhat We're Looking For• Proven experience editing for ecommerce, DTC, or fashion/jewelry brands\n• Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise)\n• Strong sense of pacing for short-form and product-focused content\n• Able to take raw or B-roll-heavy footage and build a compelling edit without a shot-by-shot script, though our team can provide for more complicated edits\n• Experience adapting one asset into multiple cuts/aspect ratios efficiently\n• Comfortable with fast turnaround and high volume: multiple videos per day across a full-time workload\n• Strong written and spoken English for async feedback and briefs\nTools• Premiere Pro, Final Cut Pro, CapCut Pro or equivalent (required)\n• Familiarity with Videowise or similar video commerce platforms (preferred, not required)\n• Comfortable receiving footage/briefs via Google Drive and delivering via Frame.io\nWorking Style• Reports into the Director of Social and Content\n• Rolling workflow: briefs delivered weekly, edits reviewed and revised in rounds\n• Clear documentation and file naming expected for handoff and archiving\n• Minimum 4 hours of daily overlap with Pacific Time (PT), Monday to Friday, for briefs, reviews, and feedback calls\n• Day-to-day communication over Slack, with work tracked in Asana\nScope & Structure• Full-time, 40 hours per week, fully remote (outside the US)\n• Engaged as a full-time international contractor through Deel, paid monthly in USD\nTo ApplyPlease fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform\n\nPlease share:\n\n• Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits\n• How many short-form videos you typically edit in a full workday\n• Your location, time zone, and the hours you can overlap with Pacific Time\n\nPlease mention the word **INGENIOUSLY** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this ",
+      "description": "About the RoleAwe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team.\n\nWhat You'll Work On• PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage\n• Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios\n• Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team\n• Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content\n• Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative\n• Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns\nWhat We're Looking For• Proven experience editing for ecommerce, DTC, or fashion/jewelry brands\n• Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise)\n• Strong sense of pacing for short-form and product-focused content\n• Able to take raw or B-roll-heavy footage and build a compelling edit without a shot-by-shot script, though our team can provide for more complicated edits\n• Experience adapting one asset into multiple cuts/aspect ratios efficiently\n• Comfortable with fast turnaround and high volume: multiple videos per day across a full-time workload\n• Strong written and spoken English for async feedback and briefs\nTools• Premiere Pro, Final Cut Pro, CapCut Pro or equivalent (required)\n• Familiarity with Videowise or similar video commerce platforms (preferred, not required)\n• Comfortable receiving footage/briefs via Google Drive and delivering via Frame.io\nWorking Style• Reports into the Director of Social and Content\n• Rolling workflow: briefs delivered weekly, edits reviewed and revised in rounds\n• Clear documentation and file naming expected for handoff and archiving\n• Minimum 4 hours of daily overlap with Pacific Time (PT), Monday to Friday, for briefs, reviews, and feedback calls\n• Day-to-day communication over Slack, with work tracked in Asana\nScope & Structure• Full-time, 40 hours per week, fully remote (outside the US)\n• Engaged as a full-time international contractor through Deel, paid monthly in USD\nTo ApplyPlease fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform\n\nPlease share:\n\n• Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits\n• How many short-form videos you typically edit in a full workday\n• Your location, time zone, and the hours you can overlap with Pacific Time\n\nPlease mention the word **INGENIOUSLY** and tag RMTMwLjEzMS4xOTkuMTYy when applying to show you read the job post completely (#RMTMwLjEzMS4xOTkuMTYy). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that re",
       "categoryId": "design-creative",
       "sector": "private",
       "locationDivision": "Remote",
@@ -1076,7 +1233,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "id": "wwr_23_FullTimeVideoEditorRemot",
+      "id": "wwr_24_FullTimeVideoEditorRemot",
       "ownerId": "external_wwr",
       "companyName": "Awe Inspired",
       "title": "Full-Time Video Editor (Remote, Overseas)",
@@ -1105,7 +1262,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "id": "wwr_25_SeniorPHPDeveloperAIassi",
+      "id": "wwr_26_SeniorPHPDeveloperAIassi",
       "ownerId": "external_wwr",
       "companyName": "NetworkTigers, Inc.",
       "title": "Senior PHP Developer, AI-assisted (part-time contract)",
@@ -1172,7 +1329,7 @@
       "updatedAt": "2026-12-21"
     },
     {
-      "id": "wwr_26_MotionDesigner",
+      "id": "wwr_27_MotionDesigner",
       "ownerId": "external_wwr",
       "companyName": "garden3d",
       "title": "Motion Designer",
@@ -1244,7 +1401,7 @@
       "updatedAt": "2026-12-19"
     },
     {
-      "id": "wwr_11_PartTimeGrowthMarketingM",
+      "id": "wwr_12_PartTimeGrowthMarketingM",
       "ownerId": "external_wwr",
       "companyName": "Grouse Software Labs Inc",
       "title": "Part Time: Growth & Marketing Manager",
@@ -1357,7 +1514,7 @@
       "updatedAt": "2026-12-18"
     },
     {
-      "id": "wwr_27_IntuitTurboTaxCustomerSu",
+      "id": "wwr_28_IntuitTurboTaxCustomerSu",
       "ownerId": "external_wwr",
       "companyName": "Working Solutions",
       "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
@@ -1462,7 +1619,7 @@
       "updatedAt": "2026-12-16"
     },
     {
-      "id": "wwr_28_SeniorSoftwareEngineer",
+      "id": "wwr_29_SeniorSoftwareEngineer",
       "ownerId": "external_wwr",
       "companyName": "Collaboration.Ai",
       "title": "Senior Software Engineer",
@@ -1491,7 +1648,7 @@
       "updatedAt": "2026-12-16"
     },
     {
-      "id": "wwr_29_RemoteMarketMentorTraini",
+      "id": "wwr_30_RemoteMarketMentorTraini",
       "ownerId": "external_wwr",
       "companyName": "Acera",
       "title": "Remote Market Mentor (Training)",
@@ -1556,7 +1713,7 @@
       "updatedAt": "2026-12-15"
     },
     {
-      "id": "wwr_30_TechnicalSupportEngineer",
+      "id": "wwr_31_TechnicalSupportEngineer",
       "ownerId": "external_wwr",
       "companyName": "FansAPI",
       "title": "Technical Support Engineer (Laravel/PHP)",
@@ -1585,7 +1742,7 @@
       "updatedAt": "2026-12-15"
     },
     {
-      "id": "wwr_31_JuniorClientAccountingMa",
+      "id": "wwr_32_JuniorClientAccountingMa",
       "ownerId": "external_wwr",
       "companyName": "Flag Theory",
       "title": "Junior Client Accounting Manager",
@@ -2118,7 +2275,7 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "id": "wwr_32_RemoteStockOptionsTrader",
+      "id": "wwr_33_RemoteStockOptionsTrader",
       "ownerId": "external_wwr",
       "companyName": "Maverick Trading",
       "title": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
@@ -2147,7 +2304,7 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "id": "wwr_33_RemoteForexCryptoTraderF",
+      "id": "wwr_34_RemoteForexCryptoTraderF",
       "ownerId": "external_wwr",
       "companyName": "Maverick Currencies",
       "title": "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)",
@@ -2375,7 +2532,7 @@
       "updatedAt": "2026-12-04"
     },
     {
-      "id": "wwr_34_SeniorNETDeveloper",
+      "id": "wwr_35_SeniorNETDeveloper",
       "ownerId": "external_wwr",
       "companyName": "Lemon.io",
       "title": "Senior .NET Developer",
@@ -2517,12 +2674,12 @@
       "updatedAt": "2026-12-01"
     },
     {
-      "id": "wwr_35_CommunitySpecialistSuppo",
+      "id": "wwr_36_CommunitySpecialistSuppo",
       "ownerId": "external_wwr",
       "companyName": "Meowtel",
       "title": "Community Specialist (Support & Social Media) - Remote",
       "slug": "community-specialist-support-social-media-remote",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/1393/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Dover, DE\n    <br /><strong>URL:</strong> <a href=\"https://meowtel.com\">https://meowtel.com</a>\n</p>\n\n<h2>Submissions close on Tuesday, December 29th at 9pm PT</h2>\n<h1><strong></strong>Community Specialist (Support &amp; Social Media)</h1>\n<p>Full-Time Contract | Remote, Latin America &amp; The Philippines</p>\n<h3><strong>About Us</strong></h3>\n<p>We are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life!</p>\n<p>We're looking for a self-motivated, organized, and pawsitive Community Specialist to join our Community Team. This role combines sitter support, community operations, and social media engagement to help us deliver an exceptional experience to our growing community of cat lovers.</p>\n<p>We're a small, dedicated team with a do-er mentality, but most importantly, we love cats!</p>\n<h3><strong>About the Work</strong></h3>\n<p>At Meowtel, our sitter community is at the heart of everything we do. From welcoming new sitters to celebrating their achievements, we're committed to building meaningful relationships and creating an experience that helps our community thrive. Everything we do contributes to a larger goal: making Meowtel the safest, most trusted, and best-known platform for cat care. Whether we're supporting sitters, educating cat parents, or sharing helpful resources, we want our work to contribute to the safety and well-being of the entire community, especially the cats in our care.</p>\n<p>As a Community Specialist, you'll play a hands-on role in supporting our sitters, keeping everyday Community operations running smoothly, and collaborating with our Marketing Team to support social media engagement and community initiatives.</p>\n<p>This is a dynamic role for someone who enjoys connecting with people, solving problems, and balancing a variety of responsibilities. One day you might be helping a sitter navigate their account, and the next you could be coordinating a community campaign, engaging with cat lovers on social media, or helping prepare content for an upcoming initiative.</p>\n<p>Because Meowtel serves cat parents and sitters across the United States, we're particularly interested in candidates who can provide coverage during weekends and U.S. holidays.</p>\n<p>We're a remote-first team that collaborates through Slack, Zoom, Google Meet, and other digital tools. We value kindness, initiative, collaboration, and a genuine love for cats.</p>\n<h3><strong>What You'll Do Here</strong></h3>\n<p><strong>Sitter Support &amp; Community Operations</strong></p>\n<ul>\n<li>\n<p>Build positive relationships with our sitter community by providing friendly, thoughtful, and timely support through email and other platform communication channels.</p>\n</li>\n<li>\n<p>Assist with daily Community Team workflows, including routine account inquiries, sitter communications, Meowtel Store orders, rewards, and fulfillment.</p>\n</li>\n<li>\n<p>Assist with basic reporting, data tracking, and identifying trends in sitter feedback, operational activity, and community engagement.</p>\n</li>\n<li>\n<p>Support Community programs, sitter recognition, and surprise-and-delight initiatives that celebrate our sitters and strengthen engagement.</p>\n</li>\n<li>\n<p>Use available resources, tools, and internal documentation to resea",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/1393/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Dover, DE\n    <br /><strong>URL:</strong> <a href=\"https://meowtel.com\">https://meowtel.com</a>\n</p>\n\n<h1><strong>This position is now closed.</strong><br><span>Submissions close on Tuesday, December 29th at 9pm PT</span></h1>\n<h1><strong></strong>Community Specialist (Support &amp; Social Media)</h1>\n<p>Full-Time Contract | Remote, Latin America &amp; The Philippines</p>\n<h3><strong>About Us</strong></h3>\n<p>We are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life!</p>\n<p>We're looking for a self-motivated, organized, and pawsitive Community Specialist to join our Community Team. This role combines sitter support, community operations, and social media engagement to help us deliver an exceptional experience to our growing community of cat lovers.</p>\n<p>We're a small, dedicated team with a do-er mentality, but most importantly, we love cats!</p>\n<h3><strong>About the Work</strong></h3>\n<p>At Meowtel, our sitter community is at the heart of everything we do. From welcoming new sitters to celebrating their achievements, we're committed to building meaningful relationships and creating an experience that helps our community thrive. Everything we do contributes to a larger goal: making Meowtel the safest, most trusted, and best-known platform for cat care. Whether we're supporting sitters, educating cat parents, or sharing helpful resources, we want our work to contribute to the safety and well-being of the entire community, especially the cats in our care.</p>\n<p>As a Community Specialist, you'll play a hands-on role in supporting our sitters, keeping everyday Community operations running smoothly, and collaborating with our Marketing Team to support social media engagement and community initiatives.</p>\n<p>This is a dynamic role for someone who enjoys connecting with people, solving problems, and balancing a variety of responsibilities. One day you might be helping a sitter navigate their account, and the next you could be coordinating a community campaign, engaging with cat lovers on social media, or helping prepare content for an upcoming initiative.</p>\n<p>Because Meowtel serves cat parents and sitters across the United States, we're particularly interested in candidates who can provide coverage during weekends and U.S. holidays.</p>\n<p>We're a remote-first team that collaborates through Slack, Zoom, Google Meet, and other digital tools. We value kindness, initiative, collaboration, and a genuine love for cats.</p>\n<h3><strong>What You'll Do Here</strong></h3>\n<p><strong>Sitter Support &amp; Community Operations</strong></p>\n<ul>\n<li>\n<p>Build positive relationships with our sitter community by providing friendly, thoughtful, and timely support through email and other platform communication channels.</p>\n</li>\n<li>\n<p>Assist with daily Community Team workflows, including routine account inquiries, sitter communications, Meowtel Store orders, rewards, and fulfillment.</p>\n</li>\n<li>\n<p>Assist with basic reporting, data tracking, and identifying trends in sitter feedback, operational activity, and community engagement.</p>\n</li>\n<li>\n<p>Support Community programs, sitter recognition, and surprise-and-delight initiatives that celebrate our sitters and strengthen engagement.</p>\n</li>\n<li>\n<p>Use a",
       "categoryId": "sales-marketing",
       "sector": "private",
       "locationDivision": "Remote",
@@ -2902,7 +3059,7 @@
       "updatedAt": "2026-11-29"
     },
     {
-      "id": "wwr_36_ClientEngagementSpeciali",
+      "id": "wwr_37_ClientEngagementSpeciali",
       "ownerId": "external_wwr",
       "companyName": "Bright!Tax",
       "title": "Client Engagement Specialist, Expat Tax",
@@ -2931,7 +3088,7 @@
       "updatedAt": "2026-11-29"
     },
     {
-      "id": "wwr_37_SeniorBehavioralResearch",
+      "id": "wwr_38_SeniorBehavioralResearch",
       "ownerId": "external_wwr",
       "companyName": "Appleseed",
       "title": "(Senior) Behavioral Researcher & Strategist",
@@ -3200,7 +3357,7 @@
       "updatedAt": "2026-11-19"
     },
     {
-      "id": "wwr_38_CustomerSuccessManager",
+      "id": "wwr_39_CustomerSuccessManager",
       "ownerId": "external_wwr",
       "companyName": "Expensify",
       "title": "Customer Success Manager",
@@ -3264,7 +3421,7 @@
       "updatedAt": "2026-11-17"
     },
     {
-      "id": "wwr_39_HeadofTechnology",
+      "id": "wwr_40_HeadofTechnology",
       "ownerId": "external_wwr",
       "companyName": "Sanctuary Computer",
       "title": "Head of Technology",
@@ -3334,7 +3491,7 @@
       "updatedAt": "2026-11-04"
     },
     {
-      "id": "wwr_40_CustomerHappinessAdvocat",
+      "id": "wwr_41_CustomerHappinessAdvocat",
       "ownerId": "external_wwr",
       "companyName": "Turtles",
       "title": "Customer Happiness Advocate (Remote - Canada)",
@@ -3363,7 +3520,7 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "id": "wwr_12_OnlineEnglishTeacher",
+      "id": "wwr_13_OnlineEnglishTeacher",
       "ownerId": "external_wwr",
       "companyName": "Native Camp",
       "title": "Online English Teacher",
@@ -3392,7 +3549,7 @@
       "updatedAt": "2026-10-29"
     },
     {
-      "id": "wwr_41_MSPMacHelpDeskGuruworkfr",
+      "id": "wwr_42_MSPMacHelpDeskGuruworkfr",
       "ownerId": "external_wwr",
       "companyName": "Ignition, Inc.",
       "title": "MSP Mac Help Desk Guru (work from home)",
@@ -3421,7 +3578,7 @@
       "updatedAt": "2026-10-27"
     },
     {
-      "id": "wwr_13_HeadofCommunications",
+      "id": "wwr_14_HeadofCommunications",
       "ownerId": "external_wwr",
       "companyName": "Tailscale",
       "title": "Head of Communications",
@@ -3450,7 +3607,7 @@
       "updatedAt": "2026-10-26"
     },
     {
-      "id": "wwr_42_GraphicDesigner",
+      "id": "wwr_43_GraphicDesigner",
       "ownerId": "external_wwr",
       "companyName": "Cata-Kor",
       "title": "Graphic Designer",
@@ -3479,7 +3636,7 @@
       "updatedAt": "2026-10-21"
     },
     {
-      "id": "wwr_43_FullCycleSalesSuccessMan",
+      "id": "wwr_44_FullCycleSalesSuccessMan",
       "ownerId": "external_wwr",
       "companyName": "Reframe Space Inc.",
       "title": "Full-Cycle Sales & Success Manager",
@@ -3508,7 +3665,7 @@
       "updatedAt": "2026-10-19"
     },
     {
-      "id": "wwr_14_EnterpriseSalesDevelopme",
+      "id": "wwr_15_EnterpriseSalesDevelopme",
       "ownerId": "external_wwr",
       "companyName": "Toptal",
       "title": "Enterprise Sales Development Representative",
@@ -3537,7 +3694,7 @@
       "updatedAt": "2026-09-30"
     },
     {
-      "id": "wwr_44_SeniorUXDesigner",
+      "id": "wwr_45_SeniorUXDesigner",
       "ownerId": "external_wwr",
       "companyName": "Seat Geek",
       "title": "Senior UX Designer",
@@ -3566,7 +3723,7 @@
       "updatedAt": "2026-09-30"
     },
     {
-      "id": "wwr_45_FULLTIMESoftwareEngineer",
+      "id": "wwr_46_FULLTIMESoftwareEngineer",
       "ownerId": "external_wwr",
       "companyName": "Yooli",
       "title": "FULL TIME: Software Engineer Position - React and Rest",
@@ -3595,7 +3752,7 @@
       "updatedAt": "2026-08-05"
     },
     {
-      "id": "wwr_15_EntryLevelAccountManager",
+      "id": "wwr_16_EntryLevelAccountManager",
       "ownerId": "external_wwr",
       "companyName": "NoGigiddy",
       "title": "Entry-Level Account Manager",
@@ -3624,7 +3781,7 @@
       "updatedAt": "2026-05-20"
     },
     {
-      "id": "wwr_16_RemoteInsideSales",
+      "id": "wwr_17_RemoteInsideSales",
       "ownerId": "external_wwr",
       "companyName": "Your Resource Group LLC",
       "title": "Remote Inside Sales",
@@ -3653,7 +3810,7 @@
       "updatedAt": "2026-05-06"
     },
     {
-      "id": "wwr_17_InsideSalesAccountExecut",
+      "id": "wwr_18_InsideSalesAccountExecut",
       "ownerId": "external_wwr",
       "companyName": "Credit Wellness LLC",
       "title": "Inside Sales - Account Executive",
@@ -3682,7 +3839,7 @@
       "updatedAt": "2026-04-13"
     },
     {
-      "id": "wwr_18_SeniorIndependentAIEngin",
+      "id": "wwr_19_SeniorIndependentAIEngin",
       "ownerId": "external_wwr",
       "companyName": "A.Team",
       "title": "Senior Independent AI Engineer / Architect",
@@ -3711,7 +3868,7 @@
       "updatedAt": "2024-06-16"
     },
     {
-      "id": "wwr_19_SeniorIndependentSoftwar",
+      "id": "wwr_20_SeniorIndependentSoftwar",
       "ownerId": "external_wwr",
       "companyName": "A.Team",
       "title": "Senior Independent Software Developer ($90-$170/hr)",
@@ -3740,7 +3897,7 @@
       "updatedAt": "2024-06-16"
     },
     {
-      "id": "wwr_20_SeniorShopifyDeveloperRe",
+      "id": "wwr_21_SeniorShopifyDeveloperRe",
       "ownerId": "external_wwr",
       "companyName": "Storetasker",
       "title": "Senior Shopify Developer (Remote + Flexible)",
@@ -3767,6 +3924,39 @@
       "publishedDateLabel": "2024-05-13",
       "createdAt": "2024-05-13",
       "updatedAt": "2024-05-13"
+    },
+    {
+      "id": "jobicy_173452",
+      "ownerId": "external_jobicy",
+      "companyName": "WIN Home Inspection",
+      "title": "Data Engineer",
+      "slug": "173452-data-engineer-2",
+      "description": "ABOUT THE PYTHON DATA ENGINEER ROLE:\n\nWe are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and maintaining robust Python-based applications, optimizing data pipelines, and integrating various APIs and databases.\n\nThis is more than just a coding role—it requires strategic thinking, creativity, and a passion for data-driven decision-making to drive results and innovation.\n\nKEY RESPONSIBILITIES:\n\n• Develop, test, and maintain efficient Python applications.\n\n• Write optimized SQL queries and work with relational databases to manage and analyse large datasets.\n\n• Implement and integrate APIs, web scraping techniques, and database queries to extract data from various sources.\n\n• Design, develop, and maintain ETL pipelines for efficient data extraction, transformation, and loading.\n\n• Collaborate with cross-functional teams to understand technical requirements and deliver high-quality solutions.\n\n• Ensure code quality, performance, and scalability through best practices and code reviews.\n\n• Stay updated with the latest advancements in Python, data engineering, and backend development.\n\nREQUIRED QUALIFICATIONS:\n\n• 3–5+ years of expertise in Python is a must have.\n\n• Proficiency in Python frameworks and libraries such as Pandas, NumPy, and Scrapy.\n\n• Experience with Data Visualization tools such as Power BI, Tableau \n\n• Strong understanding of relational databases and SQL.\n\n• Experience working with cloud platforms such as AWS\n\n• Strong problem-solving skills and the ability to work in a collaborative team environment.\n\n• Bachelor / Master degree in Computer Science, Engineering, or a related field.\n\nWHY JOIN US?\n\n• Highly inclusive and collaborative culture built on mutual respect.\n\n• Focus on core values, initiative, leadership, and adaptability.\n\n• Strong emphasis on personal and professional development.\n\n• Flexibility to work remotely and/or hybrid indefinitely.\n\nABOUT WIN:\n\nFounded in 1993, WIN is a highly innovative proptech company revolutionizing the real estate industry with cutting-edge software platforms and products. With the stability and reputation of a 30-year legacy paired with the curiosity and agility of a start-up, we’ve been recognized as an Entrepreneur 500 company, one of the Fastest Growing Companies, and the Most Innovative Home Services Company.\n\nOUR CULTURE:\n\nOur colleagues are driven by curiosity and tinkering and a desire to make an impact. They enjoy a culture of high energy and collaboration where we listen to each other with empathy, experience personal and professional growth, and celebrate small victories and big accomplishments. Click here to learn more about our company and culture: https://www.linkedin.com/company/winhomeinspection/life\n\n#LI-REMOTE",
+      "categoryId": "it-software",
+      "sector": "private",
+      "locationDivision": "Remote",
+      "locationDistrict": "APAC",
+      "salaryMin": 0,
+      "salaryMax": 0,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly",
+      "isPaid": "undisclosed",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "experienceLevel": "1-2-years",
+      "skills": [
+        "Data Science & Analytics"
+      ],
+      "applicationUrl": "https://jobicy.com/jobs/173452-data-engineer-2",
+      "sourceName": "Jobicy",
+      "sourceUrl": "https://jobicy.com",
+      "status": "approved",
+      "verificationStatus": "source-confirmed",
+      "isExternal": true,
+      "externalEligibility": "APAC / Asia eligible (verify)",
+      "publishedDateLabel": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "jobicy_173223",
@@ -3972,7 +4162,7 @@
       "companyName": "Uvation",
       "title": "Accountant- Netsuite",
       "slug": "remote-accountant-netsuite-uvation-1139568",
-      "description": "Job Summary\nUvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role covers month-end close, reconciliations and multi-currency and intercompany accounting, along with reporting for management and support for audit and tax preparation.\n\nKey Responsibilities\n\n• Manage day-to-day accounting in NetSuite across AR, AP and the General Ledger.\n• Accounts receivable: raise invoices, apply cash and review AR ageing.\n• Accounts payable: process vendor bills, manage approvals and reconcile vendor accounts.\n• General ledger: prepare journal entries, accruals and prepayments, and own assigned month-end close tasks in NetSuite, including GL reconciliations.\n• Perform bank and balance sheet reconciliations, including multi-currency accounts.\n• Record and review multi-currency transactions, including foreign exchange revaluations and intercompany entries.\n• Prepare schedules, financials and reports from NetSuite and Excel for management review.\n• Support audit and tax preparation and period-end information requests.\n• Identify process gaps and suggest practical improvements.\nQualifications and Experience\n\nMust have\n\n• 5â7 years of accounting experience.\n• Hands-on NetSuite experience across AR, AP and GL (day-to-day use, not reporting only).\n• Experience completing month-end close in NetSuite, including balance sheet reconciliations and intercompany entries.\n• Experience in a multi-currency accounting environment.\n• B.Com, CA Inter/Final, CPA (pursuing) or ACCA.\n• Strong Microsoft Excel and Office skills (pivot tables, lookups, reconciliations).\n• Good written and spoken English.\n• Strong problem-solving and critical thinking, with a team-first approach.\n• Available at least 4 hours per day (10:00 AM â 2:00 PM IST), able to work independently, and able to join occasional pre-scheduled evening calls with US teams and senior leadership.\nGood to have\n\n• US accounting experience.\n• NetSuite certification or formal NetSuite training.\n• Experience with US-based companies and multi-entity structures.\n• Exposure to US sales/use tax or audit support.\n\nPlease mention the word **RICHER** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "Job Summary\nUvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role covers month-end close, reconciliations and multi-currency and intercompany accounting, along with reporting for management and support for audit and tax preparation.\n\nKey Responsibilities\n\n• Manage day-to-day accounting in NetSuite across AR, AP and the General Ledger.\n• Accounts receivable: raise invoices, apply cash and review AR ageing.\n• Accounts payable: process vendor bills, manage approvals and reconcile vendor accounts.\n• General ledger: prepare journal entries, accruals and prepayments, and own assigned month-end close tasks in NetSuite, including GL reconciliations.\n• Perform bank and balance sheet reconciliations, including multi-currency accounts.\n• Record and review multi-currency transactions, including foreign exchange revaluations and intercompany entries.\n• Prepare schedules, financials and reports from NetSuite and Excel for management review.\n• Support audit and tax preparation and period-end information requests.\n• Identify process gaps and suggest practical improvements.\nQualifications and Experience\n\nMust have\n\n• 5â7 years of accounting experience.\n• Hands-on NetSuite experience across AR, AP and GL (day-to-day use, not reporting only).\n• Experience completing month-end close in NetSuite, including balance sheet reconciliations and intercompany entries.\n• Experience in a multi-currency accounting environment.\n• B.Com, CA Inter/Final, CPA (pursuing) or ACCA.\n• Strong Microsoft Excel and Office skills (pivot tables, lookups, reconciliations).\n• Good written and spoken English.\n• Strong problem-solving and critical thinking, with a team-first approach.\n• Available at least 4 hours per day (10:00 AM â 2:00 PM IST), able to work independently, and able to join occasional pre-scheduled evening calls with US teams and senior leadership.\nGood to have\n\n• US accounting experience.\n• NetSuite certification or formal NetSuite training.\n• Experience with US-based companies and multi-entity structures.\n• Exposure to US sales/use tax or audit support.\n\nPlease mention the word **RICHER** and tag RMTMwLjEzMS4xOTkuMTYy when applying to show you read the job post completely (#RMTMwLjEzMS4xOTkuMTYy). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "categoryId": "design-creative",
       "sector": "private",
       "locationDivision": "Remote",
@@ -4022,39 +4212,6 @@
         "Software Engineering"
       ],
       "applicationUrl": "https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow",
-      "sourceName": "Jobicy",
-      "sourceUrl": "https://jobicy.com",
-      "status": "approved",
-      "verificationStatus": "source-confirmed",
-      "isExternal": true,
-      "externalEligibility": "APAC / Asia eligible (verify)",
-      "publishedDateLabel": "2026-12-28",
-      "createdAt": "2026-12-28",
-      "updatedAt": "2026-12-28"
-    },
-    {
-      "id": "jobicy_172420",
-      "ownerId": "external_jobicy",
-      "companyName": "Supabase",
-      "title": "Database Support Engineer (APAC)",
-      "slug": "172420-database-support-engineer-apac-2",
-      "description": "About Supabase\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\n\nAbout the Role\nWe’re looking for an experienced Database Support Engineer to join our Support Team and help developers unblock complex issues, build more reliably, and get the most out of the Supabase platform. You’ll work closely with customers and engineering, helping us improve product quality and developer experience based on real-world usage.\n\nThis role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that scale to millions.\n\nWhat You’ll Be Responsible For\nIn this role, you’ll:\n\n• \nResolve Technical Issues: Investigate and resolve advanced customer issues across Postgres, Auth, RLS, Storage, Realtime, Edge Functions, and client libraries.\n\n• \nProvide Consultative Advice: Offer proactive guidance to optimize workloads, avoid common pitfalls, and provide tailored advice to our most advanced users.\n\n• \nBridge the Gap to Engineering: Reproduce bugs, isolate root causes, propose workarounds, and escalate to engineering with solid reproduction steps.\n\n• \nInvestigate Deeply: Ask smart, targeted questions that turn incomplete reports into actionable cases.\n\n• \nCommunicate Effectively: Communicate clearly and empathetically with users of all levels—especially during high-impact or time-sensitive situations.\n\n• \nDrive Product Improvement: Spot patterns across tickets and recommend improvements to documentation, tooling, and the product itself.\n\n• \nMentor and Lead: Mentor junior team members and help raise the overall bar for support quality.\n\nYou Might Be a Good Fit If\n\n• \nExperience: You have 7+ years in technical support, databases, backend engineering, SRE, or similar roles.\n\n• \nPostgres Expertise: You know PostgreSQL deeply—including autovacuum behavior, WAL growth, long-running transactions, table bloat, and other internals.\n\n• \nQuery Optimization: You’re strong in high-performance SQL and query optimization.\n\n• \nTroubleshooting Skills: You’re comfortable troubleshooting complex setups, including multi-tenant schema patterns and distributed system behavior.\n\n• \nMigration Knowledge: You’ve handled data migration issues (pg_dump/restore, schema drift, failed migrations) and know how to recover safely.\n\n• \nTechnical Stack: You have hands-on experience with cloud hosting providers like AWS and are comfortable in terminal/Linux environments.\n\n• \nOperational Mindset: You thrive in high-volume situations and can form and test assumptions quickly.\n\nTimezones & Logistics\n\n• \nType: Full-time position.\n\n• \nLocation: This role requires a location within APAC time zones (we do not believe in the sustainability of overnight shifts).\n\nWhat We Offer\n\n• \nFully Remote\n\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n\n• \nESOP\n\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n\n• \nTech Allowance\n\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n\n• \nHealth Benefits\n\nSupabase covers 100% of health insurance for emplo",
-      "categoryId": "it-software",
-      "sector": "private",
-      "locationDivision": "Remote",
-      "locationDistrict": "APAC",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "yearly",
-      "isPaid": "undisclosed",
-      "jobType": "full-time",
-      "workMode": "remote",
-      "experienceLevel": "senior",
-      "skills": [
-        "Technical Support"
-      ],
-      "applicationUrl": "https://jobicy.com/jobs/172420-database-support-engineer-apac-2",
       "sourceName": "Jobicy",
       "sourceUrl": "https://jobicy.com",
       "status": "approved",
@@ -4264,7 +4421,7 @@
       "updatedAt": "2026-12-23"
     },
     {
-      "id": "wwr_74_TechnicalConsultant",
+      "id": "wwr_75_TechnicalConsultant",
       "ownerId": "external_wwr",
       "companyName": "Fiserv",
       "title": "Technical Consultant",
@@ -4331,7 +4488,7 @@
       "companyName": "Rackspace",
       "title": "GCP Cloud Administrator",
       "slug": "remote-gcp-cloud-administrator-rackspace-1139429",
-      "description": "Job Description â GCP Cloud Administrator\nRole Overview:\nResponsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.\nKey Responsibilities:\n\n• Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL.\n• Manage IAM roles, permissions, service accounts, and security configurations.\n• Implement approved standard and scheduled changes following change management procedures.\n• Configure and troubleshoot networking components, including VPCs, firewall rules, VPNs, and load balancers.\n• Monitor cloud infrastructure using Cloud Monitoring and Cloud Logging.\n• Must be Good in Billing related issues.\n• Support incident management, root cause analysis, and resolution of cloud-related issues.\n• Maintain infrastructure documentation and operational procedures.\n• Collaborate with application, network and OS teams to ensure smooth cloud operations.\n• Perform routine maintenance, configuration updates, and patch management.\n\nRequired Skills:\n\n• Hands-on experience with Google Cloud Platform (GCP) administration.\n• Knowledge of Compute Engine, Cloud Storage, Cloud SQL, VPC, IAM, and Cloud Monitoring.\n• Understanding of cloud networking, security, and access management.\n• Experience with Linux/Windows server administration and basic troubleshooting.\n• Familiarity with GCP billing, cost monitoring, and resource optimization.\n• Basic knowledge of Terraform is an added advantage.\nPreferred Certification:\n\n• Google Cloud Associate Cloud Engineer.\n&#xa;&#xa;About Rackspace\n\nRackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI platforms across private and public cloud environments. Through our Build | Operate | Innovate model, we deliver the engineering expertise, infrastructure and continuous operations enterprises need to deploy and operate AI reliably, reduce complexity and realize measurable value. Building on more than 25 years of experience operating complex enterprise technology, we help customers manage AI performance and costs while maintaining control over their data, technology choices and where their AI runs. Our vendor-neutral, model-agnostic capabilities give customers the flexibility to evolve as technology changes. Learn more at www.rackspace.com.\n\nLife at Rackspace\n\nThough we're all different, Rackers share a common goal: to be a valued member of a winning team on an inspiring mission. We bring our whole selves to work every day and embrace the belief that unique perspectives fuel innovation and help us better serve our customers and communities around the globe.\n\nWe welcome you to apply and want you to know that we're committed to providing equal employment opportunities without regard to age, color, disability, gender reassignment or identity or expression, genetic information, marital or civil partner status, pregnancy or maternity status, military or veteran status, nationality, ethnic or national origin, race, religion or belief, sexual orientation or any other legally protected characteristic. If you have a disability or special need that requires accommodation, please let us know.\n\nPlease mention the word **SATISFIED** and tag RNTIuMTU1LjYxLjU2 when applying to show you read the job post completely (#RNTIuMTU1LjYxLjU2). This is a beta feature to avoid spam applicants. Companies can search these words to",
+      "description": "Job Description â GCP Cloud Administrator\nRole Overview:\nResponsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.\nKey Responsibilities:\n\n• Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL.\n• Manage IAM roles, permissions, service accounts, and security configurations.\n• Implement approved standard and scheduled changes following change management procedures.\n• Configure and troubleshoot networking components, including VPCs, firewall rules, VPNs, and load balancers.\n• Monitor cloud infrastructure using Cloud Monitoring and Cloud Logging.\n• Must be Good in Billing related issues.\n• Support incident management, root cause analysis, and resolution of cloud-related issues.\n• Maintain infrastructure documentation and operational procedures.\n• Collaborate with application, network and OS teams to ensure smooth cloud operations.\n• Perform routine maintenance, configuration updates, and patch management.\n\nRequired Skills:\n\n• Hands-on experience with Google Cloud Platform (GCP) administration.\n• Knowledge of Compute Engine, Cloud Storage, Cloud SQL, VPC, IAM, and Cloud Monitoring.\n• Understanding of cloud networking, security, and access management.\n• Experience with Linux/Windows server administration and basic troubleshooting.\n• Familiarity with GCP billing, cost monitoring, and resource optimization.\n• Basic knowledge of Terraform is an added advantage.\nPreferred Certification:\n\n• Google Cloud Associate Cloud Engineer.\n&#xa;&#xa;About Rackspace\n\nRackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI platforms across private and public cloud environments. Through our Build | Operate | Innovate model, we deliver the engineering expertise, infrastructure and continuous operations enterprises need to deploy and operate AI reliably, reduce complexity and realize measurable value. Building on more than 25 years of experience operating complex enterprise technology, we help customers manage AI performance and costs while maintaining control over their data, technology choices and where their AI runs. Our vendor-neutral, model-agnostic capabilities give customers the flexibility to evolve as technology changes. Learn more at www.rackspace.com.\n\nLife at Rackspace\n\nThough we're all different, Rackers share a common goal: to be a valued member of a winning team on an inspiring mission. We bring our whole selves to work every day and embrace the belief that unique perspectives fuel innovation and help us better serve our customers and communities around the globe.\n\nWe welcome you to apply and want you to know that we're committed to providing equal employment opportunities without regard to age, color, disability, gender reassignment or identity or expression, genetic information, marital or civil partner status, pregnancy or maternity status, military or veteran status, nationality, ethnic or national origin, race, religion or belief, sexual orientation or any other legally protected characteristic. If you have a disability or special need that requires accommodation, please let us know.\n\nPlease mention the word **SATISFIED** and tag RMTMwLjEzMS4xOTkuMTYy when applying to show you read the job post completely (#RMTMwLjEzMS4xOTkuMTYy). This is a beta feature to avoid spam applicants. Companies can search these ",
       "categoryId": "it-software",
       "sector": "private",
       "locationDivision": "Remote",
